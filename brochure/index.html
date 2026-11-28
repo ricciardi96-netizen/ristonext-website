@@ -2,332 +2,487 @@
 <html lang="it">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Brochure RistoNext</title>
-<meta name="description" content="RistoNext, l'app italiana che mette in contatto camerieri, cuochi e baristi con i locali della loro zona. Brochure sfogliabile per la stampa.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700;800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>RistoNext · Guida rapida per i locali</title>
+<meta name="description" content="Sei percorsi guidati dell'app RistoNext per i locali: annuncio, candidati e colloquio, turni, extra, squadra e riepilogo.">
+<meta name="theme-color" content="#FAF7F2">
+<link rel="icon" href="../favicon.ico">
+<link rel="preload" href="../assets/fonts/Archivo-wdth-wght.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+@property --pgh{syntax:"<length>";inherits:true;initial-value:0px}
+@property --pgw{syntax:"<length>";inherits:true;initial-value:0px}
+@font-face{font-family:"Archivo Tour";font-style:normal;font-weight:400 900;font-stretch:62% 125%;font-display:swap;
+  src:url(../assets/fonts/Archivo-wdth-wght.woff2) format("woff2")}
+/* Colori: tema Zucca di a0-project/lib/temi.ts (id 'arancione'), gli stessi del tour della home.
+ * contrasto (WCAG): ink/paper 13,65 · ink-2/paper 8,73 · muted/paper 5,85 · accent-text/paper 4,93
+ *   white/accent 5,07 (copertina e quarta) · ink/surface 14,3 · muted/surface 6,24 · ink/paper-2 12,6 · muted/paper-2 5,41
+ *   surface/ink 14,3 (numeri sui punti, pulsanti scuri) */
 :root{
-  --nero:#080806; --carbone:#14110c; --carbone-2:#1c1811; --linea:#2e2616;
-  --oro:#c9a227; --oro-brunito:#6e5210; --avorio:#f3ead6; --fumo:#a39a86;
-  --titolo:"Anton",Impact,"Arial Narrow",sans-serif;
-  --testo:"Archivo","Helvetica Neue",Arial,sans-serif;
-  --mono:"DM Mono",ui-monospace,Consolas,monospace;
-  color-scheme:dark;
+  --paper:#FAF7F2; --surface:#FFFFFF; --paper-2:#F4EFE6; --line:#E0D2BD;
+  --ink:#2E281F; --ink-2:#514534; --muted:#6F5E44;
+  --accent:#BA4C21; --accent-dark:#933915; --accent-text:#B64A20; --on-accent:#FFFFFF;
+  --shade:rgba(46,40,31,.15); --shade-2:rgba(46,40,31,.35);
+  --font:"Archivo Tour","Archivo",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --r-sm:8px; --r-md:14px; --r-pill:999px;
+  --ease-out:cubic-bezier(.22,1,.36,1); --dur-1:160ms; --dur-2:320ms; --dur-3:480ms;
+  color-scheme:light;
 }
-/* il brand e' oro su nero in entrambi i temi */
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--nero:#080806;--avorio:#f3ead6}}
-:root[data-theme="dark"]{--nero:#080806;--avorio:#f3ead6}
-*{box-sizing:border-box;margin:0;padding:0}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 html,body{height:100%}
-body{background:var(--nero);color:var(--avorio);font-family:var(--testo);
-  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;
-  padding:20px 16px;overflow-x:hidden;
-  background-image:radial-gradient(ellipse at 50% 40%,#1a150b 0%,var(--nero) 70%)}
-.libro-wrap{width:100%;max-width:900px;display:flex;justify-content:center}
-#libro{margin:0 auto}
-.page{background:var(--carbone);color:var(--avorio);overflow:hidden;position:relative;
-  border:1px solid var(--linea)}
-.page.chiara{background:var(--avorio);color:var(--carbone)}
-.pag{position:absolute;inset:0;padding:30px 28px 26px;display:flex;flex-direction:column}
-.filo{position:absolute;left:28px;right:28px;top:18px;height:1px;background:linear-gradient(90deg,var(--oro),transparent)}
-.num{position:absolute;bottom:12px;right:20px;font-family:var(--mono);font-size:10px;color:var(--fumo);letter-spacing:.1em}
-.page.chiara .num{color:var(--oro-brunito)}
-.etichetta{font-family:var(--mono);font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--oro);margin-bottom:10px}
-.page.chiara .etichetta{color:var(--oro-brunito)}
-h1,h2{font-family:var(--titolo);font-weight:400;line-height:1.02;letter-spacing:.01em}
-h1{font-size:54px;color:var(--oro)}
-h2{font-size:30px;margin-bottom:10px}
-p{font-size:13.5px;line-height:1.5}
-p+p{margin-top:8px}
-.oro{color:var(--oro)} .page.chiara .oro{color:var(--oro-brunito)}
-/* copertina */
-.cop{justify-content:space-between;background:
-  radial-gradient(circle at 80% 15%,rgba(201,162,39,.18),transparent 45%),var(--nero)}
-.marchio{font-family:var(--titolo);font-size:22px;letter-spacing:.06em;color:var(--avorio)}
-.marchio b{color:var(--oro);font-weight:400}
-.cop h1{font-size:60px}
-.cop .sotto{font-size:15px;color:var(--avorio);max-width:300px;margin-top:14px}
-.cop .piede{font-family:var(--mono);font-size:10px;letter-spacing:.14em;color:var(--fumo);text-transform:uppercase}
-.sfoglia{font-family:var(--mono);font-size:10px;color:var(--oro);letter-spacing:.12em}
-/* pagina con telefono */
-.funz{flex-direction:row;gap:18px;align-items:center}
-.funz .testo{flex:1;min-width:0}
-.tel{flex:0 0 150px;height:325px;border-radius:24px;padding:6px;background:#000;
-  box-shadow:0 0 0 1px var(--oro-brunito),0 14px 30px rgba(0,0,0,.45)}
-.tel img{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:19px;display:block}
-.punti{list-style:none;margin-top:12px}
-.punti li{font-size:12.5px;line-height:1.45;padding-left:14px;position:relative;margin-top:6px}
-.punti li::before{content:"";position:absolute;left:0;top:7px;width:6px;height:1px;background:var(--oro)}
-.page.chiara .punti li::before{background:var(--oro-brunito)}
-/* problema */
-.coppia{display:grid;gap:14px;margin-top:14px}
-.box{border:1px solid var(--linea);padding:12px 14px;background:var(--carbone-2)}
-.box h3{font-family:var(--mono);font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--oro);margin-bottom:6px;font-weight:500}
-.box p{font-size:12.5px}
-/* mappa */
-.mappa{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:8px;flex:1}
-.col h3{font-family:var(--titolo);font-weight:400;font-size:18px;margin-bottom:6px;color:var(--oro-brunito)}
-.col li{list-style:none;font-size:11.5px;line-height:1.35;padding:5px 0;border-top:1px solid rgba(110,82,16,.25)}
-/* quarta */
-.quarta{justify-content:space-between;background:var(--nero)}
-.link{font-family:var(--mono);font-size:11px;line-height:1.9;color:var(--avorio);word-break:break-all}
-.link a{color:var(--oro);text-decoration:none}
-.costo{border-left:2px solid var(--oro);padding-left:12px;margin-top:14px}
-/* comandi */
-.comandi{display:flex;align-items:center;gap:14px;font-family:var(--mono);font-size:12px;color:var(--fumo)}
-.comandi button{background:transparent;border:1px solid var(--oro-brunito);color:var(--oro);font-family:var(--mono);
-  font-size:12px;padding:8px 14px;cursor:pointer;letter-spacing:.08em}
-.comandi button:hover{background:rgba(201,162,39,.1)}
-/* se la libreria non carica: pagine una sotto l'altra */
-.senza-libro #libro{display:flex;flex-direction:column;gap:16px;width:100%;max-width:440px}
-.senza-libro .page{width:100%;aspect-ratio:7/10}
-.senza-libro .comandi{display:none}
-@media (max-width:520px){h1{font-size:44px}.cop h1{font-size:46px}.tel{flex-basis:118px;height:256px}h2{font-size:25px}.funz{gap:12px}}
+body{height:100svh;overflow:hidden;display:grid;grid-template-rows:auto minmax(0,1fr) auto;font-family:var(--font);line-height:1.45;color:var(--ink);
+  background:radial-gradient(ellipse 70% 60% at 50% 45%,var(--paper-2),color-mix(in srgb,var(--line) 55%,var(--paper-2)));-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;text-align:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px;border-radius:var(--r-sm)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- testata ---------- */
+.testata{display:flex;align-items:center;gap:12px;padding:4px clamp(12px,3vw,32px);min-height:48px;background:var(--paper);border-bottom:1px solid var(--line)}
+.marchio{font-weight:800;font-size:1.25rem;letter-spacing:-.02em;font-variation-settings:"wdth" 105;text-decoration:none;white-space:nowrap}
+.marchio em,.marchio-c em{font-style:normal;color:var(--accent-text)}
+.dove{flex:1;min-width:0;text-align:right;font-size:clamp(.8125rem,.7rem + .3vw,1rem);color:var(--muted);line-height:1.2}
+.dove b{color:var(--ink);font-weight:700}
+#vai-indice{min-height:40px;padding:0 14px;border-radius:var(--r-pill);border:1.5px solid var(--line);font-weight:700;font-size:.875rem;white-space:nowrap}
+#vai-indice:hover{border-color:var(--ink)}
+
+/* ---------- il libro ---------- */
+#libro{position:relative;container:libro/size;overflow:hidden;touch-action:pan-y}
+.slide{position:absolute;inset:0;display:grid;place-items:center;padding:8px;visibility:hidden;z-index:1}
+.slide.on{visibility:visible;z-index:2}
+.slide.copia{visibility:visible;z-index:6;pointer-events:none}
+.carta{position:relative;container:foglio/size;width:100%;height:100%;background:var(--paper);border-radius:12px;overflow:hidden;
+  box-shadow:0 0 0 1px var(--line),0 1px 0 4px var(--paper),0 1px 0 5px var(--line),0 22px 44px -20px var(--shade-2);
+  display:grid;grid-template-rows:auto minmax(0,1fr);align-content:start;gap:10px;padding:12px 14px 38px;--fit:1;
+  --aiuto:0px;--ph:min(calc(100cqh - 250px - var(--aiuto)),620px);
+  --fs-h1:clamp(1.875rem,9.5cqw,2.75rem); --fs-h2:clamp(1.3125rem,6.6cqw,1.875rem); --fs-p:clamp(.9375rem,4.3cqw,1.0625rem);
+  --fs-s:.8125rem; --fs-q:clamp(1rem,4.8cqw,1.25rem); --gap-t:clamp(8px,1.4cqh,14px)}
+.pag{min-width:0;min-height:0;overflow:hidden}
+.solo .carta,.indice .carta{grid-template-rows:auto auto;align-content:center}
+.corrente{display:none}
+.num{position:absolute;bottom:12px;left:50%;translate:-50% 0;font-size:.8125rem;font-weight:700;color:var(--muted);font-variant-numeric:tabular-nums;letter-spacing:.06em}
+.sx .num{display:none}
+.angolo{position:absolute;bottom:0;width:44px;height:44px;z-index:7;transition:width var(--dur-1) var(--ease-out),height var(--dur-1) var(--ease-out)}
+.angolo.avanti{right:0;background:linear-gradient(315deg,transparent 0 30%,var(--line) 30% 32%,var(--paper-2) 32% 50%,transparent 50%)}
+.angolo.indietro{left:0;background:linear-gradient(45deg,transparent 0 30%,var(--line) 30% 32%,var(--paper-2) 32% 50%,transparent 50%)}
+.angolo:hover{width:56px;height:56px}
+.sx .angolo.indietro,.dx .angolo.avanti,.u .angolo{display:block}
+
+/* scena del telefono: la scelta Automatico / Provalo tu sta sopra il telefono */
+.scena{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;min-height:0}
+.guida{display:flex;align-items:center;gap:6px}
+/* riga di aiuto sopra il telefono · muted/paper 5,85 */
+.aiuto{font-size:.8125rem;line-height:1.3;color:var(--muted);text-align:center;white-space:nowrap;margin:-2px 0 0}
+.carta:has(.aiuto){--aiuto:26px}
+.tondo{min-height:40px;min-width:40px;padding:0 12px;border-radius:var(--r-pill);border:1.5px solid var(--line);font-weight:700;font-size:.875rem;background:var(--surface)}
+.tondo:hover{border-color:var(--ink)}.tondo.via{visibility:hidden}.ripeti{padding:0;font-size:1.125rem}
+.pausa .ic{display:none;font-size:.75rem;letter-spacing:-.1em}
+/* pagina stretta: la pausa diventa un simbolo, cosi' la scelta entra in una riga */
+@container libro (max-width:430px){.aiuto{font-size:.875rem;white-space:normal}.aiuto span{display:block}.aiuto .pt{display:none}.carta:has(.aiuto){--aiuto:44px}
+  .guida{gap:4px}.guida .seg button{padding:0 9px;font-size:.8125rem}.pausa{padding:0}
+  .pausa .t{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}.pausa .ic{display:inline}}
+@container libro (max-width:340px){.guida .seg button{padding:0 7px;font-size:.75rem}.tondo{min-width:36px}}
+.seg{display:inline-flex;flex-direction:row;padding:3px;gap:3px;border-radius:var(--r-pill);background:var(--paper-2);border:1px solid var(--line)}
+.seg button{min-height:40px;padding:0 14px;border-radius:var(--r-pill);font-weight:700;font-size:.875rem;color:var(--ink-2);white-space:nowrap}
+.seg button:hover{color:var(--ink)}
+.seg button[aria-pressed="true"]{background:var(--surface);color:var(--ink);box-shadow:0 1px 3px var(--shade)}
+
+/* pagina larga sola (tablet, finestra media): due colonne nella stessa pagina */
+@container libro (min-aspect-ratio:1/1){
+  .carta{grid-template-rows:minmax(0,1fr);grid-template-columns:auto minmax(0,1fr);align-items:center;column-gap:clamp(20px,3.5cqw,56px);padding:14px 24px 38px;
+    --ph:min(calc(100cqh - 64px - var(--aiuto)),74cqw,760px);
+    --fs-h1:clamp(2rem,min(5.4cqw,7cqh),3.25rem); --fs-h2:clamp(1.375rem,min(3.8cqw,4.8cqh),2.125rem); --fs-p:clamp(.9375rem,min(2.4cqw,2.9cqh),1.125rem);
+    --fs-q:clamp(1rem,min(2.8cqw,3.4cqh),1.3rem)}
+  .solo .carta,.indice .carta{grid-template-rows:minmax(0,1fr);grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);align-content:stretch}
+  .tempo{grid-template-columns:1fr}
+}
+/* telefoni bassi (320x640): telefono piu' piccolo, il testo ha piu' posto */
+@container libro (max-height:600px) and (max-aspect-ratio:1/1){.carta{--ph:calc(100cqh - 215px - var(--aiuto))}.pag.u{--ph:28cqh}.funz .occhiello{display:none}}
+/* pagina stretta: telefono grande sopra, sotto solo il testo breve */
+@container libro (max-aspect-ratio:999/1000){.funz .tempo,.funz .piu{display:none}}
+
+/* doppia pagina: libro aperto */
+@container libro (min-width:880px) and (min-aspect-ratio:13/10){
+  .slide{--modo:doppia;--pgh:min(calc(100cqh - 40px),calc((100cqw - 72px) / 2 / .7));--pgw:calc(var(--pgh) * .7);padding:0}
+  .carta{width:calc(2 * var(--pgw));height:var(--pgh);background:none;box-shadow:none;border-radius:0;padding:0;gap:0;overflow:visible;
+    grid-template-columns:1fr 1fr;grid-template-rows:var(--pgh);align-items:stretch;
+    --ph:calc(var(--pgh) * .9 - 56px - var(--aiuto));
+    --fs-h1:clamp(2rem,6.2cqh,3.5rem); --fs-h2:clamp(1.5rem,4.9cqh,2.5rem); --fs-p:clamp(1rem,2.55cqh,1.1875rem); --fs-q:clamp(1.0625rem,3cqh,1.375rem);
+    --gap-t:clamp(10px,1.8cqh,18px)}
+  .solo .carta,.indice .carta{grid-template-columns:1fr 1fr;grid-template-rows:var(--pgh)}
+  .pag{position:relative;height:var(--pgh);background:var(--paper);display:flex;flex-direction:column;justify-content:center;
+    padding:calc(var(--pgh) * .04) calc(var(--pgw) * .08) calc(var(--pgh) * .06)}
+  .pag.sx{border-radius:10px 2px 2px 10px;background-image:linear-gradient(to left,var(--shade),transparent 9%);
+    box-shadow:-1px 1px 0 var(--line),-3px 2px 0 var(--paper),-4px 3px 0 var(--line),-6px 4px 0 var(--paper),-7px 5px 0 var(--line),-10px 26px 40px -22px var(--shade-2)}
+  .pag.dx{border-radius:2px 10px 10px 2px;background-image:linear-gradient(to right,var(--shade),transparent 9%);
+    box-shadow:1px 1px 0 var(--line),3px 2px 0 var(--paper),4px 3px 0 var(--line),6px 4px 0 var(--paper),7px 5px 0 var(--line),10px 26px 40px -22px var(--shade-2)}
+  .unica .carta{width:var(--pgw);grid-template-columns:1fr}
+  .sx .num{display:block}
+  .corrente{display:block;position:absolute;top:calc(var(--pgh) * .03);left:0;right:0;text-align:center;font-size:.75rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .sx .corrente{display:none}
+  .angolo.indietro{display:none}.sx .angolo.indietro,.u .angolo.indietro{display:block}
+  .angolo.avanti{display:none}.dx .angolo.avanti,.u .angolo.avanti{display:block}
+}
+.sx>.angolo.avanti,.dx>.angolo.indietro{display:none}
+.foglia{position:absolute;transform-style:preserve-3d;z-index:3}
+.foglia>.pag{backface-visibility:hidden}
+.foglia .retro{position:absolute;inset:0;background:var(--paper);border-radius:10px;transform:rotateY(180deg);backface-visibility:hidden;
+  background-image:linear-gradient(to right,var(--shade),transparent 12%)}
+.foglia .luce{position:absolute;inset:0;pointer-events:none;opacity:0;background:linear-gradient(90deg,transparent,var(--shade-2) 60%,transparent);border-radius:10px}
+
+/* ---------- tipografia: una scala sola, --fit come rete di sicurezza ---------- */
+.testo{display:flex;flex-direction:column;gap:calc(var(--fit) * var(--gap-t));max-height:100%;min-height:0;overflow:hidden}
+.occhiello{font-size:calc(var(--fit) * var(--fs-s));font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-text)}
+h1,h2{font-weight:800;font-variation-settings:"wdth" 108;letter-spacing:-.025em;line-height:1.05;text-wrap:balance}
+h1{font-size:calc(var(--fit) * var(--fs-h1))}
+h2{font-size:calc(var(--fit) * var(--fs-h2))}
+h2 em{font-style:normal;color:var(--accent-text)}
+.testo p,.testo li{font-size:calc(var(--fit) * var(--fs-p));color:var(--ink-2);text-wrap:pretty}
+.nota{font-size:calc(var(--fit) * var(--fs-s))!important;color:var(--muted)!important}
+.citazione{font-size:calc(var(--fit) * var(--fs-q))!important;font-weight:700;color:var(--ink)!important;border-left:3px solid var(--line);padding-left:12px}
+.citazione small{display:block;font-size:.8125rem;font-weight:600;color:var(--muted);margin-top:2px}
+.liste{list-style:none;display:grid;gap:8px}
+.liste li{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);padding:9px 14px;line-height:1.38}
+.liste b,.gira b,.voce b{display:block;color:var(--ink);font-weight:700}
+.punti{list-style:none;display:grid;gap:4px}
+.punti li{padding-left:18px;position:relative}
+.punti li::before{content:"";position:absolute;left:2px;top:.62em;width:8px;height:2px;border-radius:2px;background:var(--muted)}
+.tempo{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.tempo div{background:var(--paper-2);border-radius:var(--r-md);padding:9px 12px}
+.tempo h3{font-size:calc(var(--fit) * .8125rem);font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+.testo .tempo p{font-size:calc(var(--fit) * var(--fs-p) * .92);line-height:1.35}
+.schede{display:grid;gap:10px}
+.schede>div{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);padding:10px 14px}
+.schede h3,.colonne h3{font-size:calc(var(--fit) * .8125rem);font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:4px}
+.colonne{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.colonne li{list-style:none;font-size:calc(var(--fit) * var(--fs-p) * .9)!important;padding:5px 0;border-top:1px solid var(--line)}
+.tabella{display:grid;gap:8px}
+.tabella button{display:grid;grid-template-columns:minmax(6rem,auto) 1fr auto;gap:12px;align-items:center;width:100%;
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);padding:8px 14px;min-height:44px;transition:border-color var(--dur-1),transform var(--dur-1)}
+.tabella button:hover,.ind:hover,.voce:hover{border-color:var(--ink)}
+.tabella b{font-weight:800;font-size:calc(var(--fit) * var(--fs-p));color:var(--ink)}
+.tabella span{font-size:calc(var(--fit) * var(--fs-p) * .92);color:var(--ink-2);line-height:1.35}
+.tabella i,.fr{font-style:normal;color:var(--muted);font-weight:700}
+.chip{display:flex;flex-wrap:wrap;gap:6px}
+.chip span,.chip button{font-size:calc(var(--fit) * var(--fs-p) * .86);font-weight:600;padding:4px 10px;border-radius:var(--r-pill);background:var(--surface);border:1px solid var(--line);color:var(--ink);line-height:1.3}
+.chip button{min-height:36px}
+.chip button[aria-pressed="true"]{background:var(--ink);color:var(--surface);border-color:var(--ink)}
+.chip.ruoli span{background:var(--paper-2)}
+.contatti{display:grid;gap:4px;font-size:calc(var(--fit) * var(--fs-p))}
+.contatti b{font-size:calc(var(--fit) * var(--fs-q));font-weight:800}
+.contatti a{font-weight:700;text-underline-offset:3px;display:inline-block;padding-block:2px}
+.store{display:flex;flex-wrap:wrap;gap:8px}
+.store a{text-decoration:none;font-weight:700;font-size:calc(var(--fit) * 1rem);padding:0 16px;border-radius:var(--r-pill);border:1.5px solid currentColor;min-height:44px;display:inline-flex;align-items:center}
+
+/* schede che si girano */
+.carte{display:grid;gap:8px}
+.gira{display:block;width:100%;perspective:900px}
+.giro{display:grid;transition:transform .55s var(--ease-out);transform-style:preserve-3d}
+.giro>span{grid-area:1/1;backface-visibility:hidden;border:1px solid var(--line);border-radius:var(--r-md);padding:9px 14px;display:flex;flex-direction:column;justify-content:center;
+  font-size:calc(var(--fit) * var(--fs-p));color:var(--ink-2);line-height:1.38}
+.giro .f{background:var(--surface)}
+.giro .f small{font-size:.8125rem;font-weight:700;color:var(--muted);margin-top:2px}
+.giro .r{background:var(--paper-2);transform:rotateY(180deg);color:var(--ink)}
+.gira[aria-pressed="true"] .giro{transform:rotateY(180deg)}
+.gira:hover .f{border-color:var(--ink)}
+
+/* lista da spuntare */
+.spunta{display:grid;gap:8px}
+.voce{display:grid;grid-template-columns:26px 1fr;gap:12px;align-items:center;width:100%;background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);padding:9px 14px;min-height:44px;
+  font-size:calc(var(--fit) * var(--fs-p));color:var(--ink-2);line-height:1.35}
+.voce .box{width:24px;height:24px;border-radius:6px;border:2px solid var(--ink);display:grid;place-items:center;font-weight:800;color:var(--surface);font-size:.9rem}
+.voce[aria-pressed="true"]{border-color:var(--ink);background:var(--paper-2)}
+.voce[aria-pressed="true"] .box{background:var(--ink)}
+.voce[aria-pressed="true"] .box::after{content:"✓"}
+.esito{font-weight:700;color:var(--ink)!important}
+.impila{display:grid}.impila>*{grid-area:1/1;visibility:hidden}.impila>.on{visibility:inherit}
+.salti button{visibility:hidden}.salti button.vis{visibility:inherit}
+.salti{display:flex;flex-wrap:wrap;gap:6px}
+.salti button,.azione{min-height:40px;padding:0 14px;border-radius:var(--r-pill);background:var(--ink);color:var(--surface);font-weight:700;font-size:calc(var(--fit) * .9375rem)}
+.salti button:hover,.azione:hover{background:var(--ink-2)}
+
+/* indice */
+.indice-lista{display:grid;gap:6px}
+.ind{display:grid;grid-template-columns:1fr auto auto;gap:10px;align-items:center;width:100%;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:3px 12px;min-height:40px}
+.ind .mini{width:20px;height:34px;object-fit:cover;object-position:top;border-radius:4px;box-shadow:0 0 0 1px var(--line)}
+.ind .mini.vuota{background:var(--paper-2)}
+.ind-t{font-weight:700;font-size:calc(var(--fit) * var(--fs-p) * .95);color:var(--ink)}
+.pn{font-size:.8125rem;color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap}
+@container libro (max-aspect-ratio:999/1000){.ind .mini,.ind .fr{display:none}.ind{grid-template-columns:1fr auto;padding-left:10px;gap:6px}.indice-lista{grid-template-columns:1fr 1fr}
+  .ind-t{line-height:1.2}}
+.legenda{display:grid;gap:6px}
+.legenda li{list-style:none;padding-left:0}
+.legenda b{color:var(--ink)}
+
+/* simulatore */
+.sim-box{display:grid;gap:10px;background:var(--paper-2);border-radius:var(--r-md);padding:12px 14px}
+.pallini{display:flex;gap:6px;list-style:none}
+.pallini li{width:28px;height:6px;border-radius:6px;background:var(--line)}
+.pallini li.fatto{background:var(--muted)}
+.pallini li.ora{background:var(--ink)}
+.passo-n{font-size:calc(var(--fit) * .8125rem)!important;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)!important}
+.testo .passo-t{color:var(--ink)}
+.azione{justify-self:start}
+
+/* ---------- telefono ---------- */
+.fluttua{position:relative;height:var(--ph);aspect-ratio:760/1352;flex:none;animation:fluttua 6s ease-in-out infinite;perspective:1100px}
+@keyframes fluttua{0%,100%{translate:0 0}50%{translate:0 -6px}}
+.tel{position:relative;width:100%;height:100%;border-radius:calc(var(--ph) * .045);overflow:hidden;background:var(--paper-2);cursor:pointer;
+  box-shadow:0 0 0 1px var(--line),0 28px 48px -22px var(--shade-2),0 8px 16px -10px var(--shade);
+  transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .5s var(--ease-out);isolation:isolate}
+.tel[data-fermo]{cursor:default}
+.tel.scossa{animation:scossa .36s ease-in-out}
+@keyframes scossa{20%{translate:-6px 0}45%{translate:5px 0}70%{translate:-3px 0}}
+.set{position:absolute;inset:0;display:none}.set.on{display:block}
+.liv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:translateY(10px);transition:opacity var(--dur-3) var(--ease-out),transform var(--dur-3) var(--ease-out)}
+.liv.on{opacity:1;transform:none}
+.punto{position:absolute;transform:translate(-50%,-50%);min-width:44px;min-height:44px;border-radius:12px;z-index:3;opacity:0;pointer-events:none;
+  box-shadow:0 0 0 2px var(--surface),0 0 0 5px var(--ink);transition:opacity var(--dur-2) var(--ease-out)}
+.punto::after{content:"";position:absolute;inset:-5px;border-radius:15px;border:3px solid var(--ink);animation:pulsa 1.6s var(--ease-out) infinite}
+.punto.vis{opacity:1;pointer-events:auto}
+.punto span{position:absolute;left:2px;top:-13px;width:26px;height:26px;border-radius:50%;background:var(--ink);color:var(--surface);font-size:.875rem;font-weight:800;
+  display:grid;place-items:center;box-shadow:0 0 0 2px var(--surface)}
+@keyframes pulsa{from{transform:scale(1);opacity:.8}to{transform:scale(1.2);opacity:0}}
+.dito{position:absolute;width:26px;height:26px;margin:-13px 0 0 -13px;border-radius:50%;background:var(--shade-2);border:2px solid var(--surface);
+  box-shadow:0 4px 12px var(--shade-2);z-index:4;opacity:0;transform:scale(1.4);transition:opacity var(--dur-1),transform var(--dur-1);pointer-events:none}
+.dito.giu{opacity:1;transform:scale(.85)}
+.fumetto{position:absolute;left:3%;right:3%;bottom:4%;z-index:5;background:var(--surface);color:var(--ink);border:1.5px solid var(--ink);border-radius:12px;
+  padding:5px 9px;font-size:clamp(.8125rem,calc(var(--ph) * .032),1.0625rem);line-height:1.25;font-weight:600;box-shadow:0 6px 16px var(--shade-2);pointer-events:none}
+.fumetto:empty{display:none}
+.dopo{position:absolute;left:50%;bottom:5%;translate:-50% 0;z-index:6;display:none;width:max-content;max-width:94%;min-height:44px;padding:7px 14px;border-radius:14px;text-wrap:balance;
+  background:var(--accent);color:var(--on-accent);font-weight:800;font-size:clamp(.875rem,calc(var(--ph) * .03),1.0625rem);line-height:1.2;text-align:center;
+  box-shadow:0 0 0 3px var(--surface),0 8px 18px var(--shade-2)}
+.dopo.vis{display:block}
+.dopo:hover{background:var(--accent-dark)}
+.fumetto.su{bottom:auto;top:calc(4% + 22px)}
+/* Provalo tu: anche il fumetto porta avanti · accent-text/surface 5,3 */
+.fumetto.tocca{pointer-events:auto;cursor:pointer}
+.fumetto .av{display:inline-block;margin-left:4px;padding:0 8px;border:1.5px solid var(--accent-text);border-radius:var(--r-pill);color:var(--accent-text);font-weight:800;white-space:nowrap}
+.fumetto.tocca:hover .av{background:var(--accent-dark);border-color:var(--accent-dark);color:var(--on-accent)}
+.fumetto b{font-weight:800}
+.timbro{position:absolute;left:50%;top:40%;translate:-50% -50%;rotate:-8deg;z-index:4;background:var(--surface);color:var(--ink);border:3px solid var(--ink);border-radius:10px;
+  padding:6px 12px;font-weight:800;font-size:max(.875rem,calc(var(--ph) * .05));white-space:nowrap;display:none}
+.timbro.vis{display:block}
+.es{position:absolute;right:6px;top:6px;z-index:5;font-size:.75rem;font-weight:700;color:var(--ink);background:var(--surface);
+  border:1px solid var(--line);border-radius:var(--r-pill);padding:2px 9px;box-shadow:0 2px 6px var(--shade);white-space:nowrap}
+
+/* ---------- copertina e quarta: carta crema come le pagine interne, terracotta solo come accento ----------
+ * contrasto: ink/paper 13,65 · ink-2/paper 8,73 · accent-text/paper 4,93 (occhiello, parola in evidenza)
+ *   white/accent 5,07 (tasti degli store) · white/accent-dark 7,4 (tasto al passaggio) · ink/surface 14,59 (contatti) */
+.unica .carta{padding:0;grid-template-columns:1fr;grid-template-rows:1fr}
+.pag.u{position:relative;height:100%;background:var(--paper);color:var(--ink);display:flex;flex-direction:column;justify-content:center;gap:clamp(12px,2.4cqh,22px);
+  padding:26px 20px 44px;border-radius:12px;--ph:min(41cqh,calc((100cqw - 56px) / 1))}
+.pag.u::before{content:"";position:absolute;left:20px;top:0;width:56px;height:6px;border-radius:0 0 4px 4px;background:var(--accent)}
+.u .marchio-c{font-weight:800;font-size:1.375rem;letter-spacing:-.02em;font-variation-settings:"wdth" 105;color:var(--ink)}
+.u h1 em,.u h2 em{font-style:normal;color:var(--accent-text)}
+.u .testo p.sotto{font-size:calc(var(--fit) * var(--fs-p));color:var(--ink-2)}
+.u .contatti{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:var(--r-md);padding:10px 14px;color:var(--ink)}
+.u .contatti a{color:var(--ink)}
+.u .store a{background:var(--accent);color:var(--on-accent);border-color:var(--accent)}
+.u .store a:hover{background:var(--accent-dark);border-color:var(--accent-dark)}
+.duo{position:relative;height:var(--ph);width:calc(var(--ph) * .95);align-self:center;flex:none}
+.duo .fluttua{position:absolute;top:0;height:calc(var(--ph) * .94)}
+.duo .fluttua:first-child{left:0;rotate:-5deg}
+.duo .fluttua:last-child{right:0;top:calc(var(--ph) * .06);rotate:5deg;animation-delay:-3s}
+.duo .es{display:none}
+/* copertina: carta crema, una tacca terracotta sopra il marchio, titolo in inchiostro con le parole chiave in accent-text */
+.cop .carta{--ph:min(calc(100cqh - 380px),560px)}
+.cop .pag.dx{order:-1;display:flex;flex-direction:column;gap:10px}
+.cop .marchio-c::before{content:"";display:block;width:56px;height:6px;border-radius:3px;background:var(--accent);margin-bottom:10px}
+.cop .num{display:none}
+.cop .pag.sx{display:grid;place-items:center}
+.cop .marchio-c{font-weight:800;font-size:1.375rem;letter-spacing:-.02em;font-variation-settings:"wdth" 105;color:var(--ink)}
+.cop h1 em{font-style:normal;color:var(--accent-text)}
+.cop .testo p.sotto{color:var(--ink-2)}
+.cop .sx .num{display:none!important}
+@container libro (min-aspect-ratio:1/1){
+  .cop .carta{--ph:min(calc(100cqh - 90px),36cqw)}
+  .cop .pag.sx{padding:14px}
+  .cop .pag.dx{order:0;justify-content:center}
+}
+@container libro (max-height:600px) and (max-aspect-ratio:1/1){.cop .carta{--ph:28cqh}}
+@container libro (min-width:880px) and (min-aspect-ratio:13/10){
+  .cop .carta{--ph:min(calc(var(--pgh) * .8),calc(var(--pgw) * .86))}
+  .cop .dx .num{display:block}
+  .quarta h2{font-size:calc(var(--fit) * var(--fs-h2) * .85)}
+  .pag.u{gap:12px;border-radius:4px 12px 12px 4px;padding:calc(var(--pgh) * .05) calc(var(--pgw) * .09) calc(var(--pgh) * .07);
+    background-image:linear-gradient(to right,var(--shade),transparent 5%);
+    box-shadow:1px 1px 0 var(--line),3px 2px 0 var(--paper),4px 3px 0 var(--line),6px 4px 0 var(--paper),7px 5px 0 var(--line),10px 26px 40px -22px var(--shade-2)}
+  .pag.u::before{left:calc(var(--pgw) * .09)}
+}
+
+/* ---------- comandi ---------- */
+.comandi{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:center;gap:12px;
+  padding:6px clamp(12px,3vw,32px) max(6px,env(safe-area-inset-bottom));background:var(--paper);border-top:1px solid var(--line)}
+.comandi .vai{min-height:44px;padding:0 16px;border-radius:var(--r-pill);font-weight:700;font-size:1rem;display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+#indietro{border:1.5px solid var(--line)}
+#indietro:hover{border-color:var(--ink)}
+#indietro:disabled{opacity:.4;cursor:default}
+#avanti{background:var(--accent);color:var(--on-accent)}
+#avanti:hover{background:var(--accent-dark)}
+.sezioni{display:flex;gap:4px;min-width:0}
+.sezioni button{flex:1 1 0;min-width:0;height:40px;display:flex;align-items:center}
+.sezioni button::before{content:"";display:block;width:100%;height:3px;border-radius:3px;background:var(--line);transition:background-color var(--dur-2)}
+.sezioni button.fatto::before{background:var(--muted)}
+.sezioni button.ora::before{background:var(--muted);height:4px}
+@media (max-width:480px){#indietro .t{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}#indietro{padding:0 14px}}
+
+/* la pagina che compare */
+.slide.entra .dx .testo>*,.slide.entra .sx .testo>*,.slide.entra .u .testo>*{animation:sale .55s var(--ease-out) both}
+.slide.entra .testo>*:nth-child(2){animation-delay:.06s}.slide.entra .testo>*:nth-child(3){animation-delay:.12s}
+.slide.entra .testo>*:nth-child(4){animation-delay:.18s}.slide.entra .testo>*:nth-child(n+5){animation-delay:.24s}
+@keyframes sale{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+
+@media (prefers-reduced-motion:reduce){
+  .fluttua,.punto::after,.tel.scossa{animation:none}.tel{transition:none;transform:none}
+  .liv{transition:none;transform:none}.giro{transition:none}
+  .gira[aria-pressed="true"] .giro{transform:none}.gira[aria-pressed="true"] .f{visibility:hidden}.gira .r{transform:none;visibility:hidden}.gira[aria-pressed="true"] .r{visibility:inherit}
+  .slide.entra .testo>*{animation:none!important}
+}
 </style>
 </head>
 <body>
-<div class="libro-wrap"><div id="libro">
-
-  <!-- 1 copertina -->
-  <div class="page" data-density="hard"><div class="pag cop">
-    <div class="marchio">RISTO<b>NEXT</b></div>
-    <div>
-      <div class="etichetta">Cartella per la stampa · Ottobre 2026</div>
-      <h1>Il turno<br>giusto,<br>la persona<br>giusta.</h1>
-      <p class="sotto">L'app italiana che mette in contatto camerieri, cuochi e baristi con i locali della loro zona.</p>
-    </div>
-    <div class="sfoglia">Sfoglia →</div>
-  </div></div>
-
-  <!-- 2 cos'e' -->
-  <div class="page"><div class="pag"><div class="filo"></div>
-    <div class="etichetta">Che cos'è</div>
-    <h2>Un posto solo per chi lavora in sala, in cucina e al bar.</h2>
-    <p>RistoNext è un'app per iPhone e Android, nata in Italia per la ristorazione e l'accoglienza.</p>
-    <p>Da una parte ci sono i <span class="oro">locali</span>: ristoranti, trattorie, bar, hotel, pizzerie. Pubblicano gli annunci, gestiscono i turni e trovano un extra quando qualcuno manca.</p>
-    <p>Dall'altra ci sono i <span class="oro">professionisti</span>: camerieri, cuochi, baristi, personale di sala e di cucina. Vedono gli annunci della loro zona, con la paga scritta, e capiscono subito quanto sono adatti.</p>
-    <p>In mezzo c'è una percentuale di compatibilità, calcolata tra il profilo e l'annuncio prima che le due parti si incontrino.</p>
-    <div class="num">02</div>
-  </div></div>
-
-  <!-- 3 problema -->
-  <div class="page chiara"><div class="pag"><div class="filo"></div>
-    <div class="etichetta">Il problema</div>
-    <h2>Ogni stagione, la stessa storia.</h2>
-    <div class="coppia">
-      <div class="box"><h3>Per i locali</h3><p style="color:var(--avorio)">Il sabato sera manca una persona in sala. L'extra confermato non si presenta. I curriculum arrivano da chi abita a cento chilometri o non ha mai fatto il mestiere.</p></div>
-      <div class="box"><h3>Per chi lavora</h3><p style="color:var(--avorio)">Annunci vaghi, paga "da definire", telefonate a vuoto. Nessun modo di far vedere cosa si sa fare davvero, oltre a un foglio con l'elenco dei posti dove si è stati.</p></div>
-    </div>
-    <p style="margin-top:14px">RistoNext parte da qui: mettere insieme le persone giuste, nel posto giusto, nel turno giusto.</p>
-    <div class="num">03</div>
-  </div></div>
-
-  <!-- 4 locali: candidati -->
-  <div class="page"><div class="pag funz"><div class="filo"></div>
-    <div class="testo">
-      <div class="etichetta">Per i locali · 1</div>
-      <h2>I candidati, già in ordine.</h2>
-      <p>Chi cerca personale vede i professionisti disponibili nella sua zona, ordinati per compatibilità con l'annuncio.</p>
-      <ul class="punti">
-        <li>La percentuale su ogni candidato</li>
-        <li>Il profilo completo con un tocco</li>
-      </ul>
-    </div>
-    <div class="tel"><img src="img/loc-00-home.jpg" alt="Schermata Candidati con le percentuali di compatibilità"></div>
-    <div class="num">04</div>
-  </div></div>
-
-  <!-- 5 locali: paga -->
-  <div class="page"><div class="pag funz"><div class="filo"></div>
-    <div class="testo">
-      <div class="etichetta">Per i locali · 2</div>
-      <h2>La paga si scrive. Sempre.</h2>
-      <p>Un annuncio senza retribuzione non si pubblica: il campo è obbligatorio.</p>
-      <ul class="punti">
-        <li>Contratto: tempo pieno, part-time, stagionale</li>
-        <li>Lingue richieste e tipo di squadra</li>
-        <li>Regione e città, per arrivare a chi è vicino</li>
-      </ul>
-    </div>
-    <div class="tel"><img src="img/paga-vuota.jpg" alt="Nuovo annuncio: la retribuzione è obbligatoria"></div>
-    <div class="num">05</div>
-  </div></div>
-
-  <!-- 6 locali: turno scoperto -->
-  <div class="page"><div class="pag funz"><div class="filo"></div>
-    <div class="testo">
-      <div class="etichetta">Per i locali · 3</div>
-      <h2>Manca uno in sala? Si vede chi può venire.</h2>
-      <p>Il calendario segna i turni scoperti. Un tocco e compaiono le persone disponibili quella sera, con distanza e compenso.</p>
-      <ul class="punti">
-        <li>Turni della settimana in una lavagna</li>
-        <li>"Manca 1 · Sala · cena": chi può venire</li>
-      </ul>
-    </div>
-    <div class="tel"><img src="img/cal-chi-puo.jpg" alt="Calendario con il turno scoperto e chi può venire"></div>
-    <div class="num">06</div>
-  </div></div>
-
-  <!-- 7 locali: extra -->
-  <div class="page"><div class="pag funz"><div class="filo"></div>
-    <div class="testo">
-      <div class="etichetta">Per i locali · 4</div>
-      <h2>L'extra si propone con data, ruolo e compenso.</h2>
-      <p>La proposta arriva al professionista con tutto scritto: giorno, fascia, compenso e un messaggio. Lui accetta o no, e il calendario si aggiorna.</p>
-      <ul class="punti">
-        <li>Extra disponibili giorno per giorno</li>
-        <li>Proposta d'ingaggio in un passaggio</li>
-      </ul>
-    </div>
-    <div class="tel"><img src="img/extra-proposta-ingaggio.jpg" alt="Proposta di ingaggio per un extra"></div>
-    <div class="num">07</div>
-  </div></div>
-
-  <!-- 8 locali: colloquio -->
-  <div class="page"><div class="pag funz"><div class="filo"></div>
-    <div class="testo">
-      <div class="etichetta">Per i locali · 5</div>
-      <h2>Contatto, colloquio, assunzione. In ordine.</h2>
-      <p>Dalla scheda del candidato si sblocca il contatto, si fissa il colloquio e si segna l'assunzione. Ogni passo arriva al candidato come notifica.</p>
-      <ul class="punti">
-        <li>Chat interna con il candidato</li>
-        <li>Colloquio con data e ora</li>
-      </ul>
-    </div>
-    <div class="tel"><img src="img/loc-12-colloquio-avviso.jpg" alt="Profilo con il colloquio fissato"></div>
-    <div class="num">08</div>
-  </div></div>
-
-  <!-- 9 pro: annunci -->
-  <div class="page chiara"><div class="pag funz"><div class="filo"></div>
-    <div class="testo">
-      <div class="etichetta">Per chi lavora · 1</div>
-      <h2>Annunci con la percentuale e la paga.</h2>
-      <p>Ogni annuncio dice quanto è compatibile con il tuo profilo, dove si trova e quanto paga. Niente "retribuzione da definire".</p>
-      <ul class="punti">
-        <li>Filtri per regione, città e area: sala, bar, cucina…</li>
-        <li>Soglia minima di compatibilità</li>
-      </ul>
-    </div>
-    <div class="tel"><img src="img/pro-01-annunci.jpg" alt="Annunci con la percentuale di compatibilità"></div>
-    <div class="num">09</div>
-  </div></div>
-
-  <!-- 10 pro: dettaglio -->
-  <div class="page chiara"><div class="pag funz"><div class="filo"></div>
-    <div class="testo">
-      <div class="etichetta">Per chi lavora · 2</div>
-      <h2>Tutto scritto, prima di candidarsi.</h2>
-      <p>Locale, contratto, città, retribuzione e descrizione della posizione. Ci si candida con un tocco, oppure si scrive al locale.</p>
-    </div>
-    <div class="tel"><img src="img/pro-02-dettaglio.jpg" alt="Scheda di un annuncio con la retribuzione"></div>
-    <div class="num">10</div>
-  </div></div>
-
-  <!-- 11 pro: notifiche -->
-  <div class="page chiara"><div class="pag funz"><div class="filo"></div>
-    <div class="testo">
-      <div class="etichetta">Per chi lavora · 3</div>
-      <h2>Sai sempre a che punto sei.</h2>
-      <p>Una notifica quando un locale ti contatta, quando fissa un colloquio, quando cerca un extra vicino a te e quando ti assume.</p>
-    </div>
-    <div class="tel"><img src="img/pro-09-notifiche-colloquio.jpg" alt="Notifiche: colloquio fissato e contatti"></div>
-    <div class="num">11</div>
-  </div></div>
-
-  <!-- 12 pro: calendario -->
-  <div class="page chiara"><div class="pag funz"><div class="filo"></div>
-    <div class="testo">
-      <div class="etichetta">Per chi lavora · 4</div>
-      <h2>Il tuo calendario, i tuoi extra.</h2>
-      <p>Turni, colloqui e giornate libere in un posto. Una giornata libera si rende disponibile come extra, e i locali vicini lo vedono.</p>
-    </div>
-    <div class="tel"><img src="img/pro-mio-calendario.jpg" alt="Calendario del professionista"></div>
-    <div class="num">12</div>
-  </div></div>
-
-  <!-- 13 mappa -->
-  <div class="page chiara"><div class="pag"><div class="filo"></div>
-    <div class="etichetta">Mappa delle funzioni</div>
-    <h2>Cosa c'è dentro.</h2>
-    <div class="mappa">
-      <div class="col"><h3>Per i locali</h3><ul>
-        <li>Annunci con paga obbligatoria</li>
-        <li>Candidati ordinati per compatibilità</li>
-        <li>Contatto, colloquio, assunzione</li>
-        <li>Chat con i candidati</li>
-        <li>Calendario dei turni della squadra</li>
-        <li>Turni scoperti e "chi può venire"</li>
-        <li>Proposte d'ingaggio per gli extra</li>
-      </ul></div>
-      <div class="col"><h3>Per chi lavora</h3><ul>
-        <li>Annunci della zona con la %</li>
-        <li>Filtri per regione, città, area</li>
-        <li>Candidatura in un tocco</li>
-        <li>Notifiche su ogni passaggio</li>
-        <li>Chat con i locali</li>
-        <li>Calendario personale</li>
-        <li>Disponibilità come extra</li>
-        <li>Lingue e tipo di squadra preferito</li>
-      </ul></div>
-    </div>
-    <div class="num">13</div>
-  </div></div>
-
-  <!-- 14 quarta -->
-  <div class="page" data-density="hard"><div class="pag quarta">
-    <div class="marchio">RISTO<b>NEXT</b></div>
-    <div>
-      <div class="etichetta">Quanto costa</div>
-      <div class="costo">
-        <p>Per chi cerca lavoro è <span class="oro">gratis</span>.</p>
-        <p>Per i locali pubblicare i turni e gestire squadra ed extra è gratuito. Gli abbonamenti si scelgono solo se servono.</p>
-      </div>
-    </div>
-    <div>
-      <div class="etichetta">Dove trovarla</div>
-      <div class="link">
-        <a href="https://apps.apple.com/it/app/ristonext/id6762455597?ct=stampa&amp;mt=8">App Store</a> ·
-        <a href="https://play.google.com/store/apps/details?id=dev.a0.apps.ristonext493&amp;referrer=utm_source%3Dstampa%26utm_medium%3Dorganico">Google Play</a><br>
-        <a href="https://ristonext.com">ristonext.com</a> · <a href="https://instagram.com/ristonext">@ristonext</a><br>
-        Contatti per la stampa: <a href="mailto:info@ristonext.com">info@ristonext.com</a><br>
-        Michele Ricciardi, fondatore
-      </div>
-    </div>
-    <div>
-      <div class="etichetta">Consulenza</div>
-      <div class="link">Seguiamo anche i locali con una consulenza su marketing, personale, operatività e organizzazione e, se serve, sui conti. Scriveteci per parlarne.</div>
-    </div>
-  </div></div>
-
-</div></div>
-
-<div class="comandi">
-  <button id="ind" aria-label="Pagina precedente">← Indietro</button>
-  <span id="conta">1 / 14</span>
-  <button id="ava" aria-label="Pagina successiva">Avanti →</button>
-</div>
-
-<script src="https://cdn.jsdelivr.net/npm/page-flip@2.0.7/dist/js/page-flip.browser.js"></script>
+<header class="testata"><a class="marchio" href="../">Risto<em>Next</em></a><p class="dove" id="dove" aria-live="polite"></p><button type="button" id="vai-indice">Indice</button></header>
+<main id="libro" aria-roledescription="libretto" aria-label="RistoNext · Guida rapida per i locali">
+<section class="slide cop" data-sez="Copertina" data-tit="Guida rapida" aria-roledescription="pagina"><div class="carta"><div class="pag sx"><div class="duo"><div class="fluttua"><div class="tel" data-fermo="1"><img class="liv on" src="img/locale-annuncio-05.webp" data-t="23.8,93.8,39.2,7.7" data-f="Il contratto, poi «Pubblica annuncio». Senza paga non parte: il primo filtro lo fa l&#x27;annuncio." alt="Annuncio con la retribuzione e Pubblica annuncio" decoding="async" width="760" height="1352"></div><span class="es">Esempio</span></div><div class="fluttua"><div class="tel" data-fermo="1"><img class="liv on" src="img/locale-turno-scoperto-02.webp" data-t="26.6,93.6,46.8,12.7" data-f="Il buco è segnato sul calendario, col reparto. Tocca «Chi può venire»." alt="Calendario: Mancano 2, Cucina, Chi può venire" decoding="async" width="760" height="1352"></div><span class="es">Esempio</span></div></div><span class="num" aria-hidden="true"></span></div><div class="pag dx"><p class="marchio-c">Risto<em>Next</em></p><div class="testo"><p class="occhiello">Brochure per i locali · Guida rapida</p><h1>Prova RistoNext <em>prima di scaricarla.</em></h1><p class="sotto">Sei percorsi dell'app vera, dentro il telefono: dall'annuncio al riepilogo del mese. Li guardi andare da soli o li provi tu, e sai cosa fa prima di installarla.</p><p class="nota">Le schermate sono dell'app vera, con profili di prova.</p></div><button class="angolo avanti" type="button" aria-label="Pagina successiva"></button><span class="num" aria-hidden="true"></span></div></div></section>
+<section class="slide indice" data-sez="Indice" data-tit="Sei percorsi" aria-roledescription="pagina"><div class="carta"><div class="pag sx"><span class="corrente" aria-hidden="true">RistoNext</span><div class="testo"><p class="occhiello">Sei percorsi</p><h2>Sei cose <em>che fai in pochi tocchi.</em></h2><p>Tocca un percorso per andarci.</p><ul class="legenda nota"><li><b>Automatico</b> · il telefono fa da solo i passaggi. Puoi fermarlo e ripetere.</li><li><b>Provalo tu</b> · tocchi il tasto col numero, come nell'app.</li></ul></div><button class="angolo indietro" type="button" aria-label="Pagina precedente"></button><span class="num" aria-hidden="true"></span></div><div class="pag dx"><span class="corrente" aria-hidden="true">Indice</span><div class="testo"><div class="indice-lista"><button type="button" class="ind" data-vai="Annuncio"><span class="ind-t">Annuncio</span><span class="pn" data-pn="Annuncio"></span><span aria-hidden="true" class="fr">→</span></button><button type="button" class="ind" data-vai="Candidati e colloquio"><span class="ind-t">Candidati e colloquio</span><span class="pn" data-pn="Candidati e colloquio"></span><span aria-hidden="true" class="fr">→</span></button><button type="button" class="ind" data-vai="Turni"><span class="ind-t">Turni</span><span class="pn" data-pn="Turni"></span><span aria-hidden="true" class="fr">→</span></button><button type="button" class="ind" data-vai="Turno scoperto ed extra"><span class="ind-t">Turno scoperto ed extra</span><span class="pn" data-pn="Turno scoperto ed extra"></span><span aria-hidden="true" class="fr">→</span></button><button type="button" class="ind" data-vai="Squadra e riepilogo"><span class="ind-t">Squadra e riepilogo</span><span class="pn" data-pn="Squadra e riepilogo"></span><span aria-hidden="true" class="fr">→</span></button><button type="button" class="ind" data-vai="Contatti"><span class="ind-t">Contatti</span><span class="pn" data-pn="Contatti"></span><span aria-hidden="true" class="fr">→</span></button></div></div><button class="angolo avanti" type="button" aria-label="Pagina successiva"></button><span class="num" aria-hidden="true"></span></div></div></section>
+<section class="slide funz" data-sez="Annuncio" data-tit="Pubblicare un annuncio" aria-roledescription="pagina"><div class="carta"><div class="pag sx"><span class="corrente" aria-hidden="true">RistoNext</span><div class="scena"><div class="guida"><div class="seg modo" role="group" aria-label="Come vuoi vedere il percorso"><button type="button" data-modo="auto" aria-pressed="true">Automatico</button><button type="button" data-modo="prova" aria-pressed="false">Provalo tu</button></div><button type="button" class="tondo ripeti" aria-label="Ripeti dal primo passo">↺</button><button type="button" class="tondo pausa" aria-pressed="false"><span class="ic" aria-hidden="true">❚❚</span><span class="t">Pausa</span></button></div><p class="aiuto"><span>Automatico: va da solo</span><span class="pt" aria-hidden="true"> · </span><span>Provalo tu: tocca il tasto numerato</span></p><div class="fluttua"><div class="tel"><img class="liv on" src="img/locale-annuncio-01.webp" data-t="50.0,93.8,91.6,7.7" data-f="I tuoi annunci, tutti in una lista. Il tasto in fondo ne crea uno." alt="I miei annunci, col tasto per crearne uno" decoding="async" width="760" height="1352"><img class="liv" src="img/locale-annuncio-02.webp" data-t="19.1,50.4,13.4,5.3" data-f="Città e reparto: ogni reparto ha i suoi ruoli. Qui scegli la sala." alt="Annuncio da compilare: città e reparto" decoding="async" width="760" height="1352"><img class="liv" src="img/locale-annuncio-03.webp" data-t="35.4,48.2,38.9,5.3" data-f="Il ruolo dall&#x27;elenco dell&#x27;app, non a parole. Chi legge sa subito se fa per lui." alt="Annuncio da compilare: scelta del ruolo" decoding="async" width="760" height="1352"><img class="liv" src="img/locale-annuncio-04.webp" data-t="40.8,43.0,11.6,6.5" data-f="La paga e quante persone servono. È la riga che ti evita i colloqui che finiscono sulla cifra." alt="Annuncio da compilare: retribuzione e persone che servono" decoding="async" width="760" height="1352"><img class="liv" src="img/locale-annuncio-05.webp" data-t="23.8,93.8,39.2,7.7" data-f="Il contratto, poi «Pubblica annuncio». Senza paga non parte: il primo filtro lo fa l&#x27;annuncio." alt="Annuncio da compilare: forma contrattuale e Pubblica annuncio" decoding="async" width="760" height="1352"><img class="liv" src="img/locale-annuncio-06.webp" data-f="Fatto: l&#x27;annuncio è pubblicato. Le candidature le ritrovi nei tuoi annunci." alt="L&#x27;annuncio pubblicato" decoding="async" width="760" height="1352"><button class="punto" type="button" aria-label="Il tasto da toccare"><span>1</span></button><span class="dito" aria-hidden="true"></span><p class="fumetto" aria-live="polite"></p><button type="button" class="dopo"></button></div><span class="es">Esempio</span></div></div><button class="angolo indietro" type="button" aria-label="Pagina precedente"></button><span class="num" aria-hidden="true"></span></div><div class="pag dx"><span class="corrente" aria-hidden="true">Annuncio</span><div class="testo"><p class="occhiello">Percorso 1 di 6 · Pubblicare un annuncio</p><h2>Un annuncio <em>in sei tocchi.</em></h2><p>Città, reparto, ruolo, paga, contratto. Poi «Pubblica annuncio». Chi si candida ha già letto la paga: niente colloqui che finiscono sulla cifra.</p><ul class="punti piu"><li>La paga è obbligatoria</li><li>I ruoli sono quelli dell'app, per ogni reparto</li></ul></div><button class="angolo avanti" type="button" aria-label="Pagina successiva"></button><span class="num" aria-hidden="true"></span></div></div></section>
+<section class="slide funz" data-sez="Candidati e colloquio" data-tit="Candidati e colloquio" aria-roledescription="pagina"><div class="carta"><div class="pag sx"><span class="corrente" aria-hidden="true">RistoNext</span><div class="scena"><div class="guida"><div class="seg modo" role="group" aria-label="Come vuoi vedere il percorso"><button type="button" data-modo="auto" aria-pressed="true">Automatico</button><button type="button" data-modo="prova" aria-pressed="false">Provalo tu</button></div><button type="button" class="tondo ripeti" aria-label="Ripeti dal primo passo">↺</button><button type="button" class="tondo pausa" aria-pressed="false"><span class="ic" aria-hidden="true">❚❚</span><span class="t">Pausa</span></button></div><p class="aiuto"><span>Automatico: va da solo</span><span class="pt" aria-hidden="true"> · </span><span>Provalo tu: tocca il tasto numerato</span></p><div class="fluttua"><div class="tel"><img class="liv on" src="img/locale-colloqui-02.webp" data-t="34.2,80.5,53.2,6.2" data-f="Apri le candidature dell&#x27;annuncio. Sono tutte qui, non sparse tra mail e messaggi." alt="I tuoi annunci con le candidature" decoding="async" width="760" height="1352"><img class="liv" src="img/locale-colloqui-03.webp" data-t="50.0,72.3,91.6,55.5" data-f="Scegli la persona da sentire. In cima c&#x27;è la più compatibile." alt="Candidati in ordine di compatibilità" decoding="async" width="760" height="1352"><img class="liv" src="img/locale-colloqui-04.webp" data-t="50.0,43.5,82.6,6.8" data-f="Dalla scheda: «Fissa colloquio». Niente messaggi avanti e indietro per trovare un orario." alt="Scheda: Fissa colloquio" decoding="async" width="760" height="1352"><img class="liv" src="img/locale-colloqui-05.webp" data-t="50.0,55.0,73.7,7.0" data-f="Prima la data. Scegli un giorno in cui ci sei davvero." alt="Fissa un colloquio: data" decoding="async" width="760" height="1352"><img class="liv" src="img/locale-colloqui-06.webp" data-t="73.2,62.1,11.1,6.2" data-f="Scegli il giorno sul calendario. Resta scritto, non affidato alla memoria." alt="Il calendario per la data" decoding="async" width="760" height="1352"><img class="liv" src="img/locale-colloqui-07.webp" data-t="50.0,66.6,73.7,7.0" data-f="Poi l&#x27;orario. Lontano dal servizio, così il colloquio lo fai con calma." alt="Fissa un colloquio: orario" decoding="async" width="760" height="1352"><img class="liv" src="img/locale-colloqui-08.webp" data-t="69.9,74.6,36.1,6.8" data-f="Scegli l&#x27;ora e conferma. Un tocco, nessuna telefonata." alt="Scelta dell&#x27;orario" decoding="async" width="760" height="1352"><img class="liv" src="img/locale-colloqui-09.webp" data-t="69.3,76.5,35.0,6.8" data-f="Ricontrolli data e ora, poi confermi. Quello che vedi è quello che riceve la persona." alt="Conferma del colloquio" decoding="async" width="760" height="1352"><img class="liv" src="img/locale-colloqui-10.webp" data-f="Fatto: la persona riceve la notifica e risponde. Sai chi ha confermato prima di aspettarlo." alt="Colloquio fissato: la persona ha ricevuto la notifica" decoding="async" width="760" height="1352"><button class="punto" type="button" aria-label="Il tasto da toccare"><span>1</span></button><span class="dito" aria-hidden="true"></span><p class="fumetto" aria-live="polite"></p><button type="button" class="dopo"></button></div><span class="es">Esempio</span></div></div><button class="angolo indietro" type="button" aria-label="Pagina precedente"></button><span class="num" aria-hidden="true"></span></div><div class="pag dx"><span class="corrente" aria-hidden="true">Candidati e colloquio</span><div class="testo"><p class="occhiello">Percorso 2 di 6 · Candidati e colloquio</p><h2>Dalla candidatura <em>al colloquio fissato.</em></h2><p>Apri le candidature, scegli la persona, fissi data e ora. Le arriva la notifica e tu sai chi ha confermato prima di aspettarlo.</p><ul class="punti piu"><li>Le persone sono in ordine di compatibilità</li><li>Se cambi orario, l'avviso parte da solo</li></ul></div><button class="angolo avanti" type="button" aria-label="Pagina successiva"></button><span class="num" aria-hidden="true"></span></div></div></section>
+<section class="slide funz" data-sez="Turni" data-tit="I turni della settimana" aria-roledescription="pagina"><div class="carta"><div class="pag sx"><span class="corrente" aria-hidden="true">RistoNext</span><div class="scena"><div class="guida"><div class="seg modo" role="group" aria-label="Come vuoi vedere il percorso"><button type="button" data-modo="auto" aria-pressed="true">Automatico</button><button type="button" data-modo="prova" aria-pressed="false">Provalo tu</button></div><button type="button" class="tondo ripeti" aria-label="Ripeti dal primo passo">↺</button><button type="button" class="tondo pausa" aria-pressed="false"><span class="ic" aria-hidden="true">❚❚</span><span class="t">Pausa</span></button></div><p class="aiuto"><span>Automatico: va da solo</span><span class="pt" aria-hidden="true"> · </span><span>Provalo tu: tocca il tasto numerato</span></p><div class="fluttua"><div class="tel"><img class="liv on" src="img/locale-turni-02.webp" data-t="50.0,29.9,93.7,6.5" data-f="Dal calendario: «Fai i turni dello staff». Da qui parte tutta la settimana." alt="Calendario: Fai i turni dello staff" decoding="async" width="760" height="1352"><img class="liv" src="img/g-412x915-3-turni-piede.webp" data-t="73.5,15.7,45.0,5.5" data-f="La settimana in griglia: giorni in riga, servizi in colonna. Apri «Persone»." alt="Turni della settimana in griglia: giorni in riga, servizi in colonna" decoding="async" width="760" height="1352"><img class="liv" src="img/g-390x844-7-persone.webp" data-t="55.7,53.1,12.0,8.5" data-f="Una riga per persona, un giorno per colonna. Tocca un giorno." alt="Turni per persona: una riga per persona, una colonna per giorno" decoding="async" width="760" height="1352"><img class="liv" src="img/g-412x915-7-persone-foglio.webp" data-f="Per quel giorno: «Metti riposo» oppure lo metti in un turno. Lo decidi tu." alt="Il giorno di una persona: Metti riposo oppure mettilo in un turno" decoding="async" width="760" height="1352"><button class="punto" type="button" aria-label="Il tasto da toccare"><span>1</span></button><span class="dito" aria-hidden="true"></span><p class="fumetto" aria-live="polite"></p><button type="button" class="dopo"></button></div><span class="es">Esempio</span></div></div><button class="angolo indietro" type="button" aria-label="Pagina precedente"></button><span class="num" aria-hidden="true"></span></div><div class="pag dx"><span class="corrente" aria-hidden="true">Turni</span><div class="testo"><p class="occhiello">Percorso 3 di 6 · I turni della settimana</p><h2>La settimana <em>in una griglia.</em></h2><p>Giorni in riga, servizi in colonna, in rosso quelli da riempire. In «Persone» tocchi un giorno: riposo o turno. Ognuno riceve il suo con la notifica, e smetti di rispondere a «quando lavoro?».</p><ul class="punti piu"><li>Si copia dalla settimana prima</li><li>Un turno si cambia anche dopo averlo inviato</li></ul></div><button class="angolo avanti" type="button" aria-label="Pagina successiva"></button><span class="num" aria-hidden="true"></span></div></div></section>
+<section class="slide funz" data-sez="Turno scoperto ed extra" data-tit="Turno scoperto ed extra" aria-roledescription="pagina"><div class="carta"><div class="pag sx"><span class="corrente" aria-hidden="true">RistoNext</span><div class="scena"><div class="guida"><div class="seg modo" role="group" aria-label="Come vuoi vedere il percorso"><button type="button" data-modo="auto" aria-pressed="true">Automatico</button><button type="button" data-modo="prova" aria-pressed="false">Provalo tu</button></div><button type="button" class="tondo ripeti" aria-label="Ripeti dal primo passo">↺</button><button type="button" class="tondo pausa" aria-pressed="false"><span class="ic" aria-hidden="true">❚❚</span><span class="t">Pausa</span></button></div><p class="aiuto"><span>Automatico: va da solo</span><span class="pt" aria-hidden="true"> · </span><span>Provalo tu: tocca il tasto numerato</span></p><div class="fluttua"><div class="tel"><img class="liv on" src="img/locale-richiesta-extra-02.webp" data-t="26.6,93.6,46.8,12.7" data-f="Mancano 2 in cucina. Apri la scheda del turno scoperto." alt="Calendario: Mancano 2, Cucina" decoding="async" width="760" height="1352"><img class="liv" src="img/locale-richiesta-extra-03.webp" data-t="50.0,94.7,91.6,3.4" data-f="Nessuno della squadra è libero? Chiedi un extra in zona, senza uscire dall&#x27;app." alt="Turno scoperto: Oppure chiedi un extra in zona" decoding="async" width="760" height="1352"><img class="liv" src="img/locale-richiesta-extra-04.webp" data-f="Ruolo, persone, orario e compenso, scritti. Parte a chi è libero: il primo che accetta prende il turno." alt="Chiedi un extra: ruolo, persone, orario e compenso" decoding="async" width="760" height="1352"><button class="punto" type="button" aria-label="Il tasto da toccare"><span>1</span></button><span class="dito" aria-hidden="true"></span><p class="fumetto" aria-live="polite"></p><button type="button" class="dopo"></button></div><span class="es">Esempio</span></div></div><button class="angolo indietro" type="button" aria-label="Pagina precedente"></button><span class="num" aria-hidden="true"></span></div><div class="pag dx"><span class="corrente" aria-hidden="true">Turno scoperto ed extra</span><div class="testo"><p class="occhiello">Percorso 4 di 6 · Turno scoperto ed extra</p><h2>Manca qualcuno? <em>Chiedi un extra.</em></h2><p>Il calendario segna il buco. Se nessuno della squadra è libero, mandi una richiesta sola a chi è libero in zona.</p><ul class="punti piu"><li>Ruolo, orario e compenso scritti</li><li>Il turno va al primo che accetta</li></ul></div><button class="angolo avanti" type="button" aria-label="Pagina successiva"></button><span class="num" aria-hidden="true"></span></div></div></section>
+<section class="slide funz" data-sez="Squadra e riepilogo" data-tit="La squadra" aria-roledescription="pagina"><div class="carta"><div class="pag sx"><span class="corrente" aria-hidden="true">RistoNext</span><div class="scena"><div class="guida"><div class="seg modo" role="group" aria-label="Come vuoi vedere il percorso"><button type="button" data-modo="auto" aria-pressed="true">Automatico</button><button type="button" data-modo="prova" aria-pressed="false">Provalo tu</button></div><button type="button" class="tondo ripeti" aria-label="Ripeti dal primo passo">↺</button><button type="button" class="tondo pausa" aria-pressed="false"><span class="ic" aria-hidden="true">❚❚</span><span class="t">Pausa</span></button></div><p class="aiuto"><span>Automatico: va da solo</span><span class="pt" aria-hidden="true"> · </span><span>Provalo tu: tocca il tasto numerato</span></p><div class="fluttua"><div class="tel"><img class="liv on" src="img/locale-squadra-attesta-02.webp" data-t="37.8,57.4,29.6,2.4" data-f="La squadra, con voti e aree scoperte. Tocca «Attesta competenza» su chi se l&#x27;è guadagnata." alt="La squadra: Attesta competenza" decoding="async" width="760" height="1352"><img class="liv" src="img/locale-squadra-attesta-03.webp" data-f="Segni cosa ha dimostrato sul campo. È un riconoscimento scritto, che resta nel tempo." alt="Attesta sul campo le competenze di un collaboratore" decoding="async" width="760" height="1352"><button class="punto" type="button" aria-label="Il tasto da toccare"><span>1</span></button><span class="dito" aria-hidden="true"></span><p class="fumetto" aria-live="polite"></p><button type="button" class="dopo"></button></div><span class="es">Esempio</span></div></div><button class="angolo indietro" type="button" aria-label="Pagina precedente"></button><span class="num" aria-hidden="true"></span></div><div class="pag dx"><span class="corrente" aria-hidden="true">Squadra e riepilogo</span><div class="testo"><p class="occhiello">Percorso 5 di 6 · La squadra</p><h2>Chi sa fare cosa, <em>scritto.</em></h2><p>Persone, voti e aree scoperte in una schermata. A chi lavora bene attesti cosa ha dimostrato: tu sai su chi contare, lui sa che l'hai visto.</p></div><button class="angolo avanti" type="button" aria-label="Pagina successiva"></button><span class="num" aria-hidden="true"></span></div></div></section>
+<section class="slide funz" data-sez="Squadra e riepilogo" data-tit="Il riepilogo del mese" aria-roledescription="pagina"><div class="carta"><div class="pag sx"><span class="corrente" aria-hidden="true">RistoNext</span><div class="scena"><div class="guida"><div class="seg modo" role="group" aria-label="Come vuoi vedere il percorso"><button type="button" data-modo="auto" aria-pressed="true">Automatico</button><button type="button" data-modo="prova" aria-pressed="false">Provalo tu</button></div><button type="button" class="tondo ripeti" aria-label="Ripeti dal primo passo">↺</button><button type="button" class="tondo pausa" aria-pressed="false"><span class="ic" aria-hidden="true">❚❚</span><span class="t">Pausa</span></button></div><p class="aiuto"><span>Automatico: va da solo</span><span class="pt" aria-hidden="true"> · </span><span>Provalo tu: tocca il tasto numerato</span></p><div class="fluttua"><div class="tel"><img class="liv on" src="img/g-412x915-3-turni-piede.webp" data-t="75.0,22.2,40.0,4.4" data-f="Dalla griglia dei turni apri «File per il consulente»." alt="Turni in griglia: File per il consulente" decoding="async" width="760" height="1352"><img class="liv" src="img/locale-riepilogo-03.webp" data-t="50.0,49.3,78.4,14.8" data-f="Ore, notturne e festivi di ogni persona. Aprine una per il dettaglio." alt="Riepilogo del mese: ore, notturne e festivi di ogni persona" decoding="async" width="760" height="1352"><img class="liv" src="img/locale-riepilogo-04.webp" data-f="Il dettaglio giorno per giorno, pronto da esportare per il consulente del lavoro." alt="Il dettaglio di una persona, giorno per giorno" decoding="async" width="760" height="1352"><button class="punto" type="button" aria-label="Il tasto da toccare"><span>1</span></button><span class="dito" aria-hidden="true"></span><p class="fumetto" aria-live="polite"></p><button type="button" class="dopo"></button></div><span class="es">Esempio</span></div></div><button class="angolo indietro" type="button" aria-label="Pagina precedente"></button><span class="num" aria-hidden="true"></span></div><div class="pag dx"><span class="corrente" aria-hidden="true">Squadra e riepilogo</span><div class="testo"><p class="occhiello">Percorso 6 di 6 · Il riepilogo del mese</p><h2>A fine mese, <em>le ore sono contate.</em></h2><p>Ore, notturne, festivi ed extra di ogni persona, già contati. Lo esporti e lo mandi al consulente del lavoro.</p></div><button class="angolo avanti" type="button" aria-label="Pagina successiva"></button><span class="num" aria-hidden="true"></span></div></div></section>
+<section class="slide unica quarta" data-sez="Contatti" data-tit="Contatti" aria-roledescription="pagina"><div class="carta"><div class="pag u"><p class="marchio-c">Risto<em>Next</em></p><div class="testo"><p class="occhiello">Contatti</p><h2>RistoNext è <em>totalmente gratuita.</em></h2><p>Annunci, colloqui, turni, extra, squadra e riepilogo, in tutti i reparti. Scarica l'app e provala sul prossimo turno.</p><div class="store"><a href="https://apps.apple.com/it/app/ristonext/id6762455597?ct=stampa&amp;mt=8" target="_blank" rel="noopener">App Store</a><a href="https://play.google.com/store/apps/details?id=dev.a0.apps.ristonext493&amp;referrer=utm_source%3Dstampa%26utm_medium%3Dorganico" target="_blank" rel="noopener">Google Play</a></div><div class="contatti"><b>Michele Ricciardi, che ha creato RistoNext</b><span><a href="mailto:info@ristonext.com">info@ristonext.com</a></span><span><a href="tel:+393517173727">+39 351 717 3727</a> · <a href="https://wa.me/393517173727" target="_blank" rel="noopener">WhatsApp</a> · <a href="https://ristonext.com" target="_blank" rel="noopener">ristonext.com</a></span></div><p>Seguiamo anche i locali con una consulenza su marketing, personale, operatività e organizzazione e, se serve, sui conti. Scriveteci per parlarne.</p></div><button class="angolo indietro" type="button" aria-label="Pagina precedente"></button><span class="num" aria-hidden="true"></span></div></div></section>
+</main>
+<nav class="comandi" aria-label="Sfoglia">
+<button class="vai" id="indietro" type="button" aria-label="Pagina precedente"><span aria-hidden="true">←</span><span class="t">Indietro</span></button>
+<div class="sezioni" id="sezioni"></div>
+<button class="vai" id="avanti" type="button"><span class="t">Avanti</span><span aria-hidden="true">→</span></button>
+</nav>
 <script>
 (function(){
-  var conta=document.getElementById('conta');
-  if(!window.St||!St.PageFlip){document.body.classList.add('senza-libro');return;}
-  var libro=new St.PageFlip(document.getElementById('libro'),{
-    width:420,height:600,size:'stretch',minWidth:280,maxWidth:440,minHeight:400,maxHeight:630,
-    showCover:true,usePortrait:true,mobileScrollSupport:false,maxShadowOpacity:.5,flippingTime:800
-  });
-  libro.loadFromHTML(document.querySelectorAll('.page'));
-  var tot=libro.getPageCount();
-  function aggiorna(i){conta.textContent=(i+1)+' / '+tot;}
-  libro.on('flip',function(e){aggiorna(e.data);});
-  document.getElementById('ind').onclick=function(){libro.flipPrev();};
-  document.getElementById('ava').onclick=function(){libro.flipNext();};
-  document.addEventListener('keydown',function(e){
-    if(e.key==='ArrowRight')libro.flipNext(); if(e.key==='ArrowLeft')libro.flipPrev();});
-  aggiorna(0);
+  var libro=document.getElementById('libro'), slides=[].slice.call(libro.querySelectorAll('.slide'));
+  var dove=document.getElementById('dove'), ind=document.getElementById('indietro'), ava=document.getElementById('avanti'), barra=document.getElementById('sezioni');
+  var calmo=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var sez=[];slides.forEach(function(s,i){var n=s.dataset.sez;if(!sez.length||sez[sez.length-1].nome!==n)sez.push({nome:n,da:i,quante:0});sez[sez.length-1].quante++;s.dataset.k=sez.length-1;});
+  sez.forEach(function(x){var b=document.createElement('button');b.type='button';b.setAttribute('aria-label',x.nome);b.title=x.nome;b.onclick=function(){vai(x.da);};barra.appendChild(b);});
+  var bott=[].slice.call(barra.children), ora=-1, inCorso=null, tutti=[].slice.call(libro.querySelectorAll('.tel'));
+  function primaDi(nome){for(var q=0;q<sez.length;q++)if(sez[q].nome===nome)return sez[q].da;return -1;}
+  function doppia(){return getComputedStyle(slides[0]).getPropertyValue('--modo').trim()==='doppia';}
+  function pagina(i){return doppia()?(i===0?1:2*i):i+1;}
+
+  function numeri(){var d=doppia();slides.forEach(function(s,i){var p=s.querySelectorAll(':scope>.carta>.pag');
+      if(p.length===1)p[0].querySelector('.num').textContent=pagina(i);
+      else{p[0].querySelector('.num').textContent=d?2*i:'';p[1].querySelector('.num').textContent=d?2*i+1:i+1;}});
+    libro.querySelectorAll('[data-pn]').forEach(function(el){el.textContent='p. '+pagina(primaDi(el.dataset.pn));});}
+
+  /* rete di sicurezza: se un testo non entra, si stringe un poco (mai sotto l'82%) */
+  function troppo(s){var c=s.querySelector('.carta');if(c.scrollHeight>c.clientHeight+1||c.scrollWidth>c.clientWidth+1)return true;
+    var t=s.querySelectorAll('.pag,.testo');for(var q=0;q<t.length;q++)if(t[q].scrollHeight>t[q].clientHeight+1||t[q].scrollWidth>t[q].clientWidth+1)return true;return false;}
+  function adatta(){slides.forEach(function(s){var f=1;s.style.setProperty('--fit',1);
+    while(f>0.82&&troppo(s)){f-=0.03;s.style.setProperty('--fit',f.toFixed(2));}s.dataset.fit=f.toFixed(2);});}
+
+  function mostra(i){ora=i;
+    slides.forEach(function(s,j){var on=j===i;s.classList.toggle('on',on);s.setAttribute('aria-hidden',on?'false':'true');s.inert=!on;if(!on)s.classList.remove('entra');});
+    var s=slides[i],k=+s.dataset.k,x=sez[k],n=i-x.da+1;
+    dove.innerHTML='<b>'+x.nome+'</b>'+(x.quante>1?' · '+n+' di '+x.quante:'')+' · p. '+pagina(i);
+    bott.forEach(function(b,j){b.classList.toggle('fatto',j<k);b.classList.toggle('ora',j===k);if(j===k)b.setAttribute('aria-current','step');else b.removeAttribute('aria-current');});
+    ind.disabled=(i===0);ava.querySelector('.t').textContent=(i===slides.length-1?'Dall\u2019inizio':'Avanti');
+    history.replaceState(null,'','#'+(i+1));
+    if(!calmo){void s.offsetWidth;s.classList.add('entra');}
+    avvia(s);}
+
+  function vai(i){i=Math.max(0,Math.min(slides.length-1,i));if(inCorso){var c=inCorso;inCorso=null;c.anim.cancel();c.fine();}if(i===ora)return;
+    if(ora<0||calmo){mostra(i);return;}sfoglia(ora,i);}
+
+  /* sfoglio: su doppia pagina gira il foglio intorno alla costola, su pagina sola la pagina si stacca */
+  function pagine(sl){return sl.querySelectorAll(':scope>.carta>.pag');}
+  function sfoglia(a,b){var avanti=b>a,d=doppia(),cur=slides[a],nxt=slides[b],base=(!d&&!avanti)?nxt:cur;
+    var ov=base.cloneNode(true);ov.classList.add('copia','on');ov.classList.remove('entra');ov.setAttribute('aria-hidden','true');ov.inert=true;
+    var anim,dur=d?760:600,dopo=false;
+    if(d){var orig=cur.querySelector('.carta'),cr=orig.getBoundingClientRect(),op=pagine(cur),carta=ov.querySelector('.carta'),cp=carta.querySelectorAll(':scope>.pag');
+      libro.appendChild(ov);carta.style.display='block';carta.style.perspective='2600px';
+      cp.forEach(function(q,k){var r=op[k].getBoundingClientRect();q.style.cssText='position:absolute;margin:0;left:'+(r.left-cr.left)+'px;top:'+(r.top-cr.top)+'px;width:'+r.width+'px;height:'+r.height+'px';});
+      var fo=avanti?cp[cp.length-1]:cp[0],w=document.createElement('div');w.className='foglia';w.style.cssText=fo.style.cssText;
+      fo.style.left='0';fo.style.top='0';fo.parentNode.insertBefore(w,fo);w.appendChild(fo);
+      var np=pagine(nxt),src=avanti?np[0]:np[np.length-1],re=document.createElement('div');re.className='retro';
+      var cl=src.cloneNode(true);cl.style.cssText='position:absolute;inset:0;margin:0;width:100%;height:100%';re.appendChild(cl);w.appendChild(re);
+      var lu=document.createElement('div');lu.className='luce';w.appendChild(lu);
+      w.style.transformOrigin=avanti?'left center':'right center';mostra(b);
+      anim=w.animate([{transform:'rotateY(0deg)'},{transform:'rotateY('+(avanti?-180:180)+'deg)'}],{duration:dur,easing:'cubic-bezier(.45,.05,.25,1)'});
+      lu.animate([{opacity:0},{opacity:.55,offset:.5},{opacity:0}],{duration:dur});}
+    else{libro.appendChild(ov);var c=ov.querySelector('.carta');ov.style.perspective='1800px';c.style.transformOrigin='left center';
+      if(avanti){mostra(b);anim=c.animate([{transform:'rotateY(0deg)',opacity:1},{transform:'rotateY(-70deg)',opacity:1,offset:.7},{transform:'rotateY(-95deg)',opacity:0}],{duration:dur,easing:'ease-in'});}
+      else{dopo=true;anim=c.animate([{transform:'rotateY(-95deg)',opacity:0},{transform:'rotateY(-70deg)',opacity:1,offset:.3},{transform:'rotateY(0deg)',opacity:1}],{duration:dur,easing:'ease-out'});}}
+    var fatto={anim:anim,fine:function(){ov.remove();if(dopo)mostra(b);}};inCorso=fatto;
+    anim.onfinish=function(){if(inCorso===fatto){inCorso=null;fatto.fine();}};}
+
+  /* telefoni: percorso guidato. Automatico (va da solo, con pausa e ripeti) o Provalo tu; la scelta vale per tutte le pagine */
+  var scelta=calmo?'prova':'auto';try{scelta=localStorage.getItem('rn-guida')||scelta;}catch(e){}
+  function livelli(t){return t.querySelectorAll('.liv');}
+  function ferma(t){clearTimeout(t._b);clearTimeout(t._c);}
+  function statoGuida(t){var g=t.closest('.scena').querySelector('.guida');if(!g)return;
+    g.querySelectorAll('[data-modo]').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.modo===scelta?'true':'false');});
+    var p=g.querySelector('.pausa');p.classList.toggle('via',scelta!=='auto');p.querySelector('.t').textContent=t._pausa?'Riprendi':'Pausa';p.querySelector('.ic').textContent=t._pausa?'▶':'❚❚';p.setAttribute('aria-pressed',t._pausa?'true':'false');}
+  function disegna(t){var L=livelli(t),n=L.length,j=t._j||0,l=L[j];L.forEach(function(x,q){x.classList.toggle('on',q===j);});
+    var es=t.parentNode.querySelector('.es');if(es)es.innerHTML=n>1?'Esempio · passo <b>'+(j+1)+'</b>/'+n:'Esempio';
+    var p=t.querySelector('.punto'),f=t.querySelector('.fumetto'),d=t.querySelector('.dito'),tt=l.dataset.t;if(!p)return;
+    p.classList.remove('vis');d.classList.remove('giu');t._ha=!!tt;
+    if(tt){tt=tt.split(',');p.style.left=tt[0]+'%';p.style.top=tt[1]+'%';p.style.width=tt[2]+'%';p.style.height=tt[3]+'%';d.style.left=tt[0]+'%';d.style.top=tt[1]+'%';p.querySelector('span').textContent=j+1;p.classList.add('vis');}
+    f.classList.toggle('su',l.dataset.pos?l.dataset.pos==='su':!!tt&&+tt[1]>50);var x=l.dataset.f||'',AV=' <span class="av">Avanti ›</span>';f.classList.toggle('tocca',scelta==='prova');
+    var fine=j===n-1&&!tt,q=prossima(),bd=t.querySelector('.dopo'),tasto=fine&&q>=0&&(scelta==='prova'||calmo);
+    if(scelta==='prova')f.innerHTML=tt?'<b>Tocca il '+(j+1)+'.</b> '+x+AV:x+(fine?(tasto?' <b>Fine.</b>':' <b>Fine.</b> <span class="av">↺ Da capo</span>'):AV);
+    else f.innerHTML='<b>'+(j+1)+'</b> · '+x+(fine?' <b>Fine.</b>':'')+(t._pausa?' <b>In pausa.</b>':'');
+    bd.classList.toggle('vis',tasto);if(tasto){bd.textContent='Avanti: '+slides[q].dataset.tit+' →';f.classList.add('su');}
+    statoGuida(t);}
+  /* fine percorso: si passa alla pagina dopo (mai in loop); all'ultima pagina ci si ferma */
+  function prossima(){return ora>=0&&ora<slides.length-1?ora+1:-1;}
+  function oltre(t){var q=prossima();if(q<0||!slides[ora].contains(t))return;vai(q);}
+  function ciclo(t){ferma(t);disegna(t);if(scelta!=='auto'||t._pausa)return;var n=livelli(t).length,last=(t._j||0)===n-1;
+    if(last&&!t._ha){if(!calmo)t._b=setTimeout(function(){if(!t._pausa&&!inCorso)oltre(t);},2000);return;}
+    t._b=setTimeout(function(){if(t._ha)t.querySelector('.dito').classList.add('giu');
+      t._c=setTimeout(function(){t._j=((t._j||0)+1)%n;ciclo(t);},t._ha?450:0);},2600);}
+  function premi(t){ferma(t);t.querySelector('.dito').classList.add('giu');setTimeout(function(){t._j=((t._j||0)+1)%livelli(t).length;disegna(t);},calmo?0:300);}
+  function mancato(t){if(!t._ha){var n=livelli(t).length;if((t._j||0)===n-1){if(prossima()>=0)oltre(t);else{t._j=0;disegna(t);}return;}t._j=(t._j||0)+1;disegna(t);return;}
+    t.querySelector('.fumetto').innerHTML='<b>Quasi.</b> Tocca il '+((t._j||0)+1)+' oppure qui. <span class="av">Avanti ›</span>';
+    if(!calmo){t.classList.remove('scossa');void t.offsetWidth;t.classList.add('scossa');}}
+  function guidati(s){return [].slice.call(s.querySelectorAll('.tel:not([data-fermo])'));}
+  function scegli(m){scelta=m;try{localStorage.setItem('rn-guida',m);}catch(e){}if(ora>=0)guidati(slides[ora]).forEach(function(t){t._pausa=false;ciclo(t);});}
+  function avvia(s){tutti.forEach(ferma);guidati(s).forEach(function(t){t._j=0;t._pausa=false;ciclo(t);});}
+
+  libro.addEventListener('click',function(e){var x=e.target;
+    var a=x.closest('.angolo');if(a){vai(ora+(a.classList.contains('avanti')?1:-1));return;}
+    var g=x.closest('.guida');if(g){var t=g.closest('.scena').querySelector('.tel'),m=x.closest('[data-modo]');
+      if(m)scegli(m.dataset.modo);else if(x.closest('.pausa')){t._pausa=!t._pausa;ciclo(t);}
+      else if(x.closest('.ripeti')){t._j=0;t._pausa=false;ciclo(t);}return;}
+    var bd=x.closest('.dopo');if(bd){oltre(bd.closest('.tel'));return;}
+    var fu=x.closest('.fumetto.tocca');if(fu){var tf=fu.closest('.tel');if(tf._ha)premi(tf);else mancato(tf);return;}
+    var t=x.closest('.tel');
+    if(t){if(t.dataset.fermo)return;if(scelta==='auto'){t._pausa=!t._pausa;ciclo(t);return;}
+      if(x.closest('.punto'))premi(t);else mancato(t);return;}
+    var d=x.closest('[data-vai]');if(d){var q=primaDi(d.dataset.vai);if(q>=0)vai(q);}});
+
+  /* inclinazione col puntatore */
+  if(!calmo){libro.addEventListener('pointermove',function(e){if(ora<0)return;slides[ora].querySelectorAll('.tel').forEach(function(t){var r=t.getBoundingClientRect();
+      var x=(e.clientX-(r.left+r.width/2))/innerWidth,y=(e.clientY-(r.top+r.height/2))/innerHeight;
+      t.style.setProperty('--ry',Math.max(-10,Math.min(10,x*22)).toFixed(2)+'deg');t.style.setProperty('--rx',Math.max(-8,Math.min(8,-y*16)).toFixed(2)+'deg');});});
+    libro.addEventListener('pointerleave',function(){if(ora<0)return;slides[ora].querySelectorAll('.tel').forEach(function(t){t.style.setProperty('--rx','0deg');t.style.setProperty('--ry','0deg');});});}
+
+  ind.onclick=function(){vai(ora-1);};
+  ava.onclick=function(){vai(ora===slides.length-1?0:ora+1);};
+  document.getElementById('vai-indice').onclick=function(){vai(primaDi('Indice'));};
+  document.addEventListener('keydown',function(e){if(e.altKey||e.ctrlKey||e.metaKey)return;
+    if(e.key==='ArrowRight'||e.key==='PageDown'){e.preventDefault();vai(ora+1);}else if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();vai(ora-1);}
+    else if(e.key==='Home'){vai(0);}else if(e.key==='End'){vai(slides.length-1);}});
+  var x0=null,y0=0;libro.addEventListener('pointerdown',function(e){if(e.pointerType==='mouse')return;x0=e.clientX;y0=e.clientY;});
+  libro.addEventListener('pointerup',function(e){if(x0===null)return;var dx=e.clientX-x0,dy=e.clientY-y0;x0=null;if(Math.abs(dx)>48&&Math.abs(dx)>Math.abs(dy)*1.3)vai(ora+(dx<0?1:-1));});
+  libro.addEventListener('pointercancel',function(){x0=null;});
+
+  function rifai(){numeri();adatta();if(ora>=0){var i=ora;ora=-1;mostra(i);}}
+  numeri();adatta();var rt;addEventListener('resize',function(){clearTimeout(rt);rt=setTimeout(rifai,120);});
+  if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){adatta();});
+  var h=parseInt((location.hash||'').slice(1),10);vai(h>0?h-1:0);
+  window.__brochure={slides:slides,vai:vai,adatta:adatta,ora:function(){return ora;},doppia:doppia,occupato:function(){return !!inCorso;},scelta:function(){return scelta;},disegna:disegna};
 })();
 </script>
 </body>
