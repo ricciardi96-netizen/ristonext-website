@@ -87,6 +87,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer;text-a
 /* pagina che scorre: tutto resta intero, il telefono in cima */
 .slide.scorre .carta{overflow-y:auto;overscroll-behavior:contain;grid-template-rows:max-content max-content;align-content:start}
 .slide.scorre .pag,.slide.scorre .testo{overflow:visible;max-height:none}
+/* pagina che scorre: gli angoli per voltare pagina starebbero sopra le scritte; ci sono i tasti Indietro / Avanti in basso */
+.slide.scorre .angolo,.slide.scorre .num{display:none!important}
 .slide.scorre .pag.u{height:auto;min-height:100%}
 /* se c'e' altro sotto, un'ombra in fondo lo dice; sparisce a fine pagina */
 .slide.scorre .carta{background:linear-gradient(transparent,var(--paper) 60%) bottom/100% 36px no-repeat local,linear-gradient(to top,var(--shade-2),transparent) bottom/100% 18px no-repeat scroll,var(--paper)}
