@@ -497,9 +497,9 @@ h2 em{font-style:normal;color:var(--accent-text)}
   function prossima(){return ora>=0&&ora<slides.length-1?ora+1:-1;}
   function oltre(t){var q=prossima();if(q<0||!slides[ora].contains(t))return;vai(q);}
   function ciclo(t){ferma(t);disegna(t);if(scelta!=='auto'||t._pausa)return;var n=livelli(t).length,last=(t._j||0)===n-1;
-    if(last&&!t._ha){if(!calmo)t._b=setTimeout(function(){if(!t._pausa&&!inCorso)oltre(t);},2000);return;}
+    if(last&&!t._ha){if(!calmo)t._b=setTimeout(function(){if(!t._pausa&&!inCorso)oltre(t);},3800);return;}
     t._b=setTimeout(function(){if(t._ha)t.querySelector('.dito').classList.add('giu');
-      t._c=setTimeout(function(){t._j=((t._j||0)+1)%n;ciclo(t);},t._ha?450:0);},2600);}
+      t._c=setTimeout(function(){t._j=((t._j||0)+1)%n;ciclo(t);},t._ha?450:0);},Math.min(9000,Math.max(4500,2200+55*((t.querySelector('.fumetto')||{textContent:''}).textContent.length))));}
   function premi(t){ferma(t);t.querySelector('.dito').classList.add('giu');setTimeout(function(){t._j=((t._j||0)+1)%livelli(t).length;disegna(t);},calmo?0:300);}
   function mancato(t){if(!t._ha){var n=livelli(t).length;if((t._j||0)===n-1){if(prossima()>=0)oltre(t);else{t._j=0;disegna(t);}return;}t._j=(t._j||0)+1;disegna(t);return;}
     t.querySelector('.fumetto').innerHTML='<b>Quasi.</b> Tocca il '+((t._j||0)+1)+' oppure qui. <span class="av">Avanti ›</span>';specchio(t);
