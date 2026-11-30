@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="it" style="background:#060608;">
+<html lang="it" style="background:#FAF7F2;">
 <head>
   <meta charset="UTF-8" />
   <meta name="color-scheme" content="dark" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Annunci, gestione turni, extra e squadra - RistoNext</title>
-  <meta name="description" content="Le funzioni di RistoNext: annunci, compatibilità, gestione turni, extra, squadra del locale, competenze, chat e due assistenti IA in abbonamento." />
-  <meta name="theme-color" content="#060608" />
+  <meta name="description" content="Le funzioni di RistoNext: annunci, compatibilità, gestione turni, extra, squadra del locale, competenze, chat, Assistente e Coach. RistoNext è totalmente gratuita." />
+  <meta name="theme-color" content="#FAF7F2" />
   <meta name="apple-itunes-app" content="app-id=6762455597" />
   <link rel="canonical" href="https://ristonext.com/funzioni.html" />
   <meta property="og:type" content="website" />
@@ -14,7 +14,7 @@
   <meta property="og:locale" content="it_IT" />
   <meta property="og:url" content="https://ristonext.com/funzioni.html" />
   <meta property="og:title" content="Annunci, gestione turni, extra e squadra - RistoNext" />
-  <meta property="og:description" content="Le funzioni di RistoNext: annunci, compatibilità, gestione turni, extra, squadra del locale, competenze, chat e due assistenti IA in abbonamento." />
+  <meta property="og:description" content="Le funzioni di RistoNext: annunci, compatibilità, gestione turni, extra, squadra del locale, competenze, chat, Assistente e Coach. RistoNext è totalmente gratuita." />
   <meta property="og:image" content="https://ristonext.com/assets/img/og.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -24,9 +24,8 @@
   <link rel="icon" href="favicon-48.png" type="image/png" sizes="48x48" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
   <link rel="preload" href="assets/fonts/Archivo-wght.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="preload" href="assets/fonts/Fraunces-wght.woff2" as="font" type="font/woff2" crossorigin />
   <script>/* Giro 3: ?font=vecchio mostra i caratteri di prima; la scelta resta per la sessione. */(function(){var f=null;try{f=new URLSearchParams(location.search).get('font');if(f)sessionStorage.setItem('rn-font',f);f=f||sessionStorage.getItem('rn-font')}catch(e){}if(f==='vecchio')document.documentElement.setAttribute('data-font','vecchio')})();</script>
-  <link rel="stylesheet" href="assets/css/main.css?v=20261011" />
+  <link rel="stylesheet" href="assets/css/main.css?v=20261130" />
   <script defer src="assets/vendor/gsap.min.js"></script>
   <script defer src="assets/vendor/ScrollTrigger.min.js"></script>
   <script type="application/ld+json">
@@ -64,6 +63,7 @@
     <a href="/" class="nav__logo">Risto<em>Next</em></a>
     <ul class="nav__menu">
       <li><a href="/">Home</a></li>
+      <li><a href="prova.html">Provala</a></li>
       <li><a href="ristoratori.html">Ristoratori</a></li>
       <li><a href="professionisti.html">Professionisti</a></li>
       <li><a href="funzioni.html" class="active">Funzioni</a></li>
@@ -71,17 +71,19 @@
       <li><a href="chi-siamo.html">L'azienda</a></li>
       <li><a href="contatti.html">Contatti</a></li>
     </ul>
-    <a href="#download" class="nav__cta" data-cta="store-auto" data-pos="nav">Scarica l'app <span aria-hidden="true">→</span></a>
+    <a href="/app/?da=funzioni-nav" class="nav__cta" data-cta="scarica-app" data-pos="nav">Scarica l'app <span aria-hidden="true">→</span></a>
     <button class="nav__burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu-mobile"><span></span><span></span><span></span></button>
   </nav>
   <div class="nav__mobile" id="menu-mobile" role="dialog" aria-label="Menu">
     <a href="/">Home</a>
+    <a href="prova.html">Provala</a>
     <a href="ristoratori.html">Ristoratori</a>
     <a href="professionisti.html">Professionisti</a>
     <a href="funzioni.html">Funzioni</a>
     <a href="consulenze.html">Consulenze</a>
     <a href="chi-siamo.html">L'azienda</a>
     <a href="contatti.html">Contatti</a>
+    <a href="/app/?da=funzioni-menu" data-cta="scarica-app" data-pos="menu">Scarica l'app</a>
   </div>
 
   <section class="page-hero">
@@ -90,9 +92,10 @@
       <div class="page-hero__inner reveal">
         <span class="eyebrow">Le funzioni</span>
         <h1 class="split">Tutti gli strumenti, una sola <em>app.</em></h1>
-        <p class="lead word-reveal">Annunci, compatibilità, squadra, calendario, extra, competenze, due assistenti IA, chat. Qui sotto cosa fa ciascuno, con la schermata vera.</p>
+        <p class="lead word-reveal">Annunci, compatibilità, squadra, calendario, extra, competenze, Assistente e Coach, chat. Qui sotto cosa fa ciascuno, con la schermata vera.</p>
         <div class="actions">
-          <a href="#download" class="btn btn--primary" data-cta="store-auto" data-pos="hero">Scarica gratis <svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          <a href="#download" class="btn btn--primary" data-cta="store-auto" data-pos="hero">Scarica l'app <svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          <a href="/#locale-annuncio-1" class="btn btn--ghost" data-cta="tour" data-pos="hero">Provala tasto per tasto</a>
         <p class="hero__paths">
           <a href="ristoratori.html" data-cta="path-locale" data-pos="hero">Ho un locale <span aria-hidden="true">→</span></a>
           <a href="professionisti.html" data-cta="path-lavoro" data-pos="hero">Cerco lavoro <span aria-hidden="true">→</span></a>
@@ -109,9 +112,9 @@
         <div>
           <span class="feat-row__eyebrow">01 · Profili</span>
           <h2 class="feat-row__title split">Profili <em>per ruolo.</em></h2>
-          <p class="feat-row__desc">Il locale descrive tipo di locale, regione, lingue e affinità di squadra. Il professionista indica ruoli, aree, competenze, lingue e dove vuole lavorare. Dagli stessi campi nasce la percentuale di compatibilità.</p>
+          <p class="feat-row__desc">Il locale descrive tipo di locale, regione, lingue e affinità di squadra. Il professionista indica ruoli, aree, competenze, lingue (anche la lingua madre), se può lavorare in Italia e dove vuole lavorare. Dagli stessi campi nasce la percentuale di compatibilità.</p>
         </div>
-        <div class="feat-row__media"><img src="assets/img/profilo-professionista.webp" width="760" height="1351" alt="Profilo" loading="lazy" /></div>
+        <div class="feat-row__media"><img src="assets/img/profilo-professionista.webp?v=2511" width="760" height="1351" alt="Profilo" loading="lazy" /></div>
       </div>
 
       <div class="feat-row reveal">
@@ -120,70 +123,133 @@
           <h2 class="feat-row__title split">Una percentuale, <em>sei fattori.</em></h2>
           <p class="feat-row__desc">Il confronto fra annuncio e profilo pesa sei fattori: aree e reparti, ruoli, competenze, tipo di locale, affinità di squadra, lingue. Su 100, aree e reparti valgono 28, ruoli 23, competenze 23, tipo di locale 8, affinità di squadra 8, lingue 10. Conta solo quello che l'annuncio chiede. Turni e distanza non entrano. Nella vista normale il numero è lo stesso per il locale e per il professionista. Serve a scegliere chi incontrare: la decisione resta a chi fa il colloquio.</p>
         </div>
-        <div class="feat-row__media"><img src="assets/img/annunci-compatibilita.webp" width="760" height="1351" alt="Elenco annunci con la compatibilità in percentuale" loading="lazy" /></div>
+        <div class="feat-row__media"><img src="assets/img/annunci-compatibilita.webp?v=2511" width="760" height="1351" alt="Elenco annunci con la compatibilità in percentuale" loading="lazy" /></div>
+      </div>
+
+      <div class="feat-row reveal">
+        <div>
+          <span class="feat-row__eyebrow">+ Ricerca</span>
+          <h2 class="feat-row__title split">Trova le persone <em>giuste.</em></h2>
+          <p class="feat-row__desc">Il locale cerca i professionisti in zona e li ordina per compatibilità: ruolo, distanza e percentuale minima si impostano coi filtri. In evidenza chi è più adatto al suo annuncio.</p>
+        </div>
+        <div class="feat-row__media"><img src="assets/img/ricerca-vetrina.webp?v=2511" width="760" height="1351" alt="Ricerca dei professionisti per compatibilità" loading="lazy" /></div>
       </div>
 
       <div class="feat-row reveal">
         <div>
           <span class="feat-row__eyebrow">03 · Annunci e candidature</span>
           <h2 class="feat-row__title split">Annunci e <em>candidature.</em></h2>
-          <p class="feat-row__desc">Il locale pubblica l'annuncio: retribuzione e contratto, ruolo, tipo di locale, lingue, affinità di squadra. Nel modulo la retribuzione è obbligatoria. Il professionista vede gli annunci ordinati per compatibilità. Le candidature arrivano ordinate dalla stessa percentuale e la chat parte da lì.</p>
+          <p class="feat-row__desc">Il locale pubblica l'annuncio: retribuzione e contratto, ruolo, tipo di locale, lingue, affinità di squadra. Nel modulo la retribuzione è obbligatoria. Si possono cercare più figure dello stesso ruolo con un solo annuncio, e se la posizione si riapre arriva l'avviso. Il professionista vede gli annunci ordinati per compatibilità; chi lavora già nel locale non può candidarsi ai suoi annunci. Le candidature arrivano ordinate dalla stessa percentuale: col match si apre la chat, e email e telefono si vedono solo dopo il match. I colloqui si fissano a minuti, con l'esito registrato.</p>
         </div>
-        <div class="feat-row__media"><img src="assets/img/annuncio-paga.webp" width="760" height="1351" alt="I miei annunci" loading="lazy" /></div>
+        <div class="feat-row__media"><img src="assets/img/annuncio-paga.webp?v=2511" width="760" height="1351" alt="I miei annunci" loading="lazy" /></div>
       </div>
 
       <div class="feat-row reveal">
         <div>
           <span class="feat-row__eyebrow">04 · Squadra del locale</span>
           <h2 class="feat-row__title split">Chi lavora nel locale, <em>con i numeri.</em></h2>
-          <p class="feat-row__desc">Le persone assunte con ruolo, turni degli ultimi 30 giorni, extra e valutazione di rendimento su quattro aspetti. Deleghe per singolo permesso: annunci, selezione, colloqui, esiti, squadra.</p>
+          <p class="feat-row__desc">Le persone assunte con ruolo, turni degli ultimi 30 giorni, extra e valutazione di rendimento su quattro aspetti. Permessi a ore, malattia con il numero di certificato, ritardi, ferie (chi è in ferie risulta «in ferie» anche nella riunione) e riunioni. Deleghe per singolo permesso: annunci, selezione, colloqui, esiti, squadra. In più il Riepilogo del mese per reparto, visibile anche ai delegati.</p>
         </div>
-        <div class="feat-row__media"><img src="assets/img/squadra.webp" width="760" height="1351" alt="Squadra" loading="lazy" /></div>
+        <div class="feat-row__media"><img src="assets/img/squadra.webp?v=2511" width="760" height="1351" alt="Squadra" loading="lazy" /></div>
+      </div>
+
+      <div class="feat-row reveal">
+        <div>
+          <span class="feat-row__eyebrow">+ Riepilogo del mese</span>
+          <h2 class="feat-row__title split">Ore, ferie e permessi, <em>per reparto.</em></h2>
+          <p class="feat-row__desc">Per ogni persona le ore, i turni, le notti, le domeniche e i festivi, le ferie, i permessi e le assenze. Si può esportare per il consulente del lavoro ed è visibile anche ai delegati.</p>
+        </div>
+        <div class="feat-row__media"><img src="assets/img/riepilogo-mese.webp?v=2511" width="760" height="1351" alt="Riepilogo del mese per reparto" loading="lazy" /></div>
+      </div>
+
+      <div class="feat-row reveal">
+        <div>
+          <span class="feat-row__eyebrow">+ Extra del mese</span>
+          <h2 class="feat-row__title split">Quanto è costato <em>ogni extra.</em></h2>
+          <p class="feat-row__desc">Nel riepilogo, per ogni extra, ingaggi, ore ed euro spesi, con il totale speso per gli extra e il dettaglio persona per persona.</p>
+        </div>
+        <div class="feat-row__media"><img src="assets/img/riepilogo-extra.webp?v=2511" width="760" height="1351" alt="Riepilogo degli extra spesi nel mese" loading="lazy" /></div>
       </div>
 
       <div class="feat-row reveal">
         <div>
           <span class="feat-row__eyebrow">05 · Calendario</span>
           <h2 class="feat-row__title split">Turni, extra e <em>posti scoperti.</em></h2>
-          <p class="feat-row__desc">Il locale dice quante persone servono per servizio; il calendario mostra turni ed extra insieme, segna chi manca e blocca le doppie prenotazioni. Il professionista ha il suo calendario con turni, disponibilità extra, impegni personali e promemoria. Gli scambi di turno fra colleghi passano dall'ok del locale.</p>
+          <p class="feat-row__desc">Il locale dice quante persone servono per servizio; il calendario mostra turni ed extra insieme e segna chi manca. I turni si modificano, anche dopo mezzanotte (notturno e continuato), e si copia la settimana. Se due turni si sovrappongono arriva l'avviso, con «Assegna lo stesso». I servizi già finiti non risultano più scoperti, e da un turno scoperto si può «Cerca un extra». Il professionista ha il suo calendario con turni, disponibilità extra, impegni personali e promemoria. Il cambio turno si chiude in tre modi: lo prende un dipendente libero, lo prende un extra, oppure si rifiuta.</p>
         </div>
-        <div class="feat-row__media"><img src="assets/img/calendario-mancano.webp" width="760" height="1351" alt="Calendario del locale con il filtro Mancano" loading="lazy" /></div>
+        <div class="feat-row__media"><img src="assets/img/calendario-mancano.webp?v=2511" width="760" height="1351" alt="Calendario del locale con il filtro Mancano" loading="lazy" /></div>
+      </div>
+
+      <div class="feat-row reveal">
+        <div>
+          <span class="feat-row__eyebrow">+ Turni</span>
+          <h2 class="feat-row__title split">Un avviso se i turni <em>si sovrappongono.</em></h2>
+          <p class="feat-row__desc">Se due turni si sovrappongono arriva l'avviso prima di confermare, con «Assegna lo stesso» quando è voluto. Si lavora anche dopo mezzanotte, con turni notturni e continuati. Con «Copia dalla settimana prima» riparti da quella appena fatta.</p>
+        </div>
+        <div class="feat-row__media"><img src="assets/img/turno-sovrapposto.webp?v=2511" width="760" height="1351" alt="Avviso di turni sovrapposti" loading="lazy" /></div>
+      </div>
+
+      <div class="feat-row reveal">
+        <div>
+          <span class="feat-row__eyebrow">+ Posti scoperti</span>
+          <h2 class="feat-row__title split">Dal turno scoperto, <em>cerca un extra.</em></h2>
+          <p class="feat-row__desc">Dal calendario si vede chi manca per reparto. Da un turno scoperto si preme «Cerca un extra» e parte la ricerca di chi è libero in zona.</p>
+        </div>
+        <div class="feat-row__media"><img src="assets/img/cerca-extra-turno.webp?v=2511" width="760" height="1351" alt="Cerca un extra dal turno scoperto" loading="lazy" /></div>
       </div>
 
       <div class="feat-row reveal">
         <div>
           <span class="feat-row__eyebrow">06 · Extra & Ingaggi</span>
           <h2 class="feat-row__title split">Una sera scoperta, <em>una richiesta.</em></h2>
-          <p class="feat-row__desc">Il locale pubblica la richiesta per giorno e ruolo. Il professionista segna i giorni liberi e vede chi cerca un extra in zona. L'accordo si chiude in chat.</p>
+          <p class="feat-row__desc">Il locale pubblica la richiesta per giorno e ruolo, oppure la lancia direttamente dal turno scoperto. Il professionista segna i giorni liberi e vede chi cerca un extra in zona. La proposta arriva con Accetta e Rifiuta dentro la notifica; il primo che accetta chiude le altre proposte. Resta lo storico degli extra e, nel Riepilogo del mese, per ogni persona ingaggi, ore ed euro spesi, con il totale speso per gli extra.</p>
         </div>
-        <div class="feat-row__media"><img src="assets/img/extra-liberi.webp" width="760" height="1351" alt="Calendario con il filtro degli extra liberi" loading="lazy" /></div>
+        <div class="feat-row__media"><img src="assets/img/extra-liberi.webp?v=2511" width="760" height="1351" alt="Calendario con il filtro degli extra liberi" loading="lazy" /></div>
+      </div>
+
+      <div class="feat-row reveal">
+        <div>
+          <span class="feat-row__eyebrow">+ Proposta di extra</span>
+          <h2 class="feat-row__title split">Accetta o rifiuta <em>dalla notifica.</em></h2>
+          <p class="feat-row__desc">La proposta arriva al professionista come notifica, con Accetta e Rifiuta dentro. Il primo che accetta chiude le altre proposte.</p>
+        </div>
+        <div class="feat-row__media"><img src="assets/img/proposta-extra.webp?v=2511" width="760" height="1351" alt="Proposta di extra con Accetta e Rifiuta" loading="lazy" /></div>
       </div>
 
       <div class="feat-row reveal">
         <div>
           <span class="feat-row__eyebrow">07 · Competenze</span>
           <h2 class="feat-row__title split">Competenze <em>una per una.</em></h2>
-          <p class="feat-row__desc">Il professionista elenca le competenze del suo ruolo. Per ciascuna può fare un quiz nell'app, preparato con l'IA, allegare un certificato o un documento. Il locale le vede sul profilo e contano nella compatibilità.</p>
+          <p class="feat-row__desc">Il professionista elenca le competenze del suo ruolo. Per ciascuna può fare un quiz nell'app, allegare un certificato o un documento. Ci sono anche i quiz di lingue (inglese, italiano, francese, tedesco, spagnolo): sono una verifica interna di RistoNext, non una certificazione. Al primo accesso c'è un solo test attitudinale di benvenuto, con una seconda parte che si adatta alle risposte. Il locale vede tutto sul profilo e le competenze contano nella compatibilità.</p>
         </div>
-        <div class="feat-row__media"><img src="assets/img/competenze.webp" width="760" height="1351" alt="Competenze del professionista" loading="lazy" /></div>
+        <div class="feat-row__media"><img src="assets/img/competenze.webp?v=2511" width="760" height="1351" alt="Competenze del professionista" loading="lazy" /></div>
       </div>
 
       <div class="feat-row reveal">
         <div>
-          <span class="feat-row__eyebrow">08 · IA: Consulente e Coach</span>
-          <h2 class="feat-row__title split">Due assistenti, <em>uno per parte.</em></h2>
-          <p class="feat-row__desc">Il <strong>Consulente IA</strong> legge i dati del locale, annunci, candidature, squadra e turni, e risponde su tutto quello che riguarda la ristorazione. Il <strong>Coach IA</strong> legge il profilo e le candidature del professionista e risponde su lavoro e carriera. Tutti e due in chat, tutti e due in abbonamento, con un tetto di richieste: il Consulente 10 al giorno e 100 al mese col piano Plus, 20 e 200 col piano + Consulente; il Coach 10 al giorno e 30 al mese.</p>
+          <span class="feat-row__eyebrow">+ Test di benvenuto</span>
+          <h2 class="feat-row__title split">Un test, in regalo <em>al candidato.</em></h2>
+          <p class="feat-row__desc">Il locale può inviare al candidato il test attitudinale di benvenuto. Per ogni persona c'è un solo test, con una seconda parte che si adatta alle risposte.</p>
         </div>
-        <div class="feat-row__media"><img src="assets/img/consulente-ia.webp" width="760" height="1351" alt="Consulente IA" loading="lazy" /></div>
+        <div class="feat-row__media"><img src="assets/img/test-benvenuto.webp?v=2511" width="760" height="1351" alt="Invio del test di benvenuto" loading="lazy" /></div>
+      </div>
+
+      <div class="feat-row reveal">
+        <div>
+          <span class="feat-row__eyebrow">08 · Assistente e Coach</span>
+          <h2 class="feat-row__title split">Due assistenti, <em>uno per parte.</em></h2>
+          <p class="feat-row__desc">L'<strong>Assistente</strong> legge i dati del locale, annunci, candidature, squadra, turni e calendario dei prossimi 14 giorni, e risponde su tutto quello che riguarda la ristorazione. Propone card con il giorno scritto, ma decide sempre il titolare. Il <strong>Coach</strong> legge il profilo e le candidature del professionista e risponde su lavoro e carriera, con la stessa potenza.</p>
+        </div>
+        <div class="feat-row__media"><img src="assets/img/consulente-ia.webp?v=2511" width="760" height="1351" alt="Assistente" loading="lazy" /></div>
       </div>
 
       <div class="feat-row reveal">
         <div>
           <span class="feat-row__eyebrow">+ Chat e notifiche</span>
           <h2 class="feat-row__title split">Ci si parla <em>nell'app.</em></h2>
-          <p class="feat-row__desc">Chat fra locale e professionista, con le note vocali. Notifiche per candidature, turni, extra e promemoria dell'agenda. Chi cerca lavoro riceve un avviso quando esce un annuncio del suo ruolo entro 30 km, al massimo uno al giorno.</p>
+          <p class="feat-row__desc">Chat fra locale e professionista, con le note vocali. Notifiche per candidature, turni, extra e promemoria dell'agenda. Chi cerca lavoro riceve un avviso quando esce un annuncio del suo ruolo entro 30 km, al massimo uno al giorno, oppure sceglie «Avvisami» sugli annunci che cerca. Col cuore si segue un locale e si riceve un avviso a ogni annuncio che pubblica. Chi cerca personale trova i professionisti in una vetrina che ruota ogni giorno, con raggio di 50 km, 100 km o tutta Italia, e «Vicino a me».</p>
         </div>
-        <div class="feat-row__media"><img src="assets/img/chat.webp" width="760" height="1351" alt="Chat" loading="lazy" /></div>
+        <div class="feat-row__media"><img src="assets/img/chat.webp?v=2511" width="760" height="1351" alt="Chat" loading="lazy" /></div>
       </div>
 
     </div>
@@ -205,7 +271,7 @@
     <div class="container cta-final__inner reveal">
       <span class="eyebrow">Scarica l'app</span>
       <h2 class="h-display">Provale <em>tutte.</em></h2>
-      <p class="lead">Sono tutte nell'app. Quelle gratis le usi subito; il resto lo accendi solo se ti serve.</p>
+      <p class="lead">Sono tutte nell'app, e RistoNext è totalmente gratuita: scarichi e inizi, per tutti i reparti.</p>
       <div class="store-badges">
         <a href="https://apps.apple.com/it/app/ristonext/id6762455597?ct=sito-funzioni&amp;mt=8" target="_blank" rel="noopener" class="store-badge" data-cta="store-apple" data-pos="final" aria-label="Scarica RistoNext su App Store (si apre in una nuova scheda)">
           <svg class="store-badge__icon" viewBox="0 0 24 24" fill="currentColor"><path d="M18.7 17.3c-.3.7-.7 1.4-1.2 2-.6.8-1.1 1.4-1.5 1.7-.6.5-1.3.8-2 .8-.5 0-1.1-.1-1.9-.4-.7-.3-1.4-.4-2-.4-.7 0-1.4.1-2.1.4-.7.3-1.3.4-1.8.4-.7 0-1.4-.3-2.1-.8-.4-.3-.9-.9-1.6-1.7-.7-.9-1.2-2-1.7-3.2C1 15 .7 13.6.7 12.3c0-1.5.3-2.8 1-3.9.5-.9 1.2-1.6 2-2.1.9-.5 1.8-.8 2.8-.8.5 0 1.2.2 2.1.5.9.3 1.4.5 1.7.5.2 0 .8-.2 1.9-.5.9-.3 1.7-.5 2.4-.4 1.7.1 3 .8 3.9 2.1-1.5.9-2.3 2.2-2.3 3.9 0 1.3.5 2.4 1.4 3.3.4.4.9.7 1.5.9-.1.4-.2.7-.4 1.1zm-4.3-16.6c0 1.1-.4 2.1-1.2 3.1-1 1.1-2.1 1.8-3.4 1.7 0-.1 0-.3 0-.4 0-1.1.4-2.2 1.3-3.1.4-.5.9-.9 1.6-1.2.6-.3 1.2-.4 1.7-.5 0 .2 0 .3 0 .4z"/></svg>
@@ -221,7 +287,7 @@
         <img src="assets/img/qr-scarica.svg" width="120" height="120" alt="Codice QR: inquadralo col telefono per scaricare RistoNext" loading="lazy" decoding="async" />
         <figcaption>Dal computer? <strong>Inquadra il codice col telefono.</strong> Si apre lo store giusto: App Store su iPhone, Google Play su Android.</figcaption>
       </figure>
-      <p class="store-note">Per iscriverti non serve nessuna carta. Si paga solo quello che scegli nell'app, dallo store.</p>
+      <p class="store-note">Per iscriverti non serve nessuna carta.</p>
     </div>
   </section>
 
@@ -264,7 +330,7 @@
        sparisce vicino ai badge degli store e al piede. Il JS lo punta allo store del telefono. -->
   <div class="sticky-cta" hidden>
     <a href="#download" class="sticky-cta__btn" data-cta="store-auto" data-pos="sticky">
-      <span class="sticky-cta__main">Scarica gratis</span>
+      <span class="sticky-cta__main">Scarica l'app</span>
       <span class="sticky-cta__sub">App Store e Google Play</span>
     </a>
     <button type="button" class="sticky-cta__close" aria-label="Nascondi il bottone Scarica">

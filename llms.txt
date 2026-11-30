@@ -1,6 +1,6 @@
 # RistoNext
 
-> RistoNext è un'app gratuita per iPhone e Android, in italiano, che mette in contatto i locali della ristorazione e i professionisti del settore (cuochi, camerieri, pizzaioli, baristi, sommelier, manager). Il locale pubblica l'annuncio con contratto e retribuzione (campo obbligatorio nel modulo), il professionista vede una percentuale di compatibilità prima di candidarsi. Dentro ci sono anche turni, squadra, serate extra, competenze e chat. Annunci, candidature, turni ed extra non costano niente; gli abbonamenti sono facoltativi e si vedono nell'app. L'app è di RistoNext, l'azienda di Michele Ricciardi, che fa anche consulenza e marketing per i locali.
+> RistoNext è un'app gratuita per iPhone e Android, in italiano, che mette in contatto i locali della ristorazione e i professionisti del settore (cuochi, camerieri, pizzaioli, baristi, sommelier, manager). Il locale pubblica l'annuncio con contratto e retribuzione (campo obbligatorio nel modulo), il professionista vede una percentuale di compatibilità prima di candidarsi. Dentro ci sono anche turni, squadra, serate extra, competenze e chat. RistoNext è totalmente gratuita, per i locali e per chi cerca lavoro, in tutti i reparti. L'app è di RistoNext, l'azienda di Michele Ricciardi, che fa anche consulenza e marketing per i locali.
 
 La compatibilità si calcola su sei fattori: aree e reparti, ruoli, competenze, tipo di locale, affinità di squadra, lingue. Turni e distanza non entrano nel calcolo. Il locale può filtrare i candidati entro 30 o 60 km.
 

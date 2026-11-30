@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="it" style="background:#060608;">
+<html lang="it" style="background:#FAF7F2;">
 <head>
   <meta charset="UTF-8" />
   <meta name="color-scheme" content="dark" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>L'azienda di Michele Ricciardi - RistoNext</title>
   <meta name="description" content="RistoNext è l'app di Michele Ricciardi per locali e professionisti della ristorazione. Accanto all'app, consulenza e marketing per i locali." />
-  <meta name="theme-color" content="#060608" />
+  <meta name="theme-color" content="#FAF7F2" />
   <meta name="apple-itunes-app" content="app-id=6762455597" />
   <link rel="canonical" href="https://ristonext.com/chi-siamo.html" />
   <meta property="og:type" content="website" />
@@ -24,9 +24,8 @@
   <link rel="icon" href="favicon-48.png" type="image/png" sizes="48x48" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
   <link rel="preload" href="assets/fonts/Archivo-wght.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="preload" href="assets/fonts/Fraunces-wght.woff2" as="font" type="font/woff2" crossorigin />
   <script>/* Giro 3: ?font=vecchio mostra i caratteri di prima; la scelta resta per la sessione. */(function(){var f=null;try{f=new URLSearchParams(location.search).get('font');if(f)sessionStorage.setItem('rn-font',f);f=f||sessionStorage.getItem('rn-font')}catch(e){}if(f==='vecchio')document.documentElement.setAttribute('data-font','vecchio')})();</script>
-  <link rel="stylesheet" href="assets/css/main.css?v=20261011" />
+  <link rel="stylesheet" href="assets/css/main.css?v=20261130" />
   <script defer src="assets/vendor/gsap.min.js"></script>
   <script defer src="assets/vendor/ScrollTrigger.min.js"></script>
   <script type="application/ld+json">
@@ -64,6 +63,7 @@
     <a href="/" class="nav__logo">Risto<em>Next</em></a>
     <ul class="nav__menu">
       <li><a href="/">Home</a></li>
+      <li><a href="prova.html">Provala</a></li>
       <li><a href="ristoratori.html">Ristoratori</a></li>
       <li><a href="professionisti.html">Professionisti</a></li>
       <li><a href="funzioni.html">Funzioni</a></li>
@@ -71,17 +71,19 @@
       <li><a href="chi-siamo.html" class="active">L'azienda</a></li>
       <li><a href="contatti.html">Contatti</a></li>
     </ul>
-    <a href="#download" class="nav__cta" data-cta="store-auto" data-pos="nav">Scarica l'app <span aria-hidden="true">→</span></a>
+    <a href="/app/?da=chi-siamo-nav" class="nav__cta" data-cta="scarica-app" data-pos="nav">Scarica l'app <span aria-hidden="true">→</span></a>
     <button class="nav__burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu-mobile"><span></span><span></span><span></span></button>
   </nav>
   <div class="nav__mobile" id="menu-mobile" role="dialog" aria-label="Menu">
     <a href="/">Home</a>
+    <a href="prova.html">Provala</a>
     <a href="ristoratori.html">Ristoratori</a>
     <a href="professionisti.html">Professionisti</a>
     <a href="funzioni.html">Funzioni</a>
     <a href="consulenze.html">Consulenze</a>
     <a href="chi-siamo.html">L'azienda</a>
     <a href="contatti.html">Contatti</a>
+    <a href="/app/?da=chi-siamo-menu" data-cta="scarica-app" data-pos="menu">Scarica l'app</a>
   </div>
 
   <section class="page-hero">
@@ -105,7 +107,7 @@
         <p>I locali cercano personale, i professionisti cercano lavoro, e si incontrano su bacheche, gruppi e passaparola. L'annuncio spesso non dice la paga. Il curriculum non dice se la persona sta bene in quel locale. Si perde tempo in due.</p>
         <p>RistoNext è nata per questo. Nella vista normale il locale e il professionista vedono <strong>la stessa percentuale di compatibilità</strong>, calcolata su sei fattori: aree e reparti, ruoli, competenze, tipo di locale, affinità di squadra, lingue. L'annuncio indica anche contratto e retribuzione. Il calendario tiene insieme turni ed extra e dice chi manca. Le competenze si elencano una per una.</p>
         <p>Accanto all'app c'è il lavoro per i locali. RistoNext fa consulenza e marketing: sito, Instagram, video, campagne, strumenti digitali. Lo stesso lavoro che si vede sul profilo @ristonext, fatto per chi lo chiede.</p>
-        <p>L'app è su App Store e Google Play dall'estate 2026 e si aggiorna di continuo. Scaricarla e usare annunci, turni, squadra ed extra non costa niente. Gli abbonamenti sono facoltativi: tre per il locale, da 17,99 € al mese, e due per chi cerca lavoro, da 7,99 € al mese. Dentro ci sono i test da mandare ai candidati, il posto in cima alle ricerche e i due assistenti IA, Consulente e Coach.</p>
+        <p>L'app è su App Store e Google Play dall'estate 2026 e si aggiorna di continuo. RistoNext è totalmente gratuita, per i locali e per chi cerca lavoro. Dentro ci sono annunci, turni, squadra, extra, il test attitudinale, i quiz di lingue e i due assistenti, Assistente e Coach.</p>
       </div>
     </div>
   </section>
@@ -125,7 +127,7 @@
         <div class="value">
           <div class="value__num">02</div>
           <h3 class="value__title">Gli stessi dati per tutti e due.</h3>
-          <p class="value__desc">Nella vista normale, la percentuale che vede il locale è la stessa che vede il professionista. Gli abbonamenti e i loro prezzi sono scritti nell'app.</p>
+          <p class="value__desc">Nella vista normale, la percentuale che vede il locale è la stessa che vede il professionista.</p>
         </div>
         <div class="value">
           <div class="value__num">03</div>
@@ -139,7 +141,6 @@
   <section>
     <div class="container">
       <div class="founder reveal">
-        <div class="founder__portrait"><img src="assets/img/logo-official.webp" width="600" height="600" alt="Logo RistoNext" loading="lazy" /></div>
         <div class="founder__meta">
           <div class="founder__role">Titolare</div>
           <div class="founder__name">Michele Ricciardi</div>
@@ -182,7 +183,7 @@
         <img src="assets/img/qr-scarica.svg" width="120" height="120" alt="Codice QR: inquadralo col telefono per scaricare RistoNext" loading="lazy" decoding="async" />
         <figcaption>Dal computer? <strong>Inquadra il codice col telefono.</strong> Si apre lo store giusto: App Store su iPhone, Google Play su Android.</figcaption>
       </figure>
-      <p class="store-note">Per iscriverti non serve nessuna carta. Si paga solo quello che scegli nell'app, dallo store.</p>
+      <p class="store-note">Per iscriverti non serve nessuna carta.</p>
     </div>
   </section>
 
@@ -225,7 +226,7 @@
        sparisce vicino ai badge degli store e al piede. Il JS lo punta allo store del telefono. -->
   <div class="sticky-cta" hidden>
     <a href="#download" class="sticky-cta__btn" data-cta="store-auto" data-pos="sticky">
-      <span class="sticky-cta__main">Scarica gratis</span>
+      <span class="sticky-cta__main">Scarica l'app</span>
       <span class="sticky-cta__sub">App Store e Google Play</span>
     </a>
     <button type="button" class="sticky-cta__close" aria-label="Nascondi il bottone Scarica">

@@ -123,44 +123,47 @@ canvas { display: block; }
   /* Giro 2 (05/10 notte): fondi allineati al brand book (nero caldo #080806,
      carbone #14110c) ma un gradino piu' chiari, con le superfici distinte. */
   /* Giro 3: un gradino piu' caldo e piu' chiaro (umber), bordi tinti d'oro. */
-  --bg: #15110b;
-  --bg-rgb: 21 17 11;
-  --bg-elev: #1d1812;
-  --bg-card: #241d15;
-  --bg-deep: #080806;
+  /* 30/11: tema chiaro dell'app (Zucca, a0-project/lib/temi.ts): base, carta, bianco, neutro 200 */
+  --bg: #FAF7F2;
+  --bg-rgb: 250 247 242;
+  --bg-elev: #F4EFE6;
+  --bg-card: #FFFFFF;
+  --bg-deep: #EEE5D8;
 
   /* Avorio e inchiostro del brand: le sezioni chiare e la cella chiara del bento */
-  --ivory: #f3ead6;
-  --ivory-rgb: 243 234 214;
-  --ivory-elev: #faf4e6;
-  --ink: #2e281f;
-  --ink-mute: #5a5244;   /* 6,3:1 su avorio */
-  --ink-dim: #6b6253;    /* 4,9:1 su avorio: etichette piccole */
-  --zucca: #BA4C21;      /* l'arancione dell'app: 4,2:1 su avorio, basta per i titoli grandi e per i fondi */
-  --zucca-text: #a8431c; /* la stessa tinta piu' scura per il testo piccolo su avorio: 5,0:1 */
+  --ivory: #F4EFE6;      /* carta dell'app: le sezioni alternate */
+  --ivory-rgb: 244 239 230;
+  --ivory-elev: #FFFFFF;
+  --ink: #2E281F;
+  --ink-mute: #514534;   /* 8,2:1 su carta */
+  --ink-dim: #6F5E44;    /* 5,5:1 su carta */
+  --zucca: #BA4C21;      /* primary dell'app: fondi pieni e titoli grandi (4,7:1 su base) */
+  --zucca-text: #B64A20; /* primaryText dell'app: testo piccolo, 4,9:1 su base, 4,6:1 su carta */
 
-  --text: #f3ead6;       /* avorio del brand */
-  --text-mute: #a89f8b;  /* fumo del brand, un gradino piu' chiaro: 6,8:1 su --bg */
-  --text-dim: #948b79;   /* 5,6:1 su --bg, 4,9:1 su --bg-card: AA */
+  --text: #2E281F;       /* inchiostro dell'app: 13,7:1 su base */
+  --text-mute: #514534;  /* neutro 700: 8,7:1 su base, 8,2:1 su carta */
+  --text-dim: #6F5E44;   /* neutro 600: 5,9:1 su base, 5,5:1 su carta, 5,0:1 su neutro 200 */
 
   /* La regola dei colori (giro 3):
      ORO (#d4a82e su fondo scuro, #c9a227 per righe e anelli) = parole chiave dei titoli, etichette, numeri, bordi, aloni.
      ARANCIONE #FF7A1A = solo le AZIONI: bottoni, link, stati attivi, pallini. Testo scuro sopra (7,2:1).
      ZUCCA #BA4C21 (l'arancione dell'app) = fondi pieni e titoli sull'avorio, e la profondita' dell'arancione (premuto, ombre). */
-  --accent: #FF7A1A;
-  --accent-hot: #FF5E1A;
-  --accent-deep: #BA4C21;
-  --gold: #d4a82e;       /* oro del brand book per il fondo scuro, 9:1 */
-  --gold-line: #c9a227;  /* l'oro esatto del brand per righe, anelli, bordi */
-  --accent-rgb: 255 122 26;
-  --gold-rgb: 212 168 46;
+  /* 30/11: un accento solo, la zucca. Bottoni: bianco/base su #BA4C21 = 5,1:1 / 4,7:1; premuto #933915 = 7,4:1.
+     --gold resta come nome ma e' il primaryText dell'app (parole chiave dei titoli, etichette): 4,9:1 su base. */
+  --accent: #BA4C21;
+  --accent-hot: #933915;
+  --accent-deep: #933915;
+  --gold: #B64A20;
+  --gold-line: #C4AE8D;
+  --accent-rgb: 186 76 33;
+  --gold-rgb: 186 76 33;
 
-  --border: rgb(var(--gold-rgb) / 0.16);        /* giro 3: righe tinte d'oro, non piu' grigie */
-  --border-strong: rgb(var(--gold-rgb) / 0.36);
-  --border-field: rgba(243, 234, 214, 0.4); /* bordo dei campi del modulo: 3,4:1 sul fondo nuovo */
+  --border: #E0D2BD;         /* neutro 300 dell'app */
+  --border-strong: #C4AE8D;  /* neutro 400 */
+  --border-field: #7E6949;   /* neutro 500: bordo dei campi 4,9:1 su base */
 
-  --shadow-soft: 0 20px 60px rgba(0, 0, 0, 0.6);
-  --shadow-glow: 0 0 80px rgb(var(--gold-rgb) / 0.3);
+  --shadow-soft: 0 18px 50px rgba(46,40,31,0.12);
+  --shadow-glow: none;
 
   --radius-sm: 8px;
   --radius: 16px;
@@ -173,8 +176,8 @@ canvas { display: block; }
 
   /* Giro 3: Fraunces (display), Archivo (testo), DM Mono (etichette). Con ?font=vecchio tornano Inter, Instrument Serif e JetBrains Mono. */
   --font-sans: 'Archivo', system-ui, -apple-system, Segoe UI, sans-serif;
-  --font-display: 'Fraunces', Georgia, serif;
-  --font-mono: 'DM Mono', ui-monospace, monospace;
+  --font-display: 'Archivo', system-ui, -apple-system, Segoe UI, sans-serif;
+  --font-mono: 'Archivo', system-ui, -apple-system, Segoe UI, sans-serif; /* 30/11: solo Archivo (regola del brand) */
 
   /* Scala dei corpi (05/10 sera): 10 gradini al posto di 25 valori */
   --fs-micro: 12px;
@@ -1435,7 +1438,7 @@ section { position: relative; padding-block: clamp(80px, 12vw, 180px); }
 .value__desc { color: var(--text-mute); font-size: var(--fs-card); line-height: 1.6; }
 .founder {
   display: grid;
-  grid-template-columns: 300px 1fr;
+  grid-template-columns: 1fr; /* 1/12: tolto il logo nero accanto a Michele (chi-siamo) */
   gap: 60px;
   align-items: center;
   padding: 80px 0;
@@ -1787,3 +1790,36 @@ html.no-gsap .scrub-words .word, .scrub-words.in .word { opacity: 1; }
 
 /* Striscia che scorre: su telefono scorre anche col dito */
 .h-scroll--native .h-scroll__track { scroll-snap-type: x mandatory; }
+
+
+/* ==========================================================================
+   30/11/2026 — Tema chiaro dell'app su tutto il sito.
+   Via nero, oro, bagliori e sfumature: restano crema, carta, inchiostro e zucca.
+   ========================================================================== */
+.aurora, .aurora__blob, .cta-final__bg, .page-hero__bg, .phone-scene::before,
+.hero__logo-ring, .hero__logo-sheen { display: none !important; }
+.hero, .hero::before, .hero::after, .bento__cell::before, .bento__cell--light::before,
+.dual-card::before, .feat-row__media::after, .h-scroll__card::after { background: none !important; }
+.mini-cta { background: var(--bg-elev); }
+.founder__portrait { background: var(--bg-deep); }
+.hero__content { text-shadow: none; }
+.nav, .nav.scrolled { background: rgb(var(--bg-rgb) / 0.94); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); }
+.nav__logo::before, .phone-scene__label::before { box-shadow: none; }
+.nav__cta { background: var(--accent); color: #fff; }
+.nav__cta:hover { background: var(--accent-hot); }
+.nav__cta:hover, .store-badge:hover { box-shadow: 0 12px 30px rgba(46,40,31,0.16); }
+.btn--primary { color: #fff; box-shadow: 0 8px 24px rgb(var(--accent-rgb) / 0.22); }
+.btn--primary:hover { box-shadow: 0 14px 34px rgb(var(--accent-rgb) / 0.28); }
+.section--light .btn--primary:hover { background: var(--accent-hot); }
+.dual-card:hover .dual-card__link, .bento__cell:hover .bento__icon { color: #fff; }
+.feat-row__media, .feat-row__media:hover, .hero__logo-coin { box-shadow: 0 30px 70px -30px rgba(46,40,31,.35); }
+.dual-card:hover { box-shadow: 0 24px 60px -30px rgba(46,40,31,.35); }
+.bento__cell, .dual-card, .h-scroll__card, .faq__item { background-color: var(--bg-card); }
+h1 em, h2 em, h3 em, .h-display em, .h-section em, .page-hero h1 em, .feat-row__title em,
+.nav__logo em, .preloader__num em { font-style: normal; }
+.store-badge__small { opacity: .85; }
+.footer { background: var(--bg-elev); border-top: 1px solid var(--border); }
+.sticky-cta__btn { color: #fff; }
+.sticky-cta__sub { opacity: 1; }
+/* Cornice del telefono: l'inchiostro dell'app al posto del nero-blu (resta un oggetto, non una superficie) */
+.phone { background: var(--ink); }
