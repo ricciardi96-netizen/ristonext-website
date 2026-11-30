@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="it" style="background:#060608;">
+<html lang="it" style="background:#FAF7F2;">
 <head>
   <meta charset="UTF-8" />
   <meta name="color-scheme" content="dark" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Personale per ristoranti: camerieri e cuochi - RistoNext</title>
-  <meta name="description" content="Cerchi camerieri, cuochi, baristi o extra? Pubblichi l'annuncio gratis e i candidati arrivano ordinati per compatibilità. Turni e squadra nella stessa app." />
-  <meta name="theme-color" content="#060608" />
+  <meta name="description" content="Cerchi camerieri, cuochi, baristi o extra, in ogni reparto? RistoNext è totalmente gratuita: i candidati arrivano ordinati per compatibilità. Turni e squadra nella stessa app." />
+  <meta name="theme-color" content="#FAF7F2" />
   <meta name="apple-itunes-app" content="app-id=6762455597" />
   <link rel="canonical" href="https://ristonext.com/ristoratori.html" />
   <meta property="og:type" content="website" />
@@ -14,7 +14,7 @@
   <meta property="og:locale" content="it_IT" />
   <meta property="og:url" content="https://ristonext.com/ristoratori.html" />
   <meta property="og:title" content="Personale per ristoranti: camerieri e cuochi - RistoNext" />
-  <meta property="og:description" content="Cerchi camerieri, cuochi, baristi o extra? Pubblichi l'annuncio gratis e i candidati arrivano ordinati per compatibilità. Turni e squadra nella stessa app." />
+  <meta property="og:description" content="Cerchi camerieri, cuochi, baristi o extra, in ogni reparto? RistoNext è totalmente gratuita: i candidati arrivano ordinati per compatibilità. Turni e squadra nella stessa app." />
   <meta property="og:image" content="https://ristonext.com/assets/img/og.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -24,9 +24,8 @@
   <link rel="icon" href="favicon-48.png" type="image/png" sizes="48x48" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
   <link rel="preload" href="assets/fonts/Archivo-wght.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="preload" href="assets/fonts/Fraunces-wght.woff2" as="font" type="font/woff2" crossorigin />
   <script>/* Giro 3: ?font=vecchio mostra i caratteri di prima; la scelta resta per la sessione. */(function(){var f=null;try{f=new URLSearchParams(location.search).get('font');if(f)sessionStorage.setItem('rn-font',f);f=f||sessionStorage.getItem('rn-font')}catch(e){}if(f==='vecchio')document.documentElement.setAttribute('data-font','vecchio')})();</script>
-  <link rel="stylesheet" href="assets/css/main.css?v=20261011" />
+  <link rel="stylesheet" href="assets/css/main.css?v=20261130" />
   <script defer src="assets/vendor/gsap.min.js"></script>
   <script defer src="assets/vendor/ScrollTrigger.min.js"></script>
   <script type="application/ld+json">
@@ -56,10 +55,10 @@
   "mainEntity": [
     {
       "@type": "Question",
-      "name": "Quanto costa pubblicare un annuncio?",
+      "name": "Quanto costa usare RistoNext?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Niente. Annunci, candidature, turni, squadra ed extra sono gratis. Per iscriverti non serve nessuna carta. Gli abbonamenti sono facoltativi: Azienda Base, 17,99 € al mese, con 20 test attitudinali al mese da mandare ai candidati; Azienda Plus, 29,99 €, con 50 test, il Consulente IA in chat e i tuoi annunci in cima alle ricerche; Azienda + Consulente, 44,99 €, con tutto della Plus, 100 test e il doppio delle richieste al Consulente. Il prezzo che paghi è quello che ti mostra lo store, prima di qualsiasi acquisto."
+        "text": "Niente: RistoNext è totalmente gratuita. Annunci, candidature, turni, squadra, extra e Assistente sono dentro l'app, per tutti i reparti. Per iscriverti non serve nessuna carta."
       }
     },
     {
@@ -83,7 +82,7 @@
       "name": "Nella mia zona c'è qualcuno?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Dipende dalla zona, e un numero che non posso dimostrare non te lo scrivo. L'app è nuova: in alcune zone i profili sono ancora pochi. L'annuncio non costa niente e resta lì per chi arriva dopo. Con «Vicino a me» vedi solo chi sta entro 30 o 60 km."
+        "text": "Dipende dalla zona, e un numero che non posso dimostrare non te lo scrivo. RistoNext è partita da poco: in alcune zone i profili sono ancora pochi. L'annuncio non costa niente e resta lì per chi arriva dopo. Con «Vicino a me» vedi solo chi sta entro 30 o 60 km."
       }
     }
   ]
@@ -104,6 +103,7 @@
     <a href="/" class="nav__logo">Risto<em>Next</em></a>
     <ul class="nav__menu">
       <li><a href="/">Home</a></li>
+      <li><a href="prova.html">Provala</a></li>
       <li><a href="ristoratori.html" class="active">Ristoratori</a></li>
       <li><a href="professionisti.html">Professionisti</a></li>
       <li><a href="funzioni.html">Funzioni</a></li>
@@ -111,17 +111,19 @@
       <li><a href="chi-siamo.html">L'azienda</a></li>
       <li><a href="contatti.html">Contatti</a></li>
     </ul>
-    <a href="#download" class="nav__cta" data-cta="store-auto" data-pos="nav">Scarica l'app <span aria-hidden="true">→</span></a>
+    <a href="/app/?da=ristoratori-nav" class="nav__cta" data-cta="scarica-app" data-pos="nav">Scarica l'app <span aria-hidden="true">→</span></a>
     <button class="nav__burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu-mobile"><span></span><span></span><span></span></button>
   </nav>
   <div class="nav__mobile" id="menu-mobile" role="dialog" aria-label="Menu">
     <a href="/">Home</a>
+    <a href="prova.html">Provala</a>
     <a href="ristoratori.html">Ristoratori</a>
     <a href="professionisti.html">Professionisti</a>
     <a href="funzioni.html">Funzioni</a>
     <a href="consulenze.html">Consulenze</a>
     <a href="chi-siamo.html">L'azienda</a>
     <a href="contatti.html">Contatti</a>
+    <a href="/app/?da=ristoratori-menu" data-cta="scarica-app" data-pos="menu">Scarica l'app</a>
   </div>
 
   <!-- PAGE HERO ======================================== -->
@@ -134,6 +136,7 @@
         <p class="lead word-reveal">Pubblichi l'annuncio con contratto e retribuzione: chi si candida li vede prima di farlo. I candidati arrivano ordinati per compatibilità, e chi incontrare lo decidi tu. Turni, extra e posti scoperti stanno in un calendario solo.</p>
         <div class="actions">
           <a href="#download" class="btn btn--primary" data-cta="store-auto" data-pos="hero">Scarica l'app <svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          <a href="/#locale-annuncio-1" class="btn btn--ghost" data-cta="tour" data-pos="hero">Provala tasto per tasto</a>
           <a href="contatti.html" class="btn btn--ghost" data-cta="contatto" data-pos="hero">Parla con Michele</a>
         </div>
       </div>
@@ -155,7 +158,7 @@
             <li>Distanza in chilometri sotto ogni scheda</li>
           </ul>
         </div>
-        <div class="feat-row__media"><img src="assets/img/match-ia.webp" width="760" height="1351" alt="Elenco candidati con la compatibilità in percentuale" loading="lazy" /></div>
+        <div class="feat-row__media"><img src="assets/img/match-ia.webp?v=2511" width="760" height="1351" alt="Elenco candidati con la compatibilità in percentuale" loading="lazy" /></div>
       </div>
 
       <div class="feat-row reveal">
@@ -169,7 +172,7 @@
             <li>Notifica a ogni candidatura</li>
           </ul>
         </div>
-        <div class="feat-row__media"><img src="assets/img/annuncio-paga.webp" width="760" height="1351" alt="I miei annunci" loading="lazy" /></div>
+        <div class="feat-row__media"><img src="assets/img/annuncio-paga.webp?v=2511" width="760" height="1351" alt="I miei annunci" loading="lazy" /></div>
       </div>
 
       <div class="feat-row reveal">
@@ -183,7 +186,7 @@
             <li>Deleghe per singolo permesso</li>
           </ul>
         </div>
-        <div class="feat-row__media"><img src="assets/img/squadra.webp" width="760" height="1351" alt="Squadra del locale" loading="lazy" /></div>
+        <div class="feat-row__media"><img src="assets/img/squadra.webp?v=2511" width="760" height="1351" alt="Squadra del locale" loading="lazy" /></div>
       </div>
 
       <div class="feat-row reveal">
@@ -197,7 +200,7 @@
             <li>Impegni personali con promemoria</li>
           </ul>
         </div>
-        <div class="feat-row__media"><img src="assets/img/calendario-locale.webp" width="760" height="1351" alt="Calendario del locale con turni ed extra" loading="lazy" /></div>
+        <div class="feat-row__media"><img src="assets/img/calendario-locale.webp?v=2511" width="760" height="1351" alt="Calendario del locale con turni ed extra" loading="lazy" /></div>
       </div>
 
       <div class="feat-row reveal">
@@ -211,21 +214,21 @@
             <li>Contatto diretto in chat</li>
           </ul>
         </div>
-        <div class="feat-row__media"><img src="assets/img/extra-liberi.webp" width="760" height="1351" alt="Calendario con il filtro degli extra liberi" loading="lazy" /></div>
+        <div class="feat-row__media"><img src="assets/img/extra-liberi.webp?v=2511" width="760" height="1351" alt="Calendario con il filtro degli extra liberi" loading="lazy" /></div>
       </div>
 
       <div class="feat-row reveal">
         <div>
-          <span class="feat-row__eyebrow">Consulente IA</span>
-          <h2 class="feat-row__title split">Un consulente <em>in chat.</em></h2>
-          <p class="feat-row__desc">Il Consulente legge i dati del tuo locale, annunci, candidature, turni e squadra, e risponde in chat: sui tuoi numeri e su tutto quello che riguarda la ristorazione. È in abbonamento: si sceglie solo se serve.</p>
+          <span class="feat-row__eyebrow">Assistente</span>
+          <h2 class="feat-row__title split">Un assistente <em>in chat.</em></h2>
+          <p class="feat-row__desc">L'Assistente legge i dati del tuo locale, annunci, candidature, turni e squadra, compreso il calendario dei prossimi 14 giorni, e risponde in chat: sui tuoi numeri e su tutto quello che riguarda la ristorazione. Propone anche cosa fare, con una scheda che dice il giorno, ma decidi sempre tu.</p>
           <ul class="feat-row__list">
             <li>Chat in linguaggio naturale</li>
             <li>Risposte sui tuoi dati e sulla ristorazione in generale</li>
-            <li>Nei piani Plus (10 richieste al giorno, 100 al mese) e + Consulente (20 al giorno, 200 al mese)</li>
+            <li>Propone, non fa niente da solo: la decisione è tua</li>
           </ul>
         </div>
-        <div class="feat-row__media"><img src="assets/img/consulente-ia.webp" width="760" height="1351" alt="Consulente IA" loading="lazy" /></div>
+        <div class="feat-row__media"><img src="assets/img/consulente-ia.webp?v=2511" width="760" height="1351" alt="Assistente" loading="lazy" /></div>
       </div>
 
     </div>
@@ -240,8 +243,8 @@
       </div>
       <div class="faq reveal">
         <details class="faq__item">
-          <summary class="faq__q">Quanto costa pubblicare un annuncio?</summary>
-          <p class="faq__a">Niente. Annunci, candidature, turni, squadra ed extra sono gratis. Per iscriverti non serve nessuna carta. Gli abbonamenti sono facoltativi: Azienda Base, 17,99 € al mese, con 20 test attitudinali al mese da mandare ai candidati; Azienda Plus, 29,99 €, con 50 test, il Consulente IA in chat e i tuoi annunci in cima alle ricerche; Azienda + Consulente, 44,99 €, con tutto della Plus, 100 test e il doppio delle richieste al Consulente. Il prezzo che paghi è quello che ti mostra lo store, prima di qualsiasi acquisto.</p>
+          <summary class="faq__q">Quanto costa usare RistoNext?</summary>
+          <p class="faq__a">Niente: RistoNext è totalmente gratuita. Annunci, candidature, turni, squadra, extra e Assistente sono dentro l'app, per tutti i reparti. Per iscriverti non serve nessuna carta.</p>
         </details>
         <details class="faq__item">
           <summary class="faq__q">Devo scrivere la retribuzione?</summary>
@@ -253,7 +256,7 @@
         </details>
         <details class="faq__item">
           <summary class="faq__q">Nella mia zona c'è qualcuno?</summary>
-          <p class="faq__a">Dipende dalla zona, e un numero che non posso dimostrare non te lo scrivo. L'app è nuova: in alcune zone i profili sono ancora pochi. L'annuncio non costa niente e resta lì per chi arriva dopo. Con «Vicino a me» vedi solo chi sta entro 30 o 60 km.</p>
+          <p class="faq__a">Dipende dalla zona, e un numero che non posso dimostrare non te lo scrivo. RistoNext è partita da poco: in alcune zone i profili sono ancora pochi. L'annuncio non costa niente e resta lì per chi arriva dopo. Con «Vicino a me» vedi solo chi sta entro 30 o 60 km.</p>
         </details>
       </div>
       <nav class="read-also reveal" aria-label="Leggi anche">
@@ -287,7 +290,7 @@
         <img src="assets/img/qr-scarica.svg" width="120" height="120" alt="Codice QR: inquadralo col telefono per scaricare RistoNext" loading="lazy" decoding="async" />
         <figcaption>Dal computer? <strong>Inquadra il codice col telefono.</strong> Si apre lo store giusto: App Store su iPhone, Google Play su Android.</figcaption>
       </figure>
-      <p class="store-note">Per iscriverti non serve nessuna carta. Si paga solo quello che scegli nell'app, dallo store.</p>
+      <p class="store-note">Per iscriverti non serve nessuna carta.</p>
     </div>
   </section>
 
@@ -340,7 +343,7 @@
        sparisce vicino ai badge degli store e al piede. Il JS lo punta allo store del telefono. -->
   <div class="sticky-cta" hidden>
     <a href="#download" class="sticky-cta__btn" data-cta="store-auto" data-pos="sticky">
-      <span class="sticky-cta__main">Scarica gratis</span>
+      <span class="sticky-cta__main">Scarica l'app</span>
       <span class="sticky-cta__sub">App Store e Google Play</span>
     </a>
     <button type="button" class="sticky-cta__close" aria-label="Nascondi il bottone Scarica">

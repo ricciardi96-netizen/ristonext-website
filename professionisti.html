@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="it" style="background:#060608;">
+<html lang="it" style="background:#FAF7F2;">
 <head>
   <meta charset="UTF-8" />
   <meta name="color-scheme" content="dark" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Lavoro nella ristorazione: cameriere, cuoco - RistoNext</title>
-  <meta name="description" content="Lavoro da cameriere, cuoco, pizzaiolo o barista: sull'annuncio leggi contratto e retribuzione e vedi quanto sei compatibile. Iscriversi è gratis." />
-  <meta name="theme-color" content="#060608" />
+  <meta name="description" content="Lavoro da cameriere, cuoco, pizzaiolo o barista: sull'annuncio leggi contratto e retribuzione e vedi quanto sei compatibile. RistoNext è totalmente gratuita." />
+  <meta name="theme-color" content="#FAF7F2" />
   <meta name="apple-itunes-app" content="app-id=6762455597" />
   <link rel="canonical" href="https://ristonext.com/professionisti.html" />
   <meta property="og:type" content="website" />
@@ -14,7 +14,7 @@
   <meta property="og:locale" content="it_IT" />
   <meta property="og:url" content="https://ristonext.com/professionisti.html" />
   <meta property="og:title" content="Lavoro nella ristorazione: cameriere, cuoco - RistoNext" />
-  <meta property="og:description" content="Lavoro da cameriere, cuoco, pizzaiolo o barista: sull'annuncio leggi contratto e retribuzione e vedi quanto sei compatibile. Iscriversi è gratis." />
+  <meta property="og:description" content="Lavoro da cameriere, cuoco, pizzaiolo o barista: sull'annuncio leggi contratto e retribuzione e vedi quanto sei compatibile. RistoNext è totalmente gratuita." />
   <meta property="og:image" content="https://ristonext.com/assets/img/og.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -24,9 +24,8 @@
   <link rel="icon" href="favicon-48.png" type="image/png" sizes="48x48" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
   <link rel="preload" href="assets/fonts/Archivo-wght.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="preload" href="assets/fonts/Fraunces-wght.woff2" as="font" type="font/woff2" crossorigin />
   <script>/* Giro 3: ?font=vecchio mostra i caratteri di prima; la scelta resta per la sessione. */(function(){var f=null;try{f=new URLSearchParams(location.search).get('font');if(f)sessionStorage.setItem('rn-font',f);f=f||sessionStorage.getItem('rn-font')}catch(e){}if(f==='vecchio')document.documentElement.setAttribute('data-font','vecchio')})();</script>
-  <link rel="stylesheet" href="assets/css/main.css?v=20261011" />
+  <link rel="stylesheet" href="assets/css/main.css?v=20261130" />
   <script defer src="assets/vendor/gsap.min.js"></script>
   <script defer src="assets/vendor/ScrollTrigger.min.js"></script>
   <script type="application/ld+json">
@@ -59,7 +58,7 @@
       "name": "Candidarmi costa qualcosa?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "No. Profilo, candidature, calendario ed extra sono gratis. Per iscriverti non serve nessuna carta. Gli abbonamenti sono facoltativi: Professionista Pro, 7,99 € al mese, mette il tuo profilo in cima alle ricerche dei locali; Professionista + Coach, 9,99 €, aggiunge il Coach IA in chat. Il prezzo che paghi è quello che ti mostra lo store, prima di qualsiasi acquisto."
+        "text": "Niente: RistoNext è totalmente gratuita. Profilo, candidature, calendario, extra, quiz di lingue e test attitudinale sono dentro l'app, per tutti i reparti. Per iscriverti non serve nessuna carta."
       }
     },
     {
@@ -104,6 +103,7 @@
     <a href="/" class="nav__logo">Risto<em>Next</em></a>
     <ul class="nav__menu">
       <li><a href="/">Home</a></li>
+      <li><a href="prova.html">Provala</a></li>
       <li><a href="ristoratori.html">Ristoratori</a></li>
       <li><a href="professionisti.html" class="active">Professionisti</a></li>
       <li><a href="funzioni.html">Funzioni</a></li>
@@ -111,17 +111,19 @@
       <li><a href="chi-siamo.html">L'azienda</a></li>
       <li><a href="contatti.html">Contatti</a></li>
     </ul>
-    <a href="#download" class="nav__cta" data-cta="store-auto" data-pos="nav">Scarica l'app <span aria-hidden="true">→</span></a>
+    <a href="/app/?da=professionisti-nav" class="nav__cta" data-cta="scarica-app" data-pos="nav">Scarica l'app <span aria-hidden="true">→</span></a>
     <button class="nav__burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu-mobile"><span></span><span></span><span></span></button>
   </nav>
   <div class="nav__mobile" id="menu-mobile" role="dialog" aria-label="Menu">
     <a href="/">Home</a>
+    <a href="prova.html">Provala</a>
     <a href="ristoratori.html">Ristoratori</a>
     <a href="professionisti.html">Professionisti</a>
     <a href="funzioni.html">Funzioni</a>
     <a href="consulenze.html">Consulenze</a>
     <a href="chi-siamo.html">L'azienda</a>
     <a href="contatti.html">Contatti</a>
+    <a href="/app/?da=professionisti-menu" data-cta="scarica-app" data-pos="menu">Scarica l'app</a>
   </div>
 
   <section class="page-hero">
@@ -132,7 +134,8 @@
         <h1 class="split">Sai cosa ti offrono, prima di <em>candidarti.</em></h1>
         <p class="lead word-reveal">Sull'annuncio leggi ruolo, locale, contratto e retribuzione, e vedi quanto sei compatibile col tuo profilo. Cuoco, cameriere, pizzaiolo, barista, sommelier, aiuto cucina, manager, host.</p>
         <div class="actions">
-          <a href="#download" class="btn btn--primary" data-cta="store-auto" data-pos="hero">Iscriviti gratis <svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          <a href="#download" class="btn btn--primary" data-cta="store-auto" data-pos="hero">Iscriviti <svg class="btn__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17L17 7M9 7h8v8"/></svg></a>
+          <a href="/#professionista-cv-1" class="btn btn--ghost" data-cta="tour" data-pos="hero">Provala tasto per tasto</a>
           <a href="funzioni.html" class="btn btn--ghost" data-cta="funzioni" data-pos="hero">Guarda le funzioni</a>
         </div>
       </div>
@@ -146,14 +149,14 @@
         <div>
           <span class="feat-row__eyebrow">Profilo</span>
           <h2 class="feat-row__title split">Il profilo <em>al posto del CV.</em></h2>
-          <p class="feat-row__desc">Ruoli, aree, competenze, lingue con il livello, dove vuoi lavorare. Il locale legge il profilo, e dal profilo nasce la percentuale. Puoi importare il CV in PDF: l'IA lo legge e scrive le esperienze. L'importazione è un acquisto singolo, facoltativo.</p>
+          <p class="feat-row__desc">Ruoli, aree, competenze, lingue con il livello, dove vuoi lavorare. Il locale legge il profilo, e dal profilo nasce la percentuale. Le esperienze si scrivono a mano; quelle confermate dal locale dove hai lavorato compaiono come «Verificata sul lavoro».</p>
           <ul class="feat-row__list">
             <li>Ruoli e aree: cucina, sala, bar, gestione</li>
             <li>Esperienze con locale, ruolo e date</li>
-            <li>Importazione del CV da PDF con l'IA, con un acquisto singolo</li>
+            <li>Esperienze, studi e lingue scritti a mano, passo passo</li>
           </ul>
         </div>
-        <div class="feat-row__media"><img src="assets/img/profilo-professionista.webp" width="760" height="1351" alt="Profilo professionista" loading="lazy" /></div>
+        <div class="feat-row__media"><img src="assets/img/profilo-professionista.webp?v=2511" width="760" height="1351" alt="Profilo professionista" loading="lazy" /></div>
       </div>
 
       <div class="feat-row reveal">
@@ -167,21 +170,21 @@
             <li>Candidature con un tap</li>
           </ul>
         </div>
-        <div class="feat-row__media"><img src="assets/img/annunci-compatibilita.webp" width="760" height="1351" alt="Elenco annunci con la compatibilità in percentuale" loading="lazy" /></div>
+        <div class="feat-row__media"><img src="assets/img/annunci-compatibilita.webp?v=2511" width="760" height="1351" alt="Elenco annunci con la compatibilità in percentuale" loading="lazy" /></div>
       </div>
 
       <div class="feat-row reveal">
         <div>
           <span class="feat-row__eyebrow">Competenze</span>
           <h2 class="feat-row__title split">Le competenze, <em>una per una.</em></h2>
-          <p class="feat-row__desc">Elenchi le competenze del tuo ruolo. Per ciascuna puoi fare un quiz nell'app, preparato con l'IA, aggiungere un certificato o un documento. Il locale le vede sul profilo, e contano nella percentuale.</p>
+          <p class="feat-row__desc">Elenchi le competenze del tuo ruolo. Per ciascuna puoi fare un quiz nell'app, preparato dall'app, aggiungere un certificato o un documento. Il locale le vede sul profilo, e contano nella percentuale.</p>
           <ul class="feat-row__list">
-            <li>Quiz per competenza, preparato con l'IA</li>
+            <li>Quiz per competenza, preparato dall'app</li>
             <li>Certificati e documenti allegati</li>
             <li>Le competenze entrano nel calcolo della compatibilità</li>
           </ul>
         </div>
-        <div class="feat-row__media"><img src="assets/img/competenze.webp" width="760" height="1351" alt="Percorso competenze" loading="lazy" /></div>
+        <div class="feat-row__media"><img src="assets/img/competenze.webp?v=2511" width="760" height="1351" alt="Percorso competenze" loading="lazy" /></div>
       </div>
 
       <div class="feat-row reveal">
@@ -195,7 +198,7 @@
             <li>Promemoria 15 minuti, 1 ora o il giorno prima</li>
           </ul>
         </div>
-        <div class="feat-row__media"><img src="assets/img/professionista-turni.webp" width="760" height="1351" alt="Calendario del professionista con i suoi turni" loading="lazy" /></div>
+        <div class="feat-row__media"><img src="assets/img/professionista-turni.webp?v=2511" width="760" height="1351" alt="Calendario del professionista con i suoi turni" loading="lazy" /></div>
       </div>
 
       <div class="feat-row reveal">
@@ -209,21 +212,21 @@
             <li>Accordo diretto in chat</li>
           </ul>
         </div>
-        <div class="feat-row__media"><img src="assets/img/professionista-chi-cerca.webp" width="760" height="1351" alt="Chi cerca un extra in zona" loading="lazy" /></div>
+        <div class="feat-row__media"><img src="assets/img/professionista-chi-cerca.webp?v=2511" width="760" height="1351" alt="Chi cerca un extra in zona" loading="lazy" /></div>
       </div>
 
       <div class="feat-row reveal">
         <div>
-          <span class="feat-row__eyebrow">Coach IA</span>
+          <span class="feat-row__eyebrow">Coach</span>
           <h2 class="feat-row__title split">Un coach <em>in chat.</em></h2>
-          <p class="feat-row__desc">Il Coach legge il tuo profilo e le tue candidature e risponde alle tue domande: cosa migliorare, come prepararti a un colloquio, quali competenze aggiungere. È in abbonamento, si sceglie solo se serve.</p>
+          <p class="feat-row__desc">Il Coach legge il tuo profilo e le tue candidature e risponde alle tue domande: cosa migliorare, come prepararti a un colloquio, quali competenze aggiungere. Ha la stessa potenza dell'Assistente dei locali.</p>
           <ul class="feat-row__list">
             <li>Chat in linguaggio naturale</li>
             <li>Risposte sul tuo profilo e sul lavoro in generale</li>
-            <li>Nel piano Professionista + Coach: 10 domande al giorno, 30 al mese</li>
+            <li>Propone, ma decidi sempre tu</li>
           </ul>
         </div>
-        <div class="feat-row__media"><img src="assets/img/coach-ia.webp" width="760" height="1351" alt="Coach IA" loading="lazy" /></div>
+        <div class="feat-row__media"><img src="assets/img/coach-ia.webp?v=2511" width="760" height="1351" alt="Coach" loading="lazy" /></div>
       </div>
 
     </div>
@@ -239,7 +242,7 @@
       <div class="faq reveal">
         <details class="faq__item">
           <summary class="faq__q">Candidarmi costa qualcosa?</summary>
-          <p class="faq__a">No. Profilo, candidature, calendario ed extra sono gratis. Per iscriverti non serve nessuna carta. Gli abbonamenti sono facoltativi: Professionista Pro, 7,99 € al mese, mette il tuo profilo in cima alle ricerche dei locali; Professionista + Coach, 9,99 €, aggiunge il Coach IA in chat. Il prezzo che paghi è quello che ti mostra lo store, prima di qualsiasi acquisto.</p>
+          <p class="faq__a">Niente: RistoNext è totalmente gratuita. Profilo, candidature, calendario, extra, quiz di lingue e test attitudinale sono dentro l'app, per tutti i reparti. Per iscriverti non serve nessuna carta.</p>
         </details>
         <details class="faq__item">
           <summary class="faq__q">La paga è scritta sull'annuncio?</summary>
@@ -267,8 +270,8 @@
     <div class="cta-final__bg" aria-hidden="true"></div>
     <div class="container cta-final__inner reveal">
       <span class="eyebrow">Scarica l'app</span>
-      <h2 class="h-display">Il profilo è <em>gratis.</em></h2>
-      <p class="lead">Ti iscrivi, compili il profilo e vedi gli annunci ordinati per compatibilità. Candidarti non costa niente. Gli abbonamenti sono facoltativi: profilo in cima alle ricerche dei locali (7,99 € al mese), anche col Coach IA (9,99 €). L'account si cancella quando vuoi.</p>
+      <h2 class="h-display">RistoNext è <em>totalmente gratuita.</em></h2>
+      <p class="lead">Ti iscrivi, compili il profilo e vedi gli annunci ordinati per compatibilità. Candidarti non costa niente e per iscriverti non serve nessuna carta. L'account si cancella quando vuoi.</p>
       <div class="store-badges">
         <a href="https://apps.apple.com/it/app/ristonext/id6762455597?ct=sito-professionisti&amp;mt=8" target="_blank" rel="noopener" class="store-badge" data-cta="store-apple" data-pos="final" aria-label="Scarica RistoNext su App Store (si apre in una nuova scheda)">
           <svg class="store-badge__icon" viewBox="0 0 24 24" fill="currentColor"><path d="M18.7 17.3c-.3.7-.7 1.4-1.2 2-.6.8-1.1 1.4-1.5 1.7-.6.5-1.3.8-2 .8-.5 0-1.1-.1-1.9-.4-.7-.3-1.4-.4-2-.4-.7 0-1.4.1-2.1.4-.7.3-1.3.4-1.8.4-.7 0-1.4-.3-2.1-.8-.4-.3-.9-.9-1.6-1.7-.7-.9-1.2-2-1.7-3.2C1 15 .7 13.6.7 12.3c0-1.5.3-2.8 1-3.9.5-.9 1.2-1.6 2-2.1.9-.5 1.8-.8 2.8-.8.5 0 1.2.2 2.1.5.9.3 1.4.5 1.7.5.2 0 .8-.2 1.9-.5.9-.3 1.7-.5 2.4-.4 1.7.1 3 .8 3.9 2.1-1.5.9-2.3 2.2-2.3 3.9 0 1.3.5 2.4 1.4 3.3.4.4.9.7 1.5.9-.1.4-.2.7-.4 1.1zm-4.3-16.6c0 1.1-.4 2.1-1.2 3.1-1 1.1-2.1 1.8-3.4 1.7 0-.1 0-.3 0-.4 0-1.1.4-2.2 1.3-3.1.4-.5.9-.9 1.6-1.2.6-.3 1.2-.4 1.7-.5 0 .2 0 .3 0 .4z"/></svg>
@@ -284,7 +287,7 @@
         <img src="assets/img/qr-scarica.svg" width="120" height="120" alt="Codice QR: inquadralo col telefono per scaricare RistoNext" loading="lazy" decoding="async" />
         <figcaption>Dal computer? <strong>Inquadra il codice col telefono.</strong> Si apre lo store giusto: App Store su iPhone, Google Play su Android.</figcaption>
       </figure>
-      <p class="store-note">Per iscriverti non serve nessuna carta. Si paga solo quello che scegli nell'app, dallo store.</p>
+      <p class="store-note">Per iscriverti non serve nessuna carta.</p>
     </div>
   </section>
 
@@ -327,7 +330,7 @@
        sparisce vicino ai badge degli store e al piede. Il JS lo punta allo store del telefono. -->
   <div class="sticky-cta" hidden>
     <a href="#download" class="sticky-cta__btn" data-cta="store-auto" data-pos="sticky">
-      <span class="sticky-cta__main">Scarica gratis</span>
+      <span class="sticky-cta__main">Scarica l'app</span>
       <span class="sticky-cta__sub">App Store e Google Play</span>
     </a>
     <button type="button" class="sticky-cta__close" aria-label="Nascondi il bottone Scarica">

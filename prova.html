@@ -1,0 +1,961 @@
+<!DOCTYPE html>
+<html lang="it" style="background:#FAF7F2;">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="color-scheme" content="dark" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Prova RistoNext tasto per tasto · Le schermate vere dell'app</title>
+  <meta name="description" content="Prova RistoNext sulle schermate vere dell'app, un tasto alla volta: per chi ha un locale e per chi cerca lavoro nella ristorazione. Annunci, candidature, turni, squadra ed extra." />
+  <meta name="theme-color" content="#FAF7F2" />
+  <meta name="apple-itunes-app" content="app-id=6762455597" />
+  <link rel="canonical" href="https://ristonext.com/prova.html" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="RistoNext" />
+  <meta property="og:locale" content="it_IT" />
+  <meta property="og:url" content="https://ristonext.com/prova.html" />
+  <meta property="og:title" content="Prova RistoNext tasto per tasto · Le schermate vere dell'app" />
+  <meta property="og:description" content="Prova RistoNext sulle schermate vere dell'app, un tasto alla volta: per chi ha un locale e per chi cerca lavoro nella ristorazione. Annunci, candidature, turni, squadra ed extra." />
+  <meta property="og:image" content="https://ristonext.com/assets/img/og.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Logo di RistoNext" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="icon" href="favicon-48.png" type="image/png" sizes="48x48" />
+  <link rel="apple-touch-icon" href="apple-touch-icon.png" />
+  <link rel="preload" href="assets/fonts/Archivo-wdth-wght.woff2" as="font" type="font/woff2" crossorigin />
+  <script>/* Giro 3: ?font=vecchio mostra i caratteri di prima; la scelta resta per la sessione. */(function(){var f=null;try{f=new URLSearchParams(location.search).get('font');if(f)sessionStorage.setItem('rn-font',f);f=f||sessionStorage.getItem('rn-font')}catch(e){}if(f==='vecchio')document.documentElement.setAttribute('data-font','vecchio')})();</script>
+  <link rel="stylesheet" href="assets/css/main.css?v=20261130" />
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://ristonext.com/#azienda",
+      "name": "RistoNext",
+      "url": "https://ristonext.com/",
+      "logo": "https://ristonext.com/assets/img/logo-official.png",
+      "email": "info@ristonext.com",
+      "founder": {
+        "@type": "Person",
+        "name": "Michele Ricciardi"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Italia"
+      },
+      "sameAs": [
+        "https://www.instagram.com/ristonext/",
+        "https://apps.apple.com/it/app/ristonext/id6762455597",
+        "https://play.google.com/store/apps/details?id=dev.a0.apps.ristonext493"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://ristonext.com/#sito",
+      "url": "https://ristonext.com/",
+      "name": "RistoNext",
+      "inLanguage": "it-IT",
+      "publisher": {
+        "@id": "https://ristonext.com/#azienda"
+      }
+    },
+    {
+      "@type": "MobileApplication",
+      "@id": "https://ristonext.com/#app",
+      "name": "RistoNext",
+      "operatingSystem": "iOS, Android",
+      "applicationCategory": "BusinessApplication",
+      "inLanguage": "it",
+      "description": "L'app che mette insieme locali e professionisti della ristorazione: annunci con contratto e retribuzione, compatibilità in percentuale, turni, squadra ed extra.",
+      "url": "https://ristonext.com/",
+      "image": "https://ristonext.com/assets/img/og.jpg",
+      "screenshot": [
+        "https://ristonext.com/assets/img/annunci-compatibilita.webp?v=2511",
+        "https://ristonext.com/assets/img/profilo-professionista.webp?v=2511",
+        "https://ristonext.com/assets/img/squadra.webp?v=2511"
+      ],
+      "installUrl": [
+        "https://apps.apple.com/it/app/ristonext/id6762455597",
+        "https://play.google.com/store/apps/details?id=dev.a0.apps.ristonext493"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "EUR"
+      },
+      "publisher": {
+        "@id": "https://ristonext.com/#azienda"
+      }
+    }
+  ]
+}
+  </script>
+  <style>
+@font-face{font-family:"Archivo Tour";font-style:normal;font-weight:400 900;font-stretch:62% 125%;font-display:swap;
+  src:url(assets/fonts/Archivo-wdth-wght.woff2) format("woff2")}
+
+/* Tour guidato automatico · generato da tour-sorgenti/genera.py: NON modificare index.html a mano
+ * theme: tema Zucca di a0-project/lib/temi.ts (id 'arancione') · solo Archivo
+ * paper #FAF7F2 · accent #BA4C21 · ink #2E281F
+ * contrasto (calcolato, WCAG): ink/paper 13,65 · ink-2/paper 8,73 · muted/paper 5,85 · accent-text/paper 4,93
+ *   white/accent 5,07 · ink/surface 14,3 · muted/surface 6,24 · accent-text/surface 5,28
+ *   schede sopra lo schermo: surface su velo ink 60% -> testo sempre ink o muted su surface
+ * niente cornice di telefono: solo lo schermo con raggio e ombra
+ */
+.tz{
+  --paper:#FAF7F2; --surface:#FFFFFF; --paper-2:#F4EFE6; --line:#E0D2BD;
+  --ink:#2E281F; --ink-2:#514534; --muted:#6F5E44;
+  --accent:#BA4C21; --accent-dark:#933915; --accent-text:#B64A20; --on-accent:#FFFFFF;
+  --shade:rgba(46,40,31,.15); --shade-2:rgba(46,40,31,.35); --veil:rgba(46,40,31,.6);
+  --font:"Archivo Tour","Archivo", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  /* corpi: una scala */
+  --t-xs:.8125rem; --t-sm:1rem; --t-base:1.0625rem; --t-lg:1.3125rem;
+  --t-xl:clamp(1.375rem, 1.1rem + .9vw, 1.75rem);
+  --t-display:clamp(2rem, 1.3rem + 2.2vw, 3.25rem);
+  /* spazi: 4 pt */
+  --s-1:4px; --s-2:8px; --s-3:12px; --s-4:16px; --s-5:24px; --s-6:32px; --s-7:48px;
+  /* raggi: una scala */
+  --r-sm:8px; --r-md:14px; --r-screen:28px; --r-pill:999px;
+  --ease-out:cubic-bezier(.22,1,.36,1); --ease-in-out:cubic-bezier(.65,0,.35,1);
+  --dur-1:160ms; --dur-2:320ms; --dur-3:480ms;
+  /* telefono: schermo + didascalia + comandi stanno nella vista (barra 64 + didascalia + comandi = 230 px) */
+  --scr:min(calc(100vw - 32px), max(240px, calc((100svh - 250px) * 760 / 1352)), 400px);
+}
+*,*::before,*::after{box-sizing:border-box}
+.tz{background:var(--paper);color:var(--ink);font-family:var(--font);font-size:var(--t-base);line-height:1.5;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+.tz a{color:inherit}
+button{font:inherit;color:inherit}
+[hidden]{display:none!important}
+.tz :focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:var(--r-sm)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ---------- impianto ---------- */
+.tour{display:grid;gap:var(--s-4) var(--s-5);padding:0 clamp(16px,4vw,48px) var(--s-6);
+  grid-template-columns:minmax(0,1fr);grid-template-areas:"intro" "stage" "panel" "index";align-items:start}
+.intro{grid-area:intro;min-width:0;display:flex;flex-direction:column;gap:var(--s-2)}
+.stage{grid-area:stage;min-width:0}.panel{grid-area:panel;min-width:0}.index{grid-area:index;min-width:0}
+.tz h1{font-size:var(--t-lg);font-weight:800;font-variation-settings:"wdth" 110;line-height:1.04;letter-spacing:-.025em;margin:0;overflow-wrap:anywhere;min-width:0}
+.t-lead{display:none;margin:0 0 var(--s-4);color:var(--ink-2);max-width:34ch}
+.seg{display:inline-flex;padding:4px;gap:4px;border-radius:var(--r-pill);background:var(--paper-2);max-width:100%;align-self:flex-start}
+.seg button{border:0;background:transparent;font-weight:600;font-size:var(--t-sm);line-height:1;color:var(--ink-2);padding:var(--s-3) var(--s-4);border-radius:var(--r-pill);cursor:pointer;white-space:nowrap;min-height:44px}
+.seg button:hover{color:var(--ink)}
+.seg button[aria-pressed="true"]{background:var(--surface);color:var(--ink);box-shadow:0 1px 3px var(--shade)}
+body:not(.started) .seg,body:not(.started) .index{display:none}
+
+/* ---------- schermo ---------- */
+.stage{display:flex;flex-direction:column;align-items:center;gap:var(--s-3);scroll-margin-top:calc(var(--navh) + 8px)}
+.screen{position:relative;width:var(--scr);aspect-ratio:760/1352;border-radius:var(--r-screen);overflow:hidden;background:var(--paper-2);
+  box-shadow:0 0 0 1px var(--line),0 24px 48px -24px var(--shade-2),0 6px 14px -8px var(--shade);isolation:isolate;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.layer{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity var(--dur-2) var(--ease-out)}
+.layer.on{opacity:1}
+.screen.shake{animation:shake 360ms var(--ease-in-out)}
+@keyframes shake{20%{transform:translateX(-6px)}45%{transform:translateX(5px)}70%{transform:translateX(-3px)}90%{transform:translateX(1px)}}
+
+/* il punto da toccare: area vera del tasto, mai sotto 44 px, centro invariato */
+.hot{position:absolute;transform:translate(-50%,-50%);min-width:44px;min-height:44px;padding:0;border:0;background:transparent;border-radius:12px;cursor:pointer;z-index:3;
+  box-shadow:0 0 0 2px var(--surface),0 0 0 5px var(--ink);transition:box-shadow var(--dur-1) var(--ease-out),background-color var(--dur-1) var(--ease-out)}
+.hot::after{content:"";position:absolute;inset:-5px;border-radius:15px;border:3px solid var(--ink);animation:tpulse 1.8s var(--ease-out) infinite;pointer-events:none}
+.hot:hover{background:rgba(46,40,31,.08)}
+.hot.press{background:rgba(46,40,31,.18)}
+.hot:focus-visible{outline:3px solid var(--surface);outline-offset:6px}
+@keyframes tpulse{from{transform:scale(1);opacity:.8}to{transform:scale(1.18);opacity:0}}
+.finger{position:absolute;left:0;top:0;width:30px;height:30px;margin:-15px 0 0 -15px;border-radius:50%;background:var(--shade-2);border:2px solid var(--surface);box-shadow:0 4px 12px var(--shade-2);pointer-events:none;z-index:4;opacity:0;transition:opacity var(--dur-1) var(--ease-out)}
+.hint{font-size:var(--t-sm);font-weight:600;color:var(--ink);background:var(--surface);border:1.5px solid var(--ink);border-radius:var(--r-md);padding:var(--s-1) var(--s-3);position:absolute;left:50%;bottom:var(--s-4);transform:translateX(-50%);z-index:5;width:max-content;max-width:calc(100% - 24px);text-align:center;opacity:0;transition:opacity var(--dur-1) var(--ease-out);pointer-events:none}
+.hint.show{opacity:1}
+.hint.up{bottom:auto;top:var(--s-4)}
+
+/* schede sopra lo schermo: scelta del lato, capitolo, fine */
+.over{position:absolute;inset:0;z-index:6;display:grid;place-items:center;padding:var(--s-4);background:var(--veil)}
+.card{width:100%;background:var(--surface);color:var(--ink);border-radius:var(--r-md);padding:var(--s-5) var(--s-4);box-shadow:0 12px 32px -12px var(--shade-2);text-align:center;display:grid;gap:var(--s-2)}
+.card .ck{margin:0;font-size:var(--t-sm);font-weight:700;color:var(--accent-text);font-variant-numeric:tabular-nums}
+.card .cp{margin:0;font-size:var(--t-sm);color:var(--muted)}
+.card .ct{margin:0;font-size:var(--t-xl);font-weight:800;font-variation-settings:"wdth" 104;line-height:1.12;letter-spacing:-.015em}
+.card .cm{margin:0;font-size:var(--t-sm);color:var(--ink-2)}
+.card .tb{width:100%;margin-top:var(--s-2)}
+.card .choices{display:grid;gap:var(--s-2);margin-top:var(--s-2)}
+.card .choices .tb{margin:0;background:var(--surface);border-width:2px;font-size:var(--t-base);font-weight:700}
+.card .choices .tb:hover{background:var(--ink);color:var(--surface)}
+.tick{height:4px;border-radius:var(--r-pill);background:var(--line);overflow:hidden;margin-top:var(--s-2)}
+.tick span{display:block;height:100%;background:var(--ink);transform-origin:left;transform:scaleX(0)}
+.tick.run span{animation:tick var(--tick,3s) linear forwards}
+@keyframes tick{to{transform:scaleX(1)}}
+
+/* didascalia sotto lo schermo (solo telefono) */
+.cap{width:var(--scr);margin:0;text-align:center;display:grid;gap:2px}
+.cap small{font-size:var(--t-xs);color:var(--muted);font-variant-numeric:tabular-nums}
+.cap b{font-size:var(--t-sm);font-weight:700;color:var(--ink);line-height:1.3}
+body:not(.started) .cap{display:none}
+
+/* comandi del tour */
+.ctl{display:flex;flex-wrap:wrap;justify-content:center;gap:var(--s-2);max-width:100%}
+body:not(.started) .ctl{display:none}
+.tb{display:inline-flex;align-items:center;justify-content:center;gap:var(--s-2);min-height:48px;padding:0 var(--s-5);border-radius:var(--r-pill);font-weight:600;font-size:var(--t-sm);line-height:1;text-decoration:none;white-space:nowrap;cursor:pointer;border:1.5px solid transparent;background:transparent;transition:background-color var(--dur-1) var(--ease-out),color var(--dur-1) var(--ease-out),transform var(--dur-1) var(--ease-out)}
+.tb svg{width:18px;height:18px;flex:none}
+.tb-main{background:var(--accent);color:var(--on-accent)}
+.tb-main:hover{background:var(--accent-dark)}
+.tb-line{border-color:var(--ink);color:var(--ink)}
+.tb-line:hover{background:var(--ink);color:var(--paper)}
+.tb:active{transform:translateY(1px)}
+.tb[disabled]{opacity:.4;cursor:default;pointer-events:none}
+.ctl .tb{min-height:44px;padding:0 var(--s-4)}
+.ctl .ico{padding:0;width:44px}
+.ctl .ico .lbl{display:none}
+@media (max-width:379px){.ctl{gap:4px}.ctl .tb{padding:0 12px}.ctl .ico{padding:0}}
+
+/* ---------- pannello ----------
+ * telefono: passo, poi spiegazione della sezione; affiancato: sezione in alto, passo sotto */
+.panel{display:flex;flex-direction:column}
+.t-step{order:1}.sec{order:2;margin-top:var(--s-5);padding-top:var(--s-5);border-top:1px solid var(--line)}.keys{order:3}
+.flow{font-size:var(--t-sm);font-weight:700;color:var(--ink-2);margin:0 0 var(--s-1)}
+.sec-t{font-size:var(--t-lg);font-weight:800;line-height:1.2;letter-spacing:-.01em;margin:0 0 var(--s-3)}
+.sec-d{margin:0;display:grid;gap:var(--s-3);max-width:60ch}
+.sec-d dt{display:inline;font-size:var(--t-xs);font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);margin-right:var(--s-2)}
+.sec-d dd{display:inline}
+.sec-d dd{margin:0;font-size:var(--t-sm);color:var(--ink-2);line-height:1.5}
+.count{font-size:var(--t-sm);color:var(--muted);margin:0 0 var(--s-2);font-variant-numeric:tabular-nums}
+.bar{display:flex;align-items:center;gap:2px;margin:0 0 var(--s-4);max-width:460px;height:10px}
+.bar span.cut{margin-left:6px}
+.bar span.cur{height:10px}
+.bar span{flex:var(--n,1) 1 0;min-width:2px;height:6px;border-radius:var(--r-pill);background:var(--line);position:relative;overflow:hidden}
+.bar span::after{content:"";position:absolute;inset:0;background:var(--accent);transform:scaleX(var(--p,0));transform-origin:left;transition:transform var(--dur-3) var(--ease-out)}
+.say{font-size:var(--t-xl);font-weight:800;font-variation-settings:"wdth" 104;line-height:1.15;letter-spacing:-.015em;margin:0 0 var(--s-3)}
+.detail{color:var(--ink-2);margin:0 0 var(--s-4);max-width:44ch}
+.act{display:flex;align-items:center;gap:var(--s-2);margin:0 0 var(--s-4);font-weight:700;color:var(--ink)}
+.act::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--accent);flex:none}
+.say,.detail,.act{transition:opacity var(--dur-1) var(--ease-out)}
+.swap .say,.swap .detail,.swap .act{opacity:0}
+.keys{font-size:var(--t-xs);color:var(--muted);margin:var(--s-4) 0 0;max-width:52ch}
+.finish{margin:0 0 var(--s-4);display:grid;gap:var(--s-3);scroll-margin-top:calc(var(--navh) + 12px)}
+.finish p{margin:0}
+.finish .free{font-weight:700;font-size:var(--t-lg)}
+.dl{display:flex;flex-wrap:wrap;gap:var(--s-3)}
+.links{display:flex;flex-wrap:wrap;gap:0 var(--s-5)}
+.link{background:none;border:0;padding:var(--s-2) 0;font-weight:600;font-size:var(--t-sm);text-decoration:underline;text-underline-offset:3px;cursor:pointer;min-height:44px}
+.link:hover{color:var(--accent-text)}
+.t-qr{display:none;align-items:center;gap:var(--s-4);font-size:var(--t-sm);color:var(--muted);max-width:340px}
+.t-qr img{width:112px;height:112px;border-radius:var(--r-sm);background:var(--surface);padding:6px;box-shadow:0 0 0 1px var(--line);flex:none}
+
+/* ---------- indice ---------- */
+.index summary{display:flex;align-items:center;justify-content:space-between;gap:var(--s-3);min-height:48px;cursor:pointer;list-style:none;
+  font-size:var(--t-lg);font-weight:800;letter-spacing:-.01em;border-top:1px solid var(--line)}
+.index summary::-webkit-details-marker{display:none}
+.index summary::after{content:"Apri";font-size:var(--t-sm);font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.index details[open] summary{margin-bottom:var(--s-3)}
+.index details[open] summary::after{content:"Chiudi"}
+.index .scroll{position:relative;max-height:min(26rem,70svh);overflow-y:auto;overscroll-behavior:contain;border-top:1px solid var(--line);border-bottom:1px solid var(--line);scrollbar-width:thin}
+.index .grp h3{position:sticky;top:0;z-index:1;margin:0;padding:var(--s-3) var(--s-3) var(--s-1);background:var(--paper);font-size:var(--t-xs);font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);display:flex;justify-content:space-between;gap:var(--s-2)}
+.index .grp h3 span{font-variant-numeric:tabular-nums;letter-spacing:0;text-transform:none;font-weight:600}
+.index ol{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.item{display:grid;grid-template-columns:1.75rem minmax(0,1fr) auto;align-items:center;gap:var(--s-2);width:100%;min-height:44px;padding:var(--s-1) var(--s-3);font-size:var(--t-sm);text-align:left;border:1.5px solid transparent;border-radius:var(--r-md);background:transparent;cursor:pointer}
+.item:hover{background:var(--paper-2)}
+.item[aria-current="step"]{background:var(--surface);border-color:var(--ink)}
+.item .n{font-weight:700;color:var(--muted);font-variant-numeric:tabular-nums}
+.item .t{font-weight:600;line-height:1.25}
+.item .k{font-size:var(--t-xs);color:var(--muted);white-space:nowrap}
+.item.done .k::before{content:"✓ ";color:var(--ink)}
+.index .tip{font-size:var(--t-xs);color:var(--muted);margin:var(--s-3) 0 0}
+
+@media (min-width:420px){.ctl .ico{width:auto;padding:0 var(--s-4)}.ctl .ico .lbl{display:inline}}
+/* ---------- da 640 px: affiancato, schermo a sinistra fermo, spiegazione a destra ----------
+ * budget in altezza: barra 68 + didascalia (2 righe) 50 + comandi 44 + spazi 3x12 + margine 12 = 210 */
+@media (min-width:640px){
+  .tz{--scr:min(calc((100svh - 226px) * 760 / 1352), 46vw, 440px)}
+  .tz h1{font-size:var(--t-xl)}
+  .intro{flex-direction:row;justify-content:space-between;align-items:center;flex-wrap:wrap}
+  .tour{grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto auto 1fr;grid-template-areas:"stage panel" "stage intro" "stage index";column-gap:clamp(24px,4vw,64px)}
+  .stage{position:sticky;top:calc(var(--navh) + var(--s-2));align-self:start}
+  .sec{order:0;margin:0 0 var(--s-5);padding:0;border-top:0}
+  body:not(.started) .tour{grid-template-areas:"stage intro" "stage panel" "stage index"}
+  .t-step{padding-top:var(--s-5);border-top:1px solid var(--line)}
+  .cap b{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .ctl{width:var(--scr);flex-wrap:nowrap}
+  .ctl .ico{width:44px;padding:0}.ctl .ico .lbl{display:none}
+  .ctl .tb{padding:0 var(--s-3)}
+}
+/* telefono in orizzontale: niente didascalia (il passo e' accanto), schermo alto quanto la vista */
+@media (min-width:640px) and (max-height:500px){
+  .tz{--scr:min(calc((100svh - 72px) * 760 / 1352), 46vw)}
+  .cap{display:none!important}
+  .ctl{width:auto}  /* i 4 comandi (256 px) non stanno nella larghezza dello schermo (~180 px): la colonna si allarga a loro */
+}
+@media (min-width:760px){
+  .t-qr{display:flex}
+}
+/* affiancato: il titolo della pagina resta sotto il testo del passo (una cosa sola in evidenza) */
+@media (min-width:1100px){
+  .t-lead{display:block}
+  .ctl{width:auto;max-width:none}
+  .ctl .ico{width:auto;padding:0 var(--s-4)}.ctl .ico .lbl{display:inline}
+  .ctl .tb{padding:0 var(--s-4)}
+}
+@media (min-width:1200px){
+  .index ol{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:1ms!important;animation-iteration-count:1!important;transition-duration:120ms!important}
+  .hot::after{display:none}
+  .finger,.tick{display:none}
+}
+
+/* ---------- dentro la home del sito ---------- */
+/* un file solo di Archivo per tutta la pagina (barra, domande e piede compresi) */
+:root{--font-sans:"Archivo Tour","Archivo",system-ui,-apple-system,Segoe UI,sans-serif}
+.tz{--navh:84px;position:relative;padding-top:calc(84px + var(--s-4))}
+.tz section{padding-block:0}
+/* la barra del sito resta piena: la sfumatura verso il trasparente sporcherebbe il fondo chiaro */
+.nav,.nav.scrolled{background:var(--bg)}
+.tz h1,.tz h2{font-family:var(--font)}
+/* telefono in orizzontale: la barra del sito scorre via, lo schermo prende tutta l'altezza */
+@media (min-width:640px) and (max-height:500px){.nav{position:absolute}.tz{--navh:0px}}
+
+/* ---------- 30/11: primo schermo = tour (titolo, store, telefono, spiegazione) ---------- */
+.tz .intro,.tz .intro>div:first-child{display:contents}
+.tz .t-lead{display:none!important}
+.tz h1{grid-area:title;font-size:var(--t-xl)}
+.tz .seg{grid-area:seg;display:inline-flex!important}
+.tz .hz-dl{grid-area:dl;gap:var(--s-2)}
+.tz .hz-dl .store-badge{padding:8px 14px;min-height:48px}
+.tz .hz-dl .store-badge{color:var(--paper)}  /* base su inchiostro 13,7:1 (dentro .tz i link ereditano il colore) */
+/* la cosa piu' evidente e' il passo: prima il passo, poi la spiegazione della sezione */
+.tz .panel .t-step{order:0;padding-top:0;border-top:0}
+.tz .panel .sec{order:1;margin:var(--s-5) 0 0;padding-top:var(--s-5);border-top:1px solid var(--line)}
+.tz .tour.tour{grid-template-columns:minmax(0,1fr);grid-template-rows:none;grid-template-areas:"title" "stage" "seg" "panel" "dl" "index"}
+.tz{--scr:min(calc(100vw - 32px), max(140px, calc((100svh - 270px) * 760 / 1352)), 400px)}
+@media (max-width:639px){
+  .nav{padding-block:12px}
+  .tz{padding-top:82px}
+  .tz h1{font-size:clamp(18px,5.4vw,24px);white-space:nowrap}
+  .tz .cap b{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+}
+@media (max-width:639px) and (max-height:600px){.tz .cap small{display:none}}
+@media (min-width:640px){
+  .tz{--scr:min(calc((100svh - 300px) * 760 / 1352), 46vw, 440px)}
+  .tz h1{font-size:var(--t-display);font-variation-settings:"wdth" 104}
+  .tz .tour.tour{grid-template-columns:auto minmax(0,1fr);grid-template-rows:auto auto auto auto 1fr;
+    grid-template-areas:"title title" "stage dl" "stage seg" "stage panel" "stage index";align-items:start}
+}
+/* telefono in orizzontale: titolo, store e spiegazione a destra, schermo alto quanto la vista */
+@media (min-width:640px) and (max-height:500px){
+  .nav{padding-block:8px}
+  .tz{--scr:min(calc((100svh - 92px) * 760 / 1352), 40vw);padding-top:74px}
+  .tz .tour.tour{grid-template-rows:auto auto auto auto 1fr;grid-template-areas:"stage title" "stage seg" "stage panel" "stage dl" "stage index"}
+  .tz h1{font-size:var(--t-xl)}
+  .tz .stage{flex-direction:row;align-items:center;top:var(--s-2)}
+  .tz .ctl{flex-direction:column;width:auto}
+}
+/* il telefono galleggia piano: sale, scende, si inclina di un soffio */
+@keyframes hzGalleggia{0%,100%{transform:translateY(0) rotate(-.7deg)}50%{transform:translateY(-8px) rotate(.7deg)}}
+.tz .screen{animation:hzGalleggia 6.5s var(--ease-in-out) infinite}
+.tz .screen.shake{animation:shake 360ms var(--ease-in-out)}
+@media (prefers-reduced-motion:reduce){.tz .screen{animation:none}}
+
+  </style>
+</head>
+<body data-page="prova">
+
+  <!-- NAV (uguale alle altre pagine) ================= -->
+  <nav class="nav">
+    <a href="/" class="nav__logo">Risto<em>Next</em></a>
+    <ul class="nav__menu">
+      <li><a href="/">Home</a></li>
+      <li><a href="prova.html" class="active">Provala</a></li>
+      <li><a href="ristoratori.html">Ristoratori</a></li>
+      <li><a href="professionisti.html">Professionisti</a></li>
+      <li><a href="funzioni.html">Funzioni</a></li>
+      <li><a href="consulenze.html">Consulenze</a></li>
+      <li><a href="chi-siamo.html">L'azienda</a></li>
+      <li><a href="contatti.html">Contatti</a></li>
+    </ul>
+    <a href="/app/?da=prova-nav" class="nav__cta" data-cta="scarica-app" data-pos="nav">Scarica l'app <span aria-hidden="true">→</span></a>
+    <button class="nav__burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu-mobile"><span></span><span></span><span></span></button>
+  </nav>
+
+  <div class="nav__mobile" id="menu-mobile" role="dialog" aria-label="Menu">
+    <a href="/">Home</a>
+    <a href="prova.html">Provala</a>
+    <a href="ristoratori.html">Ristoratori</a>
+    <a href="professionisti.html">Professionisti</a>
+    <a href="funzioni.html">Funzioni</a>
+    <a href="consulenze.html">Consulenze</a>
+    <a href="chi-siamo.html">L'azienda</a>
+    <a href="contatti.html">Contatti</a>
+    <a href="/app/?da=prova-menu" data-cta="scarica-app" data-pos="menu">Scarica l'app</a>
+  </div>
+
+
+  <!-- TOUR GUIDATO: generato da tour-sorgenti/genera.py --out, non modificare qui -->
+  <div class="tz" id="tour">
+<main class="tour">
+  <div class="intro">
+    <div>
+      <h1>RistoNext, un tasto alla volta.</h1>
+      <p class="t-lead">Un tour guidato sulle schermate vere dell'app: parte da solo e ti mostra dove toccare e cosa succede.</p>
+    </div>
+    <div class="hz-dl store-badges"><a href="/app/?da=prova-hero" class="store-badge" data-cta="store-apple" data-pos="hero" aria-label="Scarica RistoNext su App Store">
+          <svg class="store-badge__icon" viewBox="0 0 24 24" fill="currentColor"><path d="M18.7 17.3c-.3.7-.7 1.4-1.2 2-.6.8-1.1 1.4-1.5 1.7-.6.5-1.3.8-2 .8-.5 0-1.1-.1-1.9-.4-.7-.3-1.4-.4-2-.4-.7 0-1.4.1-2.1.4-.7.3-1.3.4-1.8.4-.7 0-1.4-.3-2.1-.8-.4-.3-.9-.9-1.6-1.7-.7-.9-1.2-2-1.7-3.2C1 15 .7 13.6.7 12.3c0-1.5.3-2.8 1-3.9.5-.9 1.2-1.6 2-2.1.9-.5 1.8-.8 2.8-.8.5 0 1.2.2 2.1.5.9.3 1.4.5 1.7.5.2 0 .8-.2 1.9-.5.9-.3 1.7-.5 2.4-.4 1.7.1 3 .8 3.9 2.1-1.5.9-2.3 2.2-2.3 3.9 0 1.3.5 2.4 1.4 3.3.4.4.9.7 1.5.9-.1.4-.2.7-.4 1.1zm-4.3-16.6c0 1.1-.4 2.1-1.2 3.1-1 1.1-2.1 1.8-3.4 1.7 0-.1 0-.3 0-.4 0-1.1.4-2.2 1.3-3.1.4-.5.9-.9 1.6-1.2.6-.3 1.2-.4 1.7-.5 0 .2 0 .3 0 .4z"/></svg>
+          <span class="store-badge__text">
+            <span class="store-badge__small">Scarica su</span>
+            <span class="store-badge__big">App Store</span>
+          </span>
+        </a><a href="/app/?da=prova-hero" class="store-badge" data-cta="store-play" data-pos="hero" aria-label="Scarica RistoNext su Google Play">
+          <svg class="store-badge__icon" viewBox="0 0 24 24"><path fill="#EA4335" d="M3 2.5v19l10-9.5z" transform="translate(0.5,0)"/><path fill="#4285F4" d="M13 12L3 21.5l14-8z" transform="translate(0.5,0)"/><path fill="#FBBC04" d="M17 13.5l4.5-2.5-4.5-2.5-4 4z" transform="translate(0.5,0)"/><path fill="#34A853" d="M13 12L3 2.5l14 8z" transform="translate(0.5,0)"/></svg>
+          <span class="store-badge__text">
+            <span class="store-badge__small">Scarica su</span>
+            <span class="store-badge__big">Google Play</span>
+          </span>
+        </a></div>
+    <div class="seg" role="group" aria-label="Lato del tour">
+      <button type="button" data-role="locale" aria-pressed="false">Sono un locale</button>
+      <button type="button" data-role="professionista" aria-pressed="false">Cerco lavoro</button>
+    </div>
+  </div>
+
+  <div class="stage" id="stage">
+    <div class="screen" id="screen">
+      <img class="layer on" id="la" alt="" width="760" height="1352" decoding="async" fetchpriority="high">
+      <img class="layer" id="lb" alt="" width="760" height="1352" decoding="async">
+      <button class="hot" id="hot" type="button" hidden></button>
+      <div class="finger" id="finger" aria-hidden="true"></div>
+      <div class="hint" id="hint" aria-hidden="true"></div>
+      <div class="over" id="pick">
+        <div class="card">
+          <h2 class="ct">Da che parte la provi?</h2>
+          <p class="cm">Il tour parte da solo e va fino in fondo, senza audio. Puoi fermarlo e provare tu quando vuoi.</p>
+          <div id="resume" hidden>
+            <button class="tb tb-main" id="resumeB" type="button">Riprendi da dove eri</button>
+            <p class="cp" id="resumeT"></p>
+          </div>
+          <div class="choices">
+            <button class="tb tb-line" type="button" data-start="locale">Sono un locale</button>
+            <button class="tb tb-line" type="button" data-start="professionista">Cerco lavoro</button>
+          </div>
+        </div>
+      </div>
+      <div class="over" id="chap" hidden>
+        <div class="card">
+          <p class="ck" id="chapK"></p>
+          <p class="cp" id="chapPrev"></p>
+          <h2 class="ct" id="chapT"></h2>
+          <p class="cm" id="chapM"></p>
+          <button class="tb tb-main" id="chapGo" type="button">Inizia il capitolo</button>
+          <div class="tick" id="tick" aria-hidden="true"><span></span></div>
+        </div>
+      </div>
+    </div>
+    <p class="cap" id="cap" aria-hidden="true"><small id="capK"></small><b id="capT"></b></p>
+    <div class="ctl" id="ctl" role="group" aria-label="Comandi del tour">
+      <button class="tb tb-line ico" id="prev" type="button" aria-label="Indietro" title="Indietro"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M15.4 5.4 14 4l-8 8 8 8 1.4-1.4L8.8 12z"/></svg><span class="lbl">Indietro</span></button>
+      <button class="tb tb-line" id="main" type="button">Pausa</button>
+      <button class="tb tb-line ico" id="skip" type="button" aria-label="Salta al prossimo capitolo" title="Salta al prossimo capitolo"><span class="lbl">Salta</span><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 5.5 6.4 4l7.7 8-7.7 8L5 18.5 11.3 12zm7 0L13.4 4l7.7 8-7.7 8-1.4-1.5 6.3-6.5z"/></svg></button>
+      <button class="tb tb-line" id="mode" type="button">Provalo tu</button>
+    </div>
+  </div>
+
+  <section class="panel" id="panel" aria-label="Cosa stai vedendo">
+    <div class="sec" id="sec" hidden>
+      <p class="flow" id="flow"></p>
+      <h2 class="sec-t" id="secT"></h2>
+      <dl class="sec-d">
+        <div><dt>A cosa serve</dt><dd id="secA"></dd></div>
+        <div><dt>Come funziona</dt><dd id="secC"></dd></div>
+        <div><dt>Cosa ti porta</dt><dd id="secP"></dd></div>
+      </dl>
+    </div>
+    <div class="t-step">
+    <p class="count" id="count"></p>
+    <div class="bar" id="bar" aria-hidden="true"></div>
+    <h2 class="say" id="say"></h2>
+    <p class="detail" id="detail"></p>
+    <p class="act" id="act" hidden></p>
+    <div class="finish" id="finish" hidden>
+      <p class="free">RistoNext è totalmente gratuita. Ora provala sul tuo telefono.</p>
+      <div class="dl">
+        <a class="tb tb-main" href="https://apps.apple.com/it/app/ristonext/id6762455597?ct=sito-home&amp;mt=8" rel="noopener" data-cta="store-apple" data-pos="tour">Scarica per iPhone</a>
+        <a class="tb tb-line" href="https://play.google.com/store/apps/details?id=dev.a0.apps.ristonext493&amp;referrer=utm_source%3Dsito%26utm_medium%3Dhome" rel="noopener" data-cta="store-play" data-pos="tour">Scarica per Android</a>
+      </div>
+      <div class="t-qr"><img src="assets/img/qr-scarica.svg" alt="Codice QR per scaricare RistoNext" width="112" height="112" loading="lazy"><span>Dal computer: inquadra il codice col telefono, si apre lo store giusto.</span></div>
+      <div class="links">
+        <button class="link" id="other" type="button"></button>
+        <button class="link" id="again" type="button">Ricomincia il tour</button>
+      </div>
+    </div>
+    </div>
+    <p class="keys" id="keys">Nomi, locali e cifre sono dati di prova. Tastiera: frecce avanti e indietro.</p>
+    <p class="sr" id="live" aria-live="polite"></p>
+  </section>
+
+  <nav class="index" aria-labelledby="index-h">
+    <details id="idx">
+      <summary id="index-h">Tutti i capitoli</summary>
+      <div class="scroll" id="listwrap"><div id="list"></div></div>
+      <p class="tip">Il tour li fa tutti, in quest'ordine. Da qui puoi saltare a un capitolo.</p>
+    </details>
+  </nav>
+</main>
+  </div>
+
+  <!-- DOMANDE FREQUENTI =============================== -->
+  <section id="domande">
+    <div class="container">
+      <div class="sec-head reveal">
+        <span class="eyebrow">Domande frequenti</span>
+        <h2 class="h-section split">Le domande prima di <em>scaricarla.</em></h2>
+      </div>
+      <div class="faq reveal">
+        <details class="faq__item">
+          <summary class="faq__q">Quanto costa?</summary>
+          <p class="faq__a">RistoNext è totalmente gratuita: scaricarla e usarla non costa niente, per il locale e per chi cerca lavoro. Annunci, candidature, turni, squadra, extra, quiz di lingue, test attitudinale e chat sono dentro l'app, per tutti i reparti. Per iscriversi non serve nessuna carta.</p>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__q">Chi paga?</summary>
+          <p class="faq__a">Nessuno: RistoNext è totalmente gratuita, per il locale e per chi cerca lavoro. Per iscriversi non serve nessuna carta.</p>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__q">La paga è sempre scritta?</summary>
+          <p class="faq__a">Nel modulo dell'annuncio la retribuzione è un campo obbligatorio: senza, il modulo non pubblica. Chi cerca lavoro la legge sull'annuncio prima di candidarsi. Se trovi un annuncio senza retribuzione, scrivimi e lo controllo.</p>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__q">Come si calcola la compatibilità?</summary>
+          <p class="faq__a">Su sei fattori, ognuno con un peso: aree e reparti, ruoli, competenze, tipo di locale, affinità di squadra, lingue. Turni e distanza non entrano nel calcolo. Nella vista normale il numero è lo stesso per il locale e per il professionista; se il professionista usa i filtri personalizzati, la percentuale si ricalcola sui filtri che ha scelto.</p>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__q">Chi decide chi assumere?</summary>
+          <p class="faq__a">Il locale. L'app ordina i candidati per compatibilità e vi mette in contatto in chat. Il colloquio, la prova e la scelta restano vostri. Vale anche per chi cerca lavoro: la percentuale aiuta a capire dove candidarsi, poi decide lui.</p>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__q">Mi sono candidato e nessuno risponde. Perché?</summary>
+          <p class="faq__a">La scelta è del locale, e non sempre risponde subito. Se scarta la candidatura, ti arriva una notifica con l'esito. Se non risponde, la candidatura resta in attesa. Intanto puoi candidarti ad altri annunci.</p>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__q">Nella mia zona c'è qualcuno?</summary>
+          <p class="faq__a">Dipende dalla zona, e un numero che non posso dimostrare non te lo scrivo. RistoNext è partita da poco: in alcune zone annunci e profili sono ancora pochi. Pubblicare un annuncio o un profilo non costa niente, e resta lì per chi arriva dopo. Il locale può vedere solo chi sta entro 30 o 60 km.</p>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__q">È un'altra app di annunci?</summary>
+          <p class="faq__a">Gli annunci ci sono, ed è la prima cosa che si usa. Accanto ci sono il calendario con turni ed extra, la squadra del locale e la chat. Chi ha un locale tiene tutto in un posto solo. Chi lavora ci trova anche le serate extra.</p>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__q">Che fine fanno i miei dati? Come cancello l'account?</summary>
+          <p class="faq__a">Il locale vede il profilo che hai pubblicato. Quali dati raccolgo e perché è scritto nella <a href="https://ricciardi96-netizen.github.io/ristonext-legal/privacy.html" target="_blank" rel="noopener">Privacy</a>. L'account lo cancelli dall'app, in Impostazioni, alla voce «Elimina account»: si cancellano il profilo, gli annunci, le candidature e i messaggi. Per gli altri dati vale quello che è scritto nella Privacy. Se non riesci, c'è la pagina <a href="https://ricciardi96-netizen.github.io/ristonext-legal/account-deletion.html" target="_blank" rel="noopener">Cancella account</a>.</p>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__q">La consulenza cos'è, e come si chiede?</summary>
+          <p class="faq__a">È l'altro lavoro dell'azienda, per i locali che vogliono una mano col digitale. Mi scrivi cosa fa il tuo locale e cosa vorresti ottenere, e ti rispondo io: costi e tempi te li dico a voce, senza impegno. Per usare l'app non serve. <a href="consulenze.html#contatto" data-cta="contatto" data-pos="faq">Chiedi un preventivo</a>.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- CTA FINAL ======================================== -->
+  <section id="download" class="cta-final">
+    <div class="cta-final__bg" aria-hidden="true"></div>
+    <div class="container cta-final__inner reveal">
+      <span class="eyebrow">Scaricala</span>
+      <h2 class="h-display">RistoNext è <em>totalmente gratuita.</em></h2>
+      <p class="lead word-reveal">Annunci, candidature, turni, squadra ed extra: la piattaforma è totalmente gratuita, per il locale e per chi cerca lavoro.</p>
+      <div class="store-badges">
+        <a href="/app/?da=prova-fine" class="store-badge" data-cta="store-apple" data-pos="final" aria-label="Scarica RistoNext su App Store">
+          <svg class="store-badge__icon" viewBox="0 0 24 24" fill="currentColor"><path d="M18.7 17.3c-.3.7-.7 1.4-1.2 2-.6.8-1.1 1.4-1.5 1.7-.6.5-1.3.8-2 .8-.5 0-1.1-.1-1.9-.4-.7-.3-1.4-.4-2-.4-.7 0-1.4.1-2.1.4-.7.3-1.3.4-1.8.4-.7 0-1.4-.3-2.1-.8-.4-.3-.9-.9-1.6-1.7-.7-.9-1.2-2-1.7-3.2C1 15 .7 13.6.7 12.3c0-1.5.3-2.8 1-3.9.5-.9 1.2-1.6 2-2.1.9-.5 1.8-.8 2.8-.8.5 0 1.2.2 2.1.5.9.3 1.4.5 1.7.5.2 0 .8-.2 1.9-.5.9-.3 1.7-.5 2.4-.4 1.7.1 3 .8 3.9 2.1-1.5.9-2.3 2.2-2.3 3.9 0 1.3.5 2.4 1.4 3.3.4.4.9.7 1.5.9-.1.4-.2.7-.4 1.1zm-4.3-16.6c0 1.1-.4 2.1-1.2 3.1-1 1.1-2.1 1.8-3.4 1.7 0-.1 0-.3 0-.4 0-1.1.4-2.2 1.3-3.1.4-.5.9-.9 1.6-1.2.6-.3 1.2-.4 1.7-.5 0 .2 0 .3 0 .4z"/></svg>
+          <span class="store-badge__text">
+            <span class="store-badge__small">Scarica su</span>
+            <span class="store-badge__big">App Store</span>
+          </span>
+        </a>
+        <a href="/app/?da=prova-fine" class="store-badge" data-cta="store-play" data-pos="final" aria-label="Scarica RistoNext su Google Play">
+          <svg class="store-badge__icon" viewBox="0 0 24 24"><path fill="#EA4335" d="M3 2.5v19l10-9.5z" transform="translate(0.5,0)"/><path fill="#4285F4" d="M13 12L3 21.5l14-8z" transform="translate(0.5,0)"/><path fill="#FBBC04" d="M17 13.5l4.5-2.5-4.5-2.5-4 4z" transform="translate(0.5,0)"/><path fill="#34A853" d="M13 12L3 2.5l14 8z" transform="translate(0.5,0)"/></svg>
+          <span class="store-badge__text">
+            <span class="store-badge__small">Scarica su</span>
+            <span class="store-badge__big">Google Play</span>
+          </span>
+        </a>
+      </div>
+      <!-- Giro 3: chi legge dal computer non puo' installare. Il QR porta a ristonext.com/?da=qr: sul telefono il JS apre lo store giusto. Nascosto sui telefoni. -->
+      <figure class="qr">
+        <img src="assets/img/qr-scarica.svg" width="120" height="120" alt="Codice QR: inquadralo col telefono per scaricare RistoNext" loading="lazy" decoding="async" />
+        <figcaption>Dal computer? <strong>Inquadra il codice col telefono.</strong> Si apre lo store giusto: App Store su iPhone, Google Play su Android.</figcaption>
+      </figure>
+      <p class="store-note">Per iscriverti non serve nessuna carta.</p>
+    </div>
+  </section>
+
+
+  <!-- FOOTER =========================================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <div class="nav__logo">Risto<em>Next</em></div>
+          <p>RistoNext, di Michele Ricciardi: l'app che mette insieme locali e professionisti della ristorazione. Accanto all'app, consulenza e marketing per i locali.</p>
+        </div>
+        <div class="footer__col">
+          <h2 class="footer__title">Prodotto</h2>
+          <ul>
+            <li><a href="funzioni.html">Funzioni</a></li>
+            <li><a href="ristoratori.html">Per i ristoratori</a></li>
+            <li><a href="professionisti.html">Per i professionisti</a></li>
+            <li><a href="/app/?da=prova-footer" data-cta="scarica-app" data-pos="footer">Scarica l'app</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h2 class="footer__title">Azienda</h2>
+          <ul>
+            <li><a href="consulenze.html">Consulenze</a></li>
+            <li><a href="chi-siamo.html">L'azienda</a></li>
+            <li><a href="contatti.html">Contatti</a></li>
+            <li><a href="https://www.instagram.com/ristonext/" target="_blank" rel="noopener">Instagram</a></li>
+          </ul>
+        </div>
+        <div class="footer__col">
+          <h2 class="footer__title">Legale</h2>
+          <ul>
+            <li><a href="https://ricciardi96-netizen.github.io/ristonext-legal/privacy.html" target="_blank" rel="noopener">Privacy</a></li>
+            <li><a href="https://ricciardi96-netizen.github.io/ristonext-legal/support.html" target="_blank" rel="noopener">Supporto</a></li>
+            <li><a href="https://ricciardi96-netizen.github.io/ristonext-legal/account-deletion.html" target="_blank" rel="noopener">Cancella account</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <div>© 2026 RistoNext — Michele Ricciardi. Tutti i diritti riservati. <span class="footer__piva">Ditta individuale · P.IVA 04561970403 · Rimini</span></div>
+        <div class="footer__social">
+          <a href="https://www.instagram.com/ristonext/" target="_blank" rel="noopener">Instagram</a>
+          <a href="mailto:info@ristonext.com">Email</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+
+(function(){
+"use strict";
+var W=760,H=1352,IMG='assets/tour/',VER='?v=0112',KEY='ristonext-tour-guidato-1';
+var D={"locale": [{"id": "locale-azienda", "titolo": "Profilo azienda", "sezione": "Il locale", "blocco": ["Chi si candida vuole sapere dove andrà a lavorare prima di presentarsi.", "Il profilo azienda mostra nome, tipo di locale e città, annunci attivi, colloqui e sedi, poi contatti, assunzioni e staff attivo. Con «Modifica» aggiungi la descrizione.", "Presenti il locale una volta e lo vede chiunque legga i tuoi annunci."], "passi": [{"img": "locale-azienda/01.webp", "tocco": {"x": 237, "y": 262, "w": 499, "h": 96}, "titolo": "Il profilo del locale, dal menu.", "testo": "È quello che vedono i candidati.", "azione": "Tocca «Azienda»", "alt": "Schermata dell'app: Il profilo del locale, dal menu"}, {"img": "locale-azienda/02.webp", "tocco": null, "titolo": "La scheda del tuo locale.", "testo": "Nome, tipo di locale e città, poi annunci attivi, colloqui e sedi. Con «Modifica» aggiungi la descrizione; più sotto contatti, assunzioni e staff attivo.", "azione": null, "alt": "Schermata dell'app: La scheda del tuo locale"}]}, {"id": "locale-modifica-azienda", "titolo": "Modifica il profilo azienda", "sezione": "Il locale", "blocco": ["Un locale senza foto e senza descrizione dice poco a chi deve decidere se candidarsi.", "Da «Modifica» cambi foto e copertina, nome dell'attività, tipologia e città, poi salvi.", "Chi apre il profilo vede il locale com'è oggi."], "passi": [{"img": "locale-modifica-azienda/01.webp", "tocco": {"x": 220, "y": 262, "w": 520, "h": 96}, "titolo": "Il profilo del locale, dal menu.", "testo": "", "azione": "Tocca «Azienda»", "alt": "Schermata dell'app: Il profilo del locale, dal menu"}, {"img": "locale-modifica-azienda/02.webp", "tocco": {"x": 568, "y": 288, "w": 124, "h": 52}, "titolo": "La scheda che vedono i candidati.", "testo": "Nome, tipo di locale, città, annunci attivi e colloqui.", "azione": "Tocca «Modifica»", "alt": "Schermata dell'app: La scheda che vedono i candidati"}, {"img": "locale-modifica-azienda/03.webp", "tocco": {"x": 376, "y": 1236, "w": 344, "h": 68}, "titolo": "Modifica e salva.", "testo": "Foto e copertina, nome dell'attività, tipologia, città e il resto della scheda stanno in un solo modulo: cambi quello che ti serve e salvi.", "azione": "Tocca «Salva»", "alt": "Schermata dell'app: Modifica e salva"}, {"img": "locale-modifica-azienda/04.webp", "tocco": null, "titolo": "Profilo salvato.", "testo": "I candidati vedono la scheda aggiornata quando aprono i tuoi annunci.", "azione": null, "alt": "Schermata dell'app: Profilo salvato"}]}, {"id": "locale-annuncio", "titolo": "Pubblica un annuncio", "sezione": "Annuncio", "blocco": ["Cercare personale vuol dire passaparola, gruppi e messaggi che si perdono. Qui scrivi l'annuncio una volta e arriva a chi lavora in quel reparto.", "Scegli città e area, poi il ruolo, la paga, quante persone ti servono e il tipo di contratto. Pubblichi con un tocco e l'annuncio compare a chi cerca lavoro in quel ruolo.", "Chi si candida sa già ruolo, contratto e paga: dal primo messaggio parlate di cose concrete. Quando hai assunto tutte le persone che cercavi, l'annuncio si ferma da solo."], "passi": [{"img": "locale-annuncio/01.webp", "tocco": {"x": 32, "y": 1216, "w": 696, "h": 104}, "titolo": "Da qui parte ogni annuncio.", "testo": "In «I miei annunci» vedi gli annunci attivi, quante persone hai già assunto e le candidature arrivate. Il tasto arancione in basso apre il modulo.", "azione": "Tocca il tasto arancione in basso", "alt": "Schermata dell'app: Da qui parte ogni annuncio"}, {"img": "locale-annuncio/02.webp", "tocco": {"x": 94, "y": 646, "w": 102, "h": 72}, "titolo": "Dove si lavora e in quale area.", "testo": "Scegli provincia e città, poi l'area: Sala, Cucina, Bar, Pizzeria e le altre. L'area decide quali ruoli ti propone il modulo e a quale reparto arriva l'annuncio.", "azione": "Tocca «Sala»", "alt": "Schermata dell'app: Dove si lavora e in quale area"}, {"img": "locale-annuncio/03.webp", "tocco": {"x": 121, "y": 616, "w": 296, "h": 72}, "titolo": "Il ruolo che cerchi.", "testo": "Dopo l'area compaiono solo i ruoli di quel reparto. Senza ruolo il modulo non va avanti: è su ruolo e competenze che si calcola la compatibilità con chi si candida.", "azione": "Tocca «Cameriere/Cameriera»", "alt": "Schermata dell'app: Il ruolo che cerchi"}, {"img": "locale-annuncio/04.webp", "tocco": {"x": 266, "y": 538, "w": 88, "h": 88}, "titolo": "Paga scritta e quante persone.", "testo": "La retribuzione è obbligatoria, chi legge l'annuncio la vede subito. Poi dici quante persone ti servono: quando le hai assunte tutte, l'annuncio va in pausa da solo e non riceve altre candidature.", "azione": "Tocca «+» per cercarne due", "alt": "Schermata dell'app: Paga scritta e quante persone"}, {"img": "locale-annuncio/05.webp", "tocco": {"x": 32, "y": 1216, "w": 298, "h": 104}, "titolo": "Due persone. Si pubblica.", "testo": "Resta da scegliere la forma contrattuale: tempo pieno, part-time, stagionale, determinato, indeterminato o stage. Controllato tutto, l'annuncio esce con un tocco.", "azione": "Tocca «Pubblica annuncio»", "alt": "Schermata dell'app: Due persone. Si pubblica"}, {"img": "locale-annuncio/06.webp", "tocco": null, "titolo": "L'annuncio è online.", "testo": "Lo ritrovi in cima a «I miei annunci», con il conto «Assunti 0 su 2». Le candidature si aprono dal tasto sotto l'annuncio, come vedrai in «Guarda i candidati».", "azione": null, "alt": "Schermata dell'app: L'annuncio è online"}]}, {"id": "locale-miei-annunci", "titolo": "I miei annunci", "sezione": "Candidati", "blocco": ["Con più annunci aperti è facile perdere il conto di chi hai preso e di chi aspetta una risposta.", "Dal menu apri «Annunci»: per ognuno vedi ruolo, reparto, paga, assunti e candidature. I tre puntini aprono le azioni.", "Sai a colpo d'occhio quale posto è ancora da coprire e dove ci sono candidature da guardare."], "passi": [{"img": "locale-miei-annunci/01.webp", "tocco": {"x": 237, "y": 166, "w": 499, "h": 96}, "titolo": "I tuoi annunci, dal menu.", "testo": "", "azione": "Tocca «Annunci»", "alt": "Schermata dell'app: I tuoi annunci, dal menu"}, {"img": "locale-miei-annunci/02.webp", "tocco": null, "titolo": "Tutti gli annunci attivi.", "testo": "Per ognuno: ruolo e reparto, paga, quante persone hai assunto e le candidature. Il tasto coi tre puntini apre le opzioni dell'annuncio.", "azione": null, "alt": "Schermata dell'app: Tutti gli annunci attivi"}]}, {"id": "locale-gestisci-annuncio", "titolo": "Gestisci un annuncio", "sezione": "Candidati", "blocco": ["Il lavoro cambia: una stagione finisce, un posto si copre, la paga va ritoccata. L'annuncio deve stare al passo.", "Dai tre puntini dell'annuncio lo modifichi, lo metti in pausa o lo elimini. In pausa i candidati non lo vedono più.", "Non ricevi candidature per un posto che non c'è più, e riprendi l'annuncio quando ti torna a servire."], "passi": [{"img": "locale-gestisci-annuncio/02.webp", "tocco": {"x": 582, "y": 504, "w": 120, "h": 122}, "titolo": "Ogni annuncio ha il suo menu.", "testo": "Per ognuno vedi ruolo, paga, assunti e candidature. I tre puntini aprono le azioni.", "azione": "Tocca i tre puntini di «Cameriere per il weekend»", "alt": "Schermata dell'app: Ogni annuncio ha il suo menu", "continua": true}, {"img": "locale-gestisci-annuncio/03.webp", "tocco": null, "titolo": "Modifica, pausa o elimina.", "testo": "Cambi l'annuncio, lo metti in pausa (i candidati non lo vedono più) o lo elimini. Qui ci fermiamo prima di confermare.", "azione": null, "alt": "Schermata dell'app: Modifica, pausa o elimina"}]}, {"id": "locale-candidati", "titolo": "Guarda i candidati", "sezione": "Candidati", "blocco": ["Leggere curriculum tra un servizio e l'altro porta via tempo. Qui le candidature arrivano già in ordine di compatibilità con l'annuncio.", "Sotto ogni annuncio apri le candidature, divise in tre schede: da guardare, consultate e scartate. Ogni persona ha una percentuale calcolata su ruoli, competenze e contesto di lavoro; nel profilo vedi cosa ha già, cosa va formato e cosa porta in più. Dalla scheda mandi un test, scrivi o scarti.", "Parti da chi è più vicino a quello che cerchi e capisci il perché del punteggio. La scelta resta tua."], "passi": [{"img": "locale-candidati/02.webp", "tocco": {"x": 58, "y": 1046, "w": 404, "h": 84}, "titolo": "Le candidature, annuncio per annuncio.", "testo": "Sotto ogni annuncio vedi quante candidature hai e quante devi ancora guardare: per «Cameriere di sala» sono 5, di cui 3 da vedere.", "azione": "Tocca «5 candidature»", "alt": "Schermata dell'app: Le candidature, annuncio per annuncio", "continua": true}, {"img": "locale-candidati/03.webp", "tocco": {"x": 215, "y": 202, "w": 185, "h": 52}, "titolo": "In ordine di compatibilità.", "testo": "Nuove, consultate e scartate stanno in tre schede. Ogni candidato ha una percentuale calcolata su ruoli, competenze e contesto di lavoro; dalla scheda mandi un test o scarti. La scelta resta tua.", "azione": "Tocca «Consultate»", "alt": "Schermata dell'app: In ordine di compatibilità"}, {"img": "locale-candidati/04.webp", "tocco": {"x": 32, "y": 602, "w": 696, "h": 634}, "titolo": "Quelle che hai già guardato.", "testo": "Lorenzo Gentili è al 100%, con un +16% di cose in più rispetto all'annuncio.", "azione": "Tocca la scheda di Lorenzo", "alt": "Schermata dell'app: Quelle che hai già guardato"}, {"img": "locale-candidati/05.webp", "tocco": null, "titolo": "Il profilo, e il perché della percentuale.", "testo": "In alto telefono e città. Sotto, area per area, cosa ha già, cosa va formato e cosa porta in più. In fondo «Invia messaggio».", "azione": null, "alt": "Schermata dell'app: Il profilo, e il perché della percentuale"}]}, {"id": "locale-chat", "titolo": "Chat", "sezione": "Candidati", "blocco": ["Scrivere ai candidati dal numero personale mescola lavoro e vita privata, e i messaggi si perdono.", "In «Messaggi» trovi una conversazione per persona, con l'ultimo messaggio e l'ora. Vi scrivete lì, anche con messaggi vocali.", "Le conversazioni di lavoro stanno in un posto solo, separate dalle chat personali."], "passi": [{"img": "locale-chat/01.webp", "tocco": {"x": 237, "y": 454, "w": 499, "h": 96}, "titolo": "I messaggi, dal menu.", "testo": "Qui trovi le conversazioni con i candidati.", "azione": "Tocca «Messaggi»", "alt": "Schermata dell'app: I messaggi, dal menu"}, {"img": "locale-chat/02.webp", "tocco": {"x": 32, "y": 252, "w": 696, "h": 216}, "titolo": "Una conversazione per persona.", "testo": "Vedi l'ultimo messaggio e quando è arrivato.", "azione": "Tocca la conversazione con Lorenzo", "alt": "Schermata dell'app: Una conversazione per persona"}, {"img": "locale-chat/03.webp", "tocco": null, "titolo": "Fissate il colloquio.", "testo": "Vi scrivete qui, anche con messaggi vocali.", "azione": null, "alt": "Schermata dell'app: Fissate il colloquio"}]}, {"id": "locale-candidati-scarta", "titolo": "Scarta un candidato", "sezione": "Candidati", "blocco": ["Lasciare un candidato senza risposta non fa bene a nessuno, nemmeno al nome del locale.", "Sotto la scheda tocchi «Scarta», se vuoi scrivi un motivo e confermi. La persona riceve un avviso gentile; la ritrovi in «Scartate», da dove la ripristini.", "L'elenco resta pulito e chi si è candidato sa com'è andata."], "passi": [{"img": "locale-candidati-scarta/01.webp", "tocco": {"x": 237, "y": 166, "w": 499, "h": 96}, "titolo": "Si parte dagli annunci.", "testo": "", "azione": "Tocca «Annunci»", "alt": "Schermata dell'app: Si parte dagli annunci"}, {"img": "locale-candidati-scarta/02.webp", "tocco": {"x": 58, "y": 1046, "w": 404, "h": 84}, "titolo": "Le candidature dell'annuncio.", "testo": "", "azione": "Tocca «5 candidature»", "alt": "Schermata dell'app: Le candidature dell'annuncio"}, {"img": "locale-candidati-scarta/03.webp", "tocco": {"x": 502, "y": 1040, "w": 176, "h": 74}, "titolo": "Chi non fa al caso tuo.", "testo": "Sotto ogni scheda c'è «Scarta».", "azione": "Tocca «Scarta»", "alt": "Schermata dell'app: Chi non fa al caso tuo"}, {"img": "locale-candidati-scarta/04.webp", "tocco": null, "titolo": "Prima di scartare, una conferma.", "testo": "Puoi scrivere un motivo. La persona riceve un avviso gentile e la ritrovi in «Scartate», da dove la ripristini. Qui ci fermiamo prima di confermare.", "azione": null, "alt": "Schermata dell'app: Prima di scartare, una conferma"}]}, {"id": "locale-cerca-professionisti", "titolo": "Cerca professionisti", "sezione": "Candidati", "blocco": ["A volte non serve aspettare le candidature: la persona giusta cerca già lavoro in zona.", "In «Professionisti» trovi chi è disponibile, con la compatibilità rispetto all'annuncio che scegli in alto e i filtri per zona e distanza. Apri il profilo, lo salvi col cuore, lo contatti o gli scrivi; il telefono compare dopo il match.", "Quando un posto è urgente ti muovi tu per primo, partendo da chi lavora vicino al locale."], "passi": [{"img": "locale-cerca-professionisti/01.webp", "tocco": {"x": 420, "y": 616, "w": 200, "h": 52}, "titolo": "Chi cerca lavoro, in una vetrina.", "testo": "In «Professionisti» trovi le persone disponibili. La percentuale è la compatibilità con l'annuncio che scegli in alto; sotto, i filtri per zona, distanza e salvati.", "azione": "Tocca «Vicino a me»", "alt": "Schermata dell'app: Chi cerca lavoro, in una vetrina"}, {"img": "locale-cerca-professionisti/02.webp", "tocco": {"x": 32, "y": 874, "w": 696, "h": 306}, "titolo": "In ordine di distanza.", "testo": "Ora vedi chi è entro 30 km, con la distanza sotto il nome. Il cerchio a destra si riempie quando scegli un annuncio.", "azione": "Tocca la scheda di Lorenzo", "alt": "Schermata dell'app: In ordine di distanza"}, {"img": "locale-cerca-professionisti/03.webp", "tocco": null, "titolo": "Il profilo, prima di contattarlo.", "testo": "Il telefono compare solo dopo il match. Intanto lo salvi col cuore in alto, tocchi «Contatta» o gli mandi un messaggio.", "azione": null, "alt": "Schermata dell'app: Il profilo, prima di contattarlo"}]}, {"id": "locale-colloqui", "titolo": "Fissa un colloquio", "sezione": "Colloquio", "blocco": ["Fissare un colloquio al telefono, tra un servizio e l'altro, vuol dire chiamate perse e orari dimenticati.", "Dalla scheda del candidato apri il colloquio, scegli il giorno sul calendario e l'orario, e confermi. Il candidato riceve una notifica; dopo puoi cambiare data e ora o annullare.", "Data e ora restano scritte per tutti e due, e ritrovi ogni colloquio in «Colloqui», dal menu."], "passi": [{"img": "locale-colloqui/01.webp", "tocco": {"x": 237, "y": 166, "w": 499, "h": 96}, "titolo": "Si parte dagli annunci.", "testo": "Il colloquio si fissa dalla scheda del candidato.", "azione": "Tocca «Annunci»", "alt": "Schermata dell'app: Si parte dagli annunci"}, {"img": "locale-colloqui/02.webp", "tocco": {"x": 58, "y": 1046, "w": 404, "h": 84}, "titolo": "Le candidature dell'annuncio.", "testo": "", "azione": "Tocca «5 candidature»", "alt": "Schermata dell'app: Le candidature dell'annuncio"}, {"img": "locale-colloqui/03.webp", "tocco": {"x": 32, "y": 602, "w": 696, "h": 750}, "titolo": "Scegli il candidato.", "testo": "Le schede sono divise in nuove, consultate e scartate.", "azione": "Tocca la scheda di Lorenzo", "alt": "Schermata dell'app: Scegli il candidato"}, {"img": "locale-colloqui/04.webp", "tocco": {"x": 66, "y": 542, "w": 628, "h": 92}, "titolo": "Dal profilo, il colloquio.", "testo": "Sopra vedi che il contatto è avviato. Il tasto apre data e orario.", "azione": "Tocca «Fissa colloquio»", "alt": "Schermata dell'app: Dal profilo, il colloquio"}, {"img": "locale-colloqui/05.webp", "tocco": {"x": 100, "y": 696, "w": 560, "h": 94}, "titolo": "Prima il giorno.", "testo": "", "azione": "Tocca «Seleziona una data»", "alt": "Schermata dell'app: Prima il giorno"}, {"img": "locale-colloqui/06.webp", "tocco": {"x": 514, "y": 797, "w": 84, "h": 84}, "titolo": "Il calendario del mese.", "testo": "I giorni passati non si scelgono.", "azione": "Tocca il 28", "alt": "Schermata dell'app: Il calendario del mese"}, {"img": "locale-colloqui/07.webp", "tocco": {"x": 100, "y": 854, "w": 560, "h": 94}, "titolo": "Poi l'orario.", "testo": "", "azione": "Tocca «Seleziona un orario»", "alt": "Schermata dell'app: Poi l'orario"}, {"img": "locale-colloqui/08.webp", "tocco": {"x": 394, "y": 962, "w": 274, "h": 92}, "titolo": "Ore e minuti.", "testo": "Scorri ore e minuti, poi confermi.", "azione": "Tocca «Conferma»", "alt": "Schermata dell'app: Ore e minuti"}, {"img": "locale-colloqui/09.webp", "tocco": {"x": 394, "y": 988, "w": 266, "h": 92}, "titolo": "Data e ora scelte.", "testo": "Controlli e confermi.", "azione": "Tocca «Conferma»", "alt": "Schermata dell'app: Data e ora scelte"}, {"img": "locale-colloqui/10.webp", "tocco": null, "titolo": "Colloquio fissato.", "testo": "Il candidato riceve una notifica. Da qui cambi data e ora o annulli il colloquio; lo ritrovi anche in «Colloqui», dal menu.", "azione": null, "alt": "Schermata dell'app: Colloquio fissato"}]}, {"id": "locale-squadra", "titolo": "La squadra", "sezione": "Squadra", "blocco": ["Con più reparti e persone che cambiano, non è facile sapere in ogni momento chi c'è e dove manca qualcuno.", "Dal menu apri «Squadra»: persone attive, media dei voti che hai dato e copertura per area. Ogni persona ha la sua scheda.", "Capisci a colpo d'occhio in quale area sei scoperto."], "passi": [{"img": "locale-squadra/01.webp", "tocco": {"x": 237, "y": 812, "w": 499, "h": 96}, "titolo": "La squadra, dal menu.", "testo": "Ogni sezione si apre dal menu laterale.", "azione": "Tocca «Squadra»", "alt": "Schermata dell'app: La squadra, dal menu"}, {"img": "locale-squadra/02.webp", "tocco": null, "titolo": "La squadra a colpo d'occhio.", "testo": "Persone attive, media dei voti che hai dato e copertura per area: si vede subito dove manca qualcuno.", "azione": null, "alt": "Schermata dell'app: La squadra a colpo d'occhio"}]}, {"id": "locale-copertura", "titolo": "Quante persone servono", "sezione": "Turni", "blocco": ["Per contare i posti scoperti, l'app deve sapere quante persone ti servono in ogni servizio.", "Scegli i servizi che fai e, con − e +, quante persone servono in ogni reparto. Si imposta una volta e vale ogni settimana.", "Da lì il calendario conta da solo i posti scoperti, servizio per servizio."], "passi": [{"img": "locale-copertura/01.webp", "tocco": {"x": 220, "y": 620, "w": 520, "h": 96}, "titolo": "Il calendario, dal menu.", "testo": "", "azione": "Tocca «Calendario»", "alt": "Schermata dell'app: Il calendario, dal menu"}, {"img": "locale-copertura/02.webp", "tocco": {"x": 24, "y": 360, "w": 712, "h": 88}, "titolo": "I turni partono da qui.", "testo": "In alto professionisti disponibili e posti scoperti nei turni.", "azione": "Tocca «Fai i turni dello staff»", "alt": "Schermata dell'app: I turni partono da qui"}, {"img": "locale-copertura/03.webp", "tocco": {"x": 32, "y": 292, "w": 344, "h": 80}, "titolo": "La settimana in una griglia.", "testo": "Una riga per giorno, una colonna per servizio: ogni casella dice quante persone mancano. Prima si decide quante ne servono.", "azione": "Tocca «Quante persone servono»", "alt": "Schermata dell'app: La settimana in una griglia"}, {"img": "locale-copertura/04.webp", "tocco": null, "titolo": "Persone per servizio e reparto.", "testo": "Scegli i servizi che fai, poi con − e + quante persone servono in ogni reparto. Si imposta una volta e vale ogni settimana: da qui il calendario conta i posti scoperti.", "azione": null, "alt": "Schermata dell'app: Persone per servizio e reparto"}]}, {"id": "locale-turni", "titolo": "Assegna un turno", "sezione": "Turni", "blocco": ["Il foglio dei turni appeso in cucina o mandato in chat cambia di continuo, e qualcuno resta sempre con la versione vecchia.", "Nel calendario vedi la settimana per servizio, pranzo e cena, con nomi e orari. Con il «+» aggiungi un turno: scegli la persona e l'orario, da una fascia pronta o a mano. Puoi copiare la settimana prima e inviare i turni: ognuno vede i propri.", "C'è una versione sola dei turni, e lo staff la trova sul telefono senza chiedere."], "passi": [{"img": "locale-turni/01.webp", "tocco": {"x": 150, "y": 660, "w": 282, "h": 88}, "titolo": "Tocca una casella.", "testo": "Lunedì 30 a pranzo non c'è ancora nessuno: mancano 6 persone.", "azione": "Tocca «Lunedì 30 · Pranzo»", "alt": "Schermata dell'app: Tocca una casella"}, {"img": "locale-turni/02.webp", "tocco": {"x": 64, "y": 656, "w": 528, "h": 120}, "titolo": "Chi lavora?", "testo": "Quanti mancano per reparto e chi è libero, con i riposi fatti e quelli che mancano. Un tocco sul nome e la persona è in turno.", "azione": "Tocca «Silvia Gatti»", "alt": "Schermata dell'app: Chi lavora?"}, {"img": "locale-turni/03.webp", "tocco": null, "titolo": "Silvia è in turno.", "testo": "La casella si aggiorna subito; se hai sbagliato, «Annulla». Quando la settimana è pronta, invii i turni e ognuno vede i propri.", "azione": null, "alt": "Schermata dell'app: Silvia è in turno"}]}, {"id": "locale-riposo", "titolo": "Turni per persona e riposi", "sezione": "Turni", "blocco": ["Guardando i turni per servizio, è facile non accorgersi che qualcuno lavora tutta la settimana senza riposo.", "«Persone» mette una riga per ognuno e una colonna per giorno, con i riposi della settimana. Tocchi una casella vuota e scegli riposo, turno a pranzo o a cena.", "Vedi subito chi è senza riposo e sistemi la settimana prima di mandarla."], "passi": [{"img": "locale-riposo/01.webp", "tocco": {"x": 388, "y": 196, "w": 340, "h": 88}, "titolo": "Dai servizi alle persone.", "testo": "«Persone» mette una riga per ognuno e una colonna per giorno.", "azione": "Tocca «Persone»", "alt": "Schermata dell'app: Dai servizi alle persone"}, {"img": "locale-riposo/02.webp", "tocco": {"x": 282, "y": 710, "w": 104, "h": 168}, "titolo": "Una riga per persona.", "testo": "Sotto ogni nome il ruolo e i riposi della settimana. Ogni casella vuota si tocca.", "azione": "Tocca la casella di Silvia, lunedì 30", "alt": "Schermata dell'app: Una riga per persona"}, {"img": "locale-riposo/03.webp", "tocco": null, "titolo": "Riposo o turno, in un tocco.", "testo": "Per Silvia Gatti, lunedì 30: «Metti riposo», oppure un turno a pranzo o a cena.", "azione": null, "alt": "Schermata dell'app: Riposo o turno, in un tocco"}]}, {"id": "locale-esito-turno", "titolo": "Com'è andato il turno", "sezione": "Turni", "blocco": ["Assenze e ritardi ricordati a memoria a fine mese portano discussioni e conti da rifare.", "Accanto a ogni turno c'è un'icona: segni se la persona era assente, in malattia o in ritardo, in minuti o con l'ora di arrivo. Il certificato di malattia lo manda il dipendente dall'app.", "Quello che è successo resta scritto il giorno stesso e finisce nel riepilogo del mese."], "passi": [{"img": "locale-esito-turno/01.webp", "tocco": {"x": 32, "y": 112, "w": 68, "h": 68}, "titolo": "La settimana passata.", "testo": "Con la freccia torni alla settimana prima: i turni fatti restano lì.", "azione": "Tocca «Precedente»", "alt": "Schermata dell'app: La settimana passata"}, {"img": "locale-esito-turno/02.webp", "tocco": {"x": 150, "y": 924, "w": 282, "h": 88}, "titolo": "I turni già fatti.", "testo": "Ogni casella dice quanti hanno lavorato.", "azione": "Tocca «Mercoledì 25 · Pranzo»", "alt": "Schermata dell'app: I turni già fatti"}, {"img": "locale-esito-turno/03.webp", "tocco": {"x": 530, "y": 558, "w": 68, "h": 68}, "titolo": "Chi c'era, reparto per reparto.", "testo": "Il turno è finito, si guarda e basta. Accanto a ogni nome c'è il tasto per segnare un'assenza o un ritardo.", "azione": "Tocca il tasto accanto a Marco Ferri", "alt": "Schermata dell'app: Chi c'era, reparto per reparto"}, {"img": "locale-esito-turno/04.webp", "tocco": null, "titolo": "Com'è andato il turno.", "testo": "Marco Ferri, mercoledì 25 a pranzo: assente, in malattia (il certificato lo manda lui da Ferie e malattia) o in ritardo, in minuti o con l'ora di arrivo.", "azione": null, "alt": "Schermata dell'app: Com'è andato il turno"}]}, {"id": "locale-turno-scoperto", "titolo": "Copri un turno scoperto", "sezione": "Turni", "blocco": ["Una malattia o una disdetta all'ultimo e il servizio resta scoperto: di solito si passa la serata al telefono.", "Il calendario segna in rosso quante persone mancano e in quale reparto. Tocchi il posto scoperto e vedi chi è disponibile, con ruolo, distanza e cifra richiesta; apri il profilo e ingaggi alla sua cifra o ne proponi un'altra. La proposta arriva come notifica e l'ingaggio è fatto quando la persona accetta.", "Cerchi il sostituto da un posto solo, tra persone che hanno già detto di essere libere quel giorno."], "passi": [{"img": "locale-turno-scoperto/01.webp", "tocco": {"x": 440, "y": 792, "w": 282, "h": 88}, "titolo": "Un servizio ancora vuoto.", "testo": "Martedì 1 a cena non c'è nessuno.", "azione": "Tocca «Martedì 1 · Cena»", "alt": "Schermata dell'app: Un servizio ancora vuoto"}, {"img": "locale-turno-scoperto/02.webp", "tocco": {"x": 64, "y": 970, "w": 632, "h": 100}, "titolo": "Nessuno dello staff?", "testo": "In fondo alla lista, sotto le persone libere, c'è «Turno scoperto».", "azione": "Tocca «Turno scoperto»", "alt": "Schermata dell'app: Nessuno dello staff?"}, {"img": "locale-turno-scoperto/03.webp", "tocco": null, "titolo": "Il turno scoperto.", "testo": "Scegli il ruolo e l'orario: lo staff riceve la notifica e il primo che lo prende se lo aggiudica.", "azione": null, "alt": "Schermata dell'app: Il turno scoperto"}]}, {"id": "locale-richiesta-extra", "titolo": "Chiedere un extra in zona", "sezione": "Extra", "blocco": ["Quando tra i disponibili non c'è la persona che ti serve, devi far sapere in zona che quel giorno cerchi qualcuno.", "Dal posto scoperto tocchi «Chiedi un extra in zona». Le righe partono dai posti scoperti del giorno: per ogni ruolo scegli quante persone, l'orario e il compenso, poi invii.", "Con una richiesta sola raggiungi i professionisti vicini, con ruolo, orario e compenso già scritti."], "passi": [{"img": "locale-richiesta-extra/01.webp", "tocco": {"x": 40, "y": 1266, "w": 330, "h": 66}, "titolo": "Il calendario segna chi manca.", "testo": "Sotto ogni giorno, le schede dicono quante persone mancano e in quale reparto.", "azione": "Tocca «Chi può venire»", "alt": "Schermata dell'app: Il calendario segna chi manca"}, {"img": "locale-richiesta-extra/02.webp", "tocco": {"x": 32, "y": 1250, "w": 696, "h": 62}, "titolo": "Chi può venire.", "testo": "Per ognuno ruolo, distanza e la cifra che chiede; apri il profilo e lo ingaggi. In fondo puoi chiedere un extra in zona.", "azione": "Tocca «Oppure chiedi un extra in zona»", "alt": "Schermata dell'app: Chi può venire"}, {"img": "locale-richiesta-extra/03.webp", "tocco": null, "titolo": "Chiedi un extra.", "testo": "Le righe partono dai posti scoperti del giorno e le cambi come vuoi: per ogni ruolo quante persone, l'orario e il compenso che scrivi tu.", "azione": null, "alt": "Schermata dell'app: Chiedi un extra"}]}, {"id": "locale-approva-scambio", "titolo": "Approvare uno scambio di turno", "sezione": "Richieste", "blocco": ["Gli scambi di turno tra colleghi vanno bene, ma il locale deve saperlo e dire sì.", "Lo scambio arriva nelle notifiche quando il collega ha già accettato. Lo approvi con una conferma: il turno passa all'altro e tutti e due vengono avvisati.", "Il calendario resta giusto e nessuno si presenta al turno sbagliato."], "passi": [{"img": "locale-approva-scambio/01.webp", "tocco": {"x": 237, "y": 358, "w": 499, "h": 96}, "titolo": "Le richieste arrivano nelle notifiche.", "testo": "Il numero dice quante non hai letto.", "azione": "Tocca «Notifiche»", "alt": "Schermata dell'app: Le richieste arrivano nelle notifiche"}, {"img": "locale-approva-scambio/02.webp", "tocco": {"x": 160, "y": 762, "w": 552, "h": 96}, "titolo": "Uno scambio da approvare.", "testo": "Paolo Conti cede a Marco Ferri la cena di mercoledì 2 dicembre, da Barista, e Marco ha accettato. Decidi tu se approvarlo.", "azione": "Tocca «Approva scambio»", "alt": "Schermata dell'app: Uno scambio da approvare"}, {"img": "locale-approva-scambio/03.webp", "tocco": {"x": 411, "y": 720, "w": 285, "h": 88}, "titolo": "Una conferma.", "testo": "Il turno passa al collega e tutti e due vengono avvisati.", "azione": "Tocca «Approva scambio»", "alt": "Schermata dell'app: Una conferma"}, {"img": "locale-approva-scambio/04.webp", "tocco": null, "titolo": "Scambio approvato.", "testo": "La notifica ora dice «Scambio già gestito».", "azione": null, "alt": "Schermata dell'app: Scambio approvato"}]}, {"id": "locale-cambio-turno", "titolo": "Richiesta di cambio turno", "sezione": "Richieste", "blocco": ["Quando un dipendente non può fare un turno, serve un sostituto senza lasciare scoperto il servizio.", "La richiesta arriva nelle notifiche: la sostituisci con un dipendente o con un extra, oppure la rifiuti. Se nessuno della squadra è libero, tra turni, ferie, permessi e malattia, l'app propone un extra.", "Sai subito chi può coprire, senza controllare a mano il calendario di tutti."], "passi": [{"img": "locale-cambio-turno/02.webp", "tocco": {"x": 160, "y": 754, "w": 552, "h": 96}, "titolo": "Paolo chiede un cambio.", "testo": "Paolo Conti chiede di cambiare il turno di venerdì 27 a pranzo, da Barista. Lo sostituisci con un dipendente o con un extra, oppure rifiuti.", "azione": "Tocca «Sostituisci con un dipendente»", "alt": "Schermata dell'app: Paolo chiede un cambio", "continua": true}, {"img": "locale-cambio-turno/03.webp", "tocco": null, "titolo": "Nessun dipendente libero.", "testo": "Quel turno non lo può coprire nessuno della squadra, tra turni, ferie, permessi e malattia: la finestra propone un extra. Qui ci fermiamo.", "azione": null, "alt": "Schermata dell'app: Nessun dipendente libero"}]}, {"id": "locale-riunioni", "titolo": "Convoca una riunione", "sezione": "Riunioni e valutazioni", "blocco": ["Briefing e riunioni annunciati a voce o in chat: metà squadra non lo sa, l'altra metà non ricorda l'ora.", "Da «Riunioni» apri il modulo, scrivi titolo e note, scegli data e ora e spunti chi invitare. Gli invitati rispondono dall'app.", "Prima della riunione sai chi ha confermato, chi è in attesa e chi non ci sarà."], "passi": [{"img": "locale-riunioni/01.webp", "tocco": {"x": 237, "y": 908, "w": 499, "h": 96}, "titolo": "Le riunioni, dal menu.", "testo": "Briefing e riunioni con la squadra.", "azione": "Tocca «Riunioni»", "alt": "Schermata dell'app: Le riunioni, dal menu"}, {"img": "locale-riunioni/02.webp", "tocco": {"x": 32, "y": 232, "w": 696, "h": 90}, "titolo": "Convoca la squadra.", "testo": "All'inizio la lista è vuota. Il tasto in alto apre il modulo.", "azione": "Tocca il tasto arancione in alto", "alt": "Schermata dell'app: Convoca la squadra"}, {"img": "locale-riunioni/03.webp", "tocco": {"x": 32, "y": 1230, "w": 696, "h": 90}, "titolo": "Titolo, giorno e chi invitare.", "testo": "Scrivi titolo e note, scegli data e ora e spunta i partecipanti: qui Marco e Chiara.", "azione": "Tocca «Crea e invita»", "alt": "Schermata dell'app: Titolo, giorno e chi invitare"}, {"img": "locale-riunioni/04.webp", "tocco": null, "titolo": "La riunione è in programma.", "testo": "Gli invitati la vedono subito e rispondono. Sotto conti chi ha confermato, chi è in attesa e chi ha rifiutato.", "azione": null, "alt": "Schermata dell'app: La riunione è in programma"}]}, {"id": "locale-squadra-voto", "titolo": "Valutare un collaboratore", "sezione": "Riunioni e valutazioni", "blocco": ["Un parere scritto sul lavoro di ognuno aiuta a dare riscontri chiari, invece di impressioni a voce.", "Dalla scheda tocchi «Valuta»: bastano le stelle del voto d'insieme. Se vuoi aggiungi un commento e le voci una per una: puntualità, qualità del lavoro, spirito di squadra.", "Nella squadra ritrovi la media dei voti e sai su cosa lavorare con ciascuno."], "passi": [{"img": "locale-squadra-voto/01.webp", "tocco": {"x": 237, "y": 812, "w": 499, "h": 96}, "titolo": "La squadra, dal menu.", "testo": "", "azione": "Tocca «Squadra»", "alt": "Schermata dell'app: La squadra, dal menu"}, {"img": "locale-squadra-voto/02.webp", "tocco": {"x": 605, "y": 760, "w": 97, "h": 32}, "titolo": "Una scheda per persona.", "testo": "Marco Ferri: 15 turni negli ultimi 30 giorni e 5,0 di media su una valutazione. In fondo alla scheda, «Valuta».", "azione": "Tocca «Valuta» di Marco Ferri", "alt": "Schermata dell'app: Una scheda per persona"}, {"img": "locale-squadra-voto/03.webp", "tocco": null, "titolo": "Valuta Marco.", "testo": "Bastano le stelle del voto d'insieme. Se vuoi, un commento e le voci una per una: puntualità, qualità del lavoro, spirito di squadra. Nessuna è obbligatoria. Qui ci fermiamo prima di salvare.", "azione": null, "alt": "Schermata dell'app: Valuta Marco"}]}, {"id": "locale-squadra-attesta", "titolo": "Attesta una competenza", "sezione": "Riunioni e valutazioni", "blocco": ["Quello che un collaboratore sa fare lo vedi lavorando con lui, e spesso non resta scritto da nessuna parte.", "Dalla scheda della persona tocchi «Attesta competenza» e scegli aree, ruoli e competenze che hai verificato sul lavoro. L'attestato compare nel suo profilo.", "Riconosci il lavoro di chi cresce con te, e il suo profilo porta conferme di chi l'ha visto lavorare."], "passi": [{"img": "locale-squadra-attesta/02.webp", "tocco": {"x": 175, "y": 760, "w": 225, "h": 32}, "titolo": "Una scheda per persona.", "testo": "Turni negli ultimi 30 giorni, extra, quiz, attestati sul campo e voto medio. In fondo: profilo, attesta competenza, documenti e voto.", "azione": "Tocca «Attesta competenza» di Silvia Gatti", "alt": "Schermata dell'app: Una scheda per persona", "continua": true}, {"img": "locale-squadra-attesta/03.webp", "tocco": null, "titolo": "Attesta quello che hai visto.", "testo": "Scegli aree, ruoli e competenze che hai verificato sul lavoro: è il livello più alto e compare nel profilo di Silvia. Qui ci fermiamo prima di confermare.", "azione": null, "alt": "Schermata dell'app: Attesta quello che hai visto"}]}, {"id": "locale-riepilogo", "titolo": "Riepilogo del mese", "sezione": "Fine mese", "blocco": ["A fine mese il consulente chiede ore, notturne, festivi, ferie e assenze, e ricostruirle dai fogli è un lavoro lungo.", "Dai turni apri il riepilogo del mese: per ogni persona ore, notturne, domeniche e festivi, ferie, permessi, malattia e assenze. Scegli se contare a giornate, a turni o a ore, correggi il dettaglio giorno per giorno ed esporti tutto in Excel.", "Mandi al consulente un file solo, fatto con i turni e le assenze già segnati nell'app."], "passi": [{"img": "locale-riepilogo/01.webp", "tocco": {"x": 220, "y": 1100, "w": 520, "h": 96}, "titolo": "Il file per il consulente, dal menu.", "testo": "", "azione": "Tocca «File turni per il consulente»", "alt": "Schermata dell'app: Il file per il consulente, dal menu"}, {"img": "locale-riepilogo/02.webp", "tocco": null, "titolo": "Ore, turni e ferie del mese.", "testo": "Scegli il mese e come contare ogni persona, a turni, a ore o a giornate: il file in Excel lo mandi al consulente.", "azione": null, "alt": "Schermata dell'app: Ore, turni e ferie del mese"}]}, {"id": "locale-notifiche", "titolo": "Notifiche", "sezione": "Ogni giorno", "blocco": ["Candidature, conferme di extra e richieste della squadra arrivano a tutte le ore, anche in pieno servizio.", "Nelle notifiche trovi tutto, giorno per giorno; alcune si gestiscono direttamente da lì. Il numero dice quante non hai letto, «Segna tutte lette» le azzera.", "A fine servizio vedi in un posto solo cosa è successo e cosa aspetta una risposta."], "passi": [{"img": "locale-notifiche/01.webp", "tocco": {"x": 237, "y": 358, "w": 499, "h": 96}, "titolo": "Le notifiche, dal menu.", "testo": "Il numero dice quante non hai letto.", "azione": "Tocca «Notifiche»", "alt": "Schermata dell'app: Le notifiche, dal menu"}, {"img": "locale-notifiche/02.webp", "tocco": null, "titolo": "Quello che succede, giorno per giorno.", "testo": "Extra confermati, candidature, richieste di cambio turno. Alcune si gestiscono da qui; «Segna tutte lette» le azzera.", "azione": null, "alt": "Schermata dell'app: Quello che succede, giorno per giorno"}]}, {"id": "locale-chat-opzioni", "titolo": "Segnala, blocca, elimina chat", "sezione": "Ogni giorno", "blocco": ["A chiunque riceva messaggi può capitare una persona che si comporta male.", "Nella conversazione, i tre puntini in alto aprono le opzioni: segnali, blocchi o elimini la chat.", "Decidi tu con chi continuare a parlare."], "passi": [{"img": "locale-chat-opzioni/01.webp", "tocco": {"x": 237, "y": 454, "w": 499, "h": 96}, "titolo": "I messaggi, dal menu.", "testo": "", "azione": "Tocca «Messaggi»", "alt": "Schermata dell'app: I messaggi, dal menu"}, {"img": "locale-chat-opzioni/02.webp", "tocco": {"x": 32, "y": 252, "w": 696, "h": 216}, "titolo": "Le conversazioni.", "testo": "Una riga per persona, con l'ultimo messaggio.", "azione": "Tocca la conversazione con Lorenzo Gentili", "alt": "Schermata dell'app: Le conversazioni"}, {"img": "locale-chat-opzioni/03.webp", "tocco": {"x": 684, "y": 42, "w": 44, "h": 44}, "titolo": "La conversazione.", "testo": "In alto a destra, i tre puntini.", "azione": "Tocca i tre puntini", "alt": "Schermata dell'app: La conversazione"}, {"img": "locale-chat-opzioni/04.webp", "tocco": null, "titolo": "Segnala, blocca o elimina.", "testo": "Se qualcuno si comporta male lo segnali o lo blocchi; la chat la puoi anche eliminare. Qui ci fermiamo prima di confermare.", "azione": null, "alt": "Schermata dell'app: Segnala, blocca o elimina"}]}, {"id": "locale-impostazioni", "titolo": "Impostazioni", "sezione": "Ogni giorno", "blocco": ["L'account del locale contiene i dati della squadra: va protetto, e deve restare semplice da usare.", "Nelle impostazioni attivi l'ingresso con impronta o volto, esci da questo o da tutti i dispositivi, gestisci gli utenti bloccati e trovi privacy, termini e supporto. Da qui puoi anche eliminare l'account.", "Entri in fretta tra un servizio e l'altro, e puoi chiudere l'accesso da tutti i dispositivi."], "passi": [{"img": "locale-impostazioni/01.webp", "tocco": {"x": 237, "y": 262, "w": 499, "h": 96}, "titolo": "Dal profilo azienda.", "testo": "", "azione": "Tocca «Azienda»", "alt": "Schermata dell'app: Dal profilo azienda"}, {"img": "locale-impostazioni/02.webp", "tocco": {"x": 680, "y": 120, "w": 48, "h": 48}, "titolo": "Le impostazioni.", "testo": "", "azione": "Tocca l'ingranaggio in alto", "alt": "Schermata dell'app: Le impostazioni"}, {"img": "locale-impostazioni/03.webp", "tocco": null, "titolo": "Accesso e account.", "testo": "Ingresso con impronta o volto, uscita da questo o da tutti i dispositivi, eliminazione dell'account, utenti bloccati, privacy, termini e supporto.", "azione": null, "alt": "Schermata dell'app: Accesso e account"}]}], "professionista": [{"id": "professionista-profilo-lavoro", "titolo": "Che lavoro fai", "sezione": "Il profilo", "blocco": ["Gli annunci in cima sono quelli giusti per te solo se l'app sa che lavoro fai.", "Scegli l'area e i ruoli: il resto del profilo e gli annunci si basano su questi.", "Meno annunci fuori ruolo da scorrere e più annunci in cui hai davvero una possibilità."], "passi": [{"img": "professionista-profilo-lavoro/01.webp", "tocco": null, "titolo": "Prima l'area di lavoro.", "testo": "In cima al profilo scegli l'area: sala, bar, cucina, pizzeria e così via. L'asterisco dice che è obbligatoria, come il ruolo.", "azione": null, "alt": "Schermata dell'app: Prima l'area di lavoro"}, {"img": "professionista-profilo-lavoro/02.webp", "tocco": null, "titolo": "Poi i ruoli.", "testo": "Sotto l'area scegli uno o più ruoli, per esempio cameriere o chef de rang. Gli annunci in cima sono quelli del tuo ruolo.", "azione": null, "alt": "Schermata dell'app: Poi i ruoli"}]}, {"id": "professionista-profilo-carattere", "titolo": "Competenze personali e contesto", "sezione": "Il profilo", "blocco": ["Nella ristorazione conta come lavori con gli altri, oltre a cosa sai fare.", "Tocchi le competenze personali che ti descrivono e i contesti in cui hai lavorato.", "Il locale vede che persona sei prima del colloquio, e la compatibilità con gli annunci diventa più precisa."], "passi": [{"img": "professionista-profilo-carattere/01.webp", "tocco": null, "titolo": "Come sei sul lavoro.", "testo": "Tocca le competenze sociali e mentali che ti descrivono: cordiale, affidabile, resistente allo stress. Quelle scelte si colorano.", "azione": null, "alt": "Schermata dell'app: Come sei sul lavoro"}, {"img": "professionista-profilo-carattere/02.webp", "tocco": null, "titolo": "Emotive, professionalità e contesto.", "testo": "Poi le competenze emotive, le qualità professionali e i contesti in cui sai lavorare: ristorante tradizionale, hotel, eventi, stagionale.", "azione": null, "alt": "Schermata dell'app: Emotive, professionalità e contesto"}]}, {"id": "professionista-profilo-lingue", "titolo": "Lingue e altre competenze", "sezione": "Il profilo", "blocco": ["Con i clienti stranieri le lingue fanno la differenza, e molte competenze non stanno in nessun elenco.", "Scegli lingua e livello, la lingua madre e il tipo di squadra che preferisci; poi aggiungi a mano ciò che manca.", "Chi cerca un cameriere che parli inglese ti trova, e le tue specialità non restano fuori dal profilo."], "passi": [{"img": "professionista-profilo-lingue/01.webp", "tocco": null, "titolo": "Le lingue che parli.", "testo": "Scegli la bandiera e il livello, da A1 a C2. Più sotto indichi la lingua madre.", "azione": null, "alt": "Schermata dell'app: Le lingue che parli"}, {"img": "professionista-profilo-lingue/02.webp", "tocco": null, "titolo": "Che squadra preferisci.", "testo": "Con «Compatibilità team» dici in che ambiente lavori meglio: giovane, strutturato, ad alta pressione, familiare.", "azione": null, "alt": "Schermata dell'app: Che squadra preferisci"}, {"img": "professionista-profilo-lingue/03.webp", "tocco": {"x": 598, "y": 556, "w": 80, "h": 80}, "titolo": "Quello che non è negli elenchi.", "testo": "In «Altre competenze» scrivi ciò che sai fare e non trovi sopra: attrezzature, attestati, specialità. Scrivi la competenza e tocca il +.", "azione": "Tocca il +", "alt": "Schermata dell'app: Quello che non è negli elenchi"}, {"img": "professionista-profilo-lingue/04.webp", "tocco": null, "titolo": "La competenza è tra le tue.", "testo": "Compare come etichetta insieme alle altre. Quella dell'esempio è solo una prova.", "azione": null, "alt": "Schermata dell'app: La competenza è tra le tue"}]}, {"id": "professionista-foto", "titolo": "Foto e dati personali", "sezione": "Il profilo", "blocco": ["Il locale deve poterti riconoscere e contattare.", "Nel profilo scegli la foto dal telefono e scrivi nome, email, telefono e città. Telefono e città sono obbligatori.", "Chi legge il profilo sa chi sei e come raggiungerti."], "passi": [{"img": "professionista-foto/01.webp", "tocco": {"x": 237, "y": 358, "w": 499, "h": 96}, "titolo": "Il profilo, dal menu.", "testo": "", "azione": "Tocca «Profilo»", "alt": "Schermata dell'app: Il profilo, dal menu"}, {"img": "professionista-foto/02.webp", "tocco": null, "titolo": "Foto e dati personali.", "testo": "Sotto le competenze: il cerchio per la foto, che si sceglie dal telefono, poi nome, email, telefono e città. Telefono e città sono obbligatori.", "azione": null, "alt": "Schermata dell'app: Foto e dati personali"}]}, {"id": "professionista-profilo-dati", "titolo": "Dati personali e documenti", "sezione": "Il profilo", "blocco": ["Per assumerti il locale deve sapere dove vivi e avere i tuoi documenti.", "Città, regione, provincia e anno di nascita; i documenti li carichi dal telefono e li vede solo il locale che ti assume.", "Gli annunci vicini a te arrivano per primi e, il giorno dell'assunzione, i documenti sono già pronti."], "passi": [{"img": "professionista-profilo-dati/01.webp", "tocco": null, "titolo": "Dove vivi.", "testo": "Città, regione e provincia: la regione la ricava dalla città, e se cambi città cambia da sola.", "azione": null, "alt": "Schermata dell'app: Dove vivi"}, {"img": "professionista-profilo-dati/02.webp", "tocco": null, "titolo": "Anno di nascita e documenti.", "testo": "Poi l'anno di nascita. Carta d'identità, codice fiscale e patente si caricano da «Carica»: li vede solo il locale che ti assume, finché lavori con lui.", "azione": null, "alt": "Schermata dell'app: Anno di nascita e documenti"}]}, {"id": "professionista-profilo-chisono", "titolo": "Compenso, chi sei e obiettivi", "sezione": "Il profilo", "blocco": ["Un profilo con due righe tue si ricorda più di un elenco di caselle.", "Indichi gli anni di esperienza e, se vuoi, il compenso. Poi scrivi come sei e dove vuoi arrivare.", "Il locale legge subito chi sei e cosa cerchi, e dal primo messaggio parlate di cose concrete."], "passi": [{"img": "professionista-profilo-chisono/01.webp", "tocco": null, "titolo": "Esperienza e compenso.", "testo": "Indichi gli anni di esperienza fuori da RistoNext (dichiarati da te) e, se vuoi, il compenso desiderato in euro netti al mese. Lasciato vuoto, non compare.", "azione": null, "alt": "Schermata dell'app: Esperienza e compenso"}, {"img": "professionista-profilo-chisono/02.webp", "tocco": null, "titolo": "Chi sei e cosa vuoi.", "testo": "In «Come sono» e «I miei obiettivi» scrivi due righe tue, fino a 500 caratteri ciascuna. Le legge il locale sul tuo profilo.", "azione": null, "alt": "Schermata dell'app: Chi sei e cosa vuoi"}]}, {"id": "professionista-profilo-studi", "titolo": "Studi", "sezione": "Il profilo", "blocco": ["Un diploma alberghiero conta per chi assume, anche se hai già lavorato.", "Scegli titolo, indirizzo, anno e istituto, poi indichi che contratto cerchi.", "Chi cerca un profilo con una certa scuola lo trova, e sai già dire che contratto ti interessa."], "passi": [{"img": "professionista-profilo-studi/01.webp", "tocco": {"x": 104, "y": 938, "w": 294, "h": 72}, "titolo": "Il tuo titolo di studio.", "testo": "Nella sezione «Studi» scegli tra «Studio in un alberghiero», «Mi sono diplomato/a» e «Nessuno dei due».", "azione": "Tocca «Mi sono diplomato/a»", "alt": "Schermata dell'app: Il tuo titolo di studio"}, {"img": "professionista-profilo-studi/02.webp", "tocco": {"x": 244, "y": 1098, "w": 213, "h": 72}, "titolo": "L'indirizzo.", "testo": "Compaiono gli indirizzi: cucina, sala e vendita, accoglienza, pasticceria.", "azione": "Tocca «Sala e vendita»", "alt": "Schermata dell'app: L'indirizzo"}, {"img": "professionista-profilo-studi/03.webp", "tocco": null, "titolo": "Anno e istituto.", "testo": "Poi scrivi l'anno del diploma e, se vuoi, il nome o il comune dell'istituto. Sotto c'è anche «Cosa cerco»: tempo pieno, part-time, stagionale e gli altri contratti.", "azione": null, "alt": "Schermata dell'app: Anno e istituto"}, {"img": "professionista-profilo-studi/04.webp", "tocco": {"x": 32, "y": 730, "w": 696, "h": 104}, "titolo": "Salvi le modifiche.", "testo": "Il tasto «Salva» in fondo al profilo registra tutto quello che hai cambiato.", "azione": "Tocca «Salva»", "alt": "Schermata dell'app: Salvi le modifiche"}, {"img": "professionista-profilo-studi/05.webp", "tocco": null, "titolo": "Profilo aggiornato.", "testo": "Le modifiche restano nel profilo e i locali le vedono quando lo aprono.", "azione": null, "alt": "Schermata dell'app: Profilo aggiornato"}]}, {"id": "professionista-profilo-esperienze", "titolo": "Le tue esperienze", "sezione": "Il profilo", "blocco": ["Nel curriculum su carta le esperienze non le può confermare nessuno.", "Le esperienze verificate le conferma il locale dove hai lavorato; le altre le scrivi tu, ognuna con periodo e descrizione.", "Il tuo percorso sta in un posto solo e quello confermato dal locale pesa di più."], "passi": [{"img": "professionista-profilo-esperienze/01.webp", "tocco": null, "titolo": "Esperienze verificate.", "testo": "Qui compaiono le esperienze confermate dal locale dove hai lavorato, con il bollino «Verificata sul lavoro». All'inizio può essere vuoto.", "azione": null, "alt": "Schermata dell'app: Esperienze verificate"}, {"img": "professionista-profilo-esperienze/02.webp", "tocco": null, "titolo": "Esperienze lavorative.", "testo": "Sotto ci sono quelle che scrivi tu: azienda, ruolo, città, periodo e descrizione. Ognuna si può modificare o togliere.", "azione": null, "alt": "Schermata dell'app: Esperienze lavorative"}]}, {"id": "professionista-esperienza-nuova", "titolo": "Aggiungi un'esperienza a mano", "sezione": "Il profilo", "blocco": ["Hai lavorato in posti che RistoNext non conosce e vuoi che si vedano.", "Dal modulo scrivi azienda, ruolo, città, periodo e descrizione, poi salvi.", "Il tuo curriculum si compila qui, tasto per tasto, senza caricare nessun file."], "passi": [{"img": "professionista-esperienza-nuova/01.webp", "tocco": {"x": 32, "y": 556, "w": 696, "h": 104}, "titolo": "Aggiungi un'esperienza.", "testo": "Il tasto «+ Aggiungi Esperienza» apre il modulo.", "azione": "Tocca «+ Aggiungi Esperienza»", "alt": "Schermata dell'app: Aggiungi un'esperienza"}, {"img": "professionista-esperienza-nuova/02.webp", "tocco": null, "titolo": "Azienda, ruolo e città.", "testo": "Scrivi dove hai lavorato e con che ruolo. Nella città compaiono i suggerimenti: scegli quella giusta.", "azione": null, "alt": "Schermata dell'app: Azienda, ruolo e città"}, {"img": "professionista-esperienza-nuova/03.webp", "tocco": {"x": 394, "y": 662, "w": 284, "h": 108}, "titolo": "Periodo e descrizione.", "testo": "Inizio e fine, mese e anno: se lavori ancora lì, lasci la fine vuota. In descrizione racconti cosa facevi. Azienda e testo qui sono un esempio.", "azione": "Tocca «Salva esperienza»", "alt": "Schermata dell'app: Periodo e descrizione"}, {"img": "professionista-esperienza-nuova/04.webp", "tocco": null, "titolo": "È nella lista.", "testo": "L'esperienza compare tra le tue, in ordine di data. Ricordati di toccare «Salva» in fondo al profilo.", "azione": null, "alt": "Schermata dell'app: È nella lista"}]}, {"id": "professionista-cv", "titolo": "Il tuo CV", "sezione": "Il profilo", "blocco": ["Nella ristorazione il curriculum su carta dice poco: conta quello che hai fatto e chi lo può confermare.", "Il tuo profilo è anche il tuo CV: il locale vede dati, presentazione e obiettivi, extra svolti, esperienze verificate, competenze e recensioni. Lo stato dice se i locali ti trovano nelle ricerche; il livello sale con le collaborazioni e con i passaggi di ruolo che il locale ti riconosce.", "Ti presenti con un profilo che cresce lavorando, invece di riscrivere il curriculum a ogni candidatura."], "passi": [{"img": "professionista-cv/01.webp", "tocco": {"x": 237, "y": 358, "w": 499, "h": 96}, "titolo": "Il profilo, dal menu.", "testo": "Il tuo profilo è anche il tuo annuncio.", "azione": "Tocca «Profilo»", "alt": "Schermata dell'app: Il profilo, dal menu"}, {"img": "professionista-cv/02.webp", "tocco": {"x": 32, "y": 952, "w": 696, "h": 164}, "titolo": "Online, e con un livello.", "testo": "Lo stato dice se i locali ti trovano nelle ricerche. Il livello sale con le collaborazioni e con i passaggi di ruolo che il locale ti riconosce.", "azione": "Tocca «Vedi il tuo CV come lo vede il locale»", "alt": "Schermata dell'app: Online, e con un livello"}, {"img": "professionista-cv/03.webp", "tocco": null, "titolo": "Il CV, come lo vede il locale.", "testo": "Dati, presentazione e obiettivi, poi extra svolti, esperienze verificate, competenze e recensioni.", "azione": null, "alt": "Schermata dell'app: Il CV, come lo vede il locale"}]}, {"id": "professionista-competenze", "titolo": "Competenze e percorso", "sezione": "Il profilo", "blocco": ["Dire «so fare» non basta: chi assume vuole sapere cosa è stato verificato.", "In «Competenze» vedi quanti filtri del profilo sono verificati e come: testato, sul campo, certificato o documentato. Sulla mappa si accendono le regioni dove hai lavorato: una regione si attiva quando vieni assunto lì e si conquista con un anno di lavoro, anche in più locali.", "Vedi crescere il tuo percorso, e ogni verifica dà più peso al profilo agli occhi di chi lo legge."], "passi": [{"img": "professionista-competenze/01.webp", "tocco": {"x": 237, "y": 716, "w": 499, "h": 96}, "titolo": "Le competenze, dal menu.", "testo": "Qui vedi come cresce il tuo profilo.", "azione": "Tocca «Competenze»", "alt": "Schermata dell'app: Le competenze, dal menu"}, {"img": "professionista-competenze/02.webp", "tocco": {"x": 32, "y": 1072, "w": 696, "h": 68}, "titolo": "Il tuo percorso.", "testo": "Quanti filtri del profilo sono già verificati, e come: testato, sul campo, certificato o documentato. Una regione si attiva quando vieni assunto lì e si conquista con un anno di lavoro, anche sommando più locali.", "azione": "Tocca «Apri la mappa»", "alt": "Schermata dell'app: Il tuo percorso"}, {"img": "professionista-competenze/03.webp", "tocco": null, "titolo": "La tua Italia.", "testo": "Le regioni dove hai lavorato si accendono. Toccandone una leggi storia, prodotti e tradizioni.", "azione": null, "alt": "Schermata dell'app: La tua Italia"}]}, {"id": "professionista-filtri", "titolo": "Filtri avanzati", "sezione": "Annunci", "blocco": ["Non tutti cercano la stessa cosa: c'è chi vuole la stagione al mare e chi un posto fisso vicino a casa.", "Il cursore sceglie la compatibilità minima; il tasto accanto apre i filtri per regione, tipo di contratto e altro. «Applica» filtra, «Cancella tutto» li azzera.", "Guardi solo gli annunci che fanno per te."], "passi": [{"img": "professionista-filtri/01.webp", "tocco": {"x": 634, "y": 402, "w": 68, "h": 68}, "titolo": "I filtri, dagli annunci.", "testo": "Il cursore sceglie la compatibilità minima; il tasto accanto apre tutti i filtri.", "azione": "Tocca «Filtri avanzati»", "alt": "Schermata dell'app: I filtri, dagli annunci"}, {"img": "professionista-filtri/02.webp", "tocco": null, "titolo": "Dove e come vuoi lavorare.", "testo": "Regione (ci sono anche San Marino e Vaticano), tipo di contratto e altro scorrendo. «Applica» filtra gli annunci, «Cancella tutto» li azzera.", "azione": null, "alt": "Schermata dell'app: Dove e come vuoi lavorare"}]}, {"id": "professionista-annunci", "titolo": "Trova un annuncio", "sezione": "Annunci", "blocco": ["Cercare lavoro tra gruppi e passaparola vuol dire leggere annunci senza paga e lontani da quello che fai.", "Gli annunci sono in ordine di compatibilità con il tuo profilo, con la paga scritta. Con la soglia minima tieni solo quelli che ti interessano; apri l'annuncio, leggi locale, contratto e descrizione e ti candidi con un tocco.", "Sai subito dove e quanto, e dopo la candidatura puoi scrivere al locale."], "passi": [{"img": "professionista-annunci/01.webp", "tocco": {"x": 32, "y": 678, "w": 696, "h": 674}, "titolo": "Annunci in ordine di somiglianza.", "testo": "Ogni annuncio ha la percentuale di compatibilità con il tuo profilo e la paga scritta. Con la soglia minima tieni solo quelli che ti interessano.", "azione": "Tocca l'annuncio", "alt": "Schermata dell'app: Annunci in ordine di somiglianza"}, {"img": "professionista-annunci/02.webp", "tocco": {"x": 396, "y": 1200, "w": 332, "h": 104}, "titolo": "Tutto, prima di candidarti.", "testo": "Locale, contratto, paga e descrizione. Per scrivere al locale prima ti candidi.", "azione": "Tocca «Candidati»", "alt": "Schermata dell'app: Tutto, prima di candidarti"}, {"img": "professionista-annunci/03.webp", "tocco": null, "titolo": "Candidatura inviata.", "testo": "Il locale la trova tra le sue. Adesso puoi anche scrivergli.", "azione": null, "alt": "Schermata dell'app: Candidatura inviata"}]}, {"id": "professionista-salvati", "titolo": "Salva un annuncio", "sezione": "Annunci", "blocco": ["Un annuncio interessante visto di corsa durante il turno rischia di perdersi.", "Col cuore in alto lo salvi e lo ritrovi tra i salvati, dal menu. Lì ci sono anche le aziende che segui: quando pubblicano un annuncio ti arriva un avviso.", "Ci torni con calma e non perdi gli annunci dei locali che ti interessano."], "passi": [{"img": "professionista-salvati/01.webp", "tocco": {"x": 32, "y": 610, "w": 696, "h": 784}, "titolo": "Un annuncio che ti interessa.", "testo": "", "azione": "Tocca l'annuncio", "alt": "Schermata dell'app: Un annuncio che ti interessa"}, {"img": "professionista-salvati/02.webp", "tocco": {"x": 680, "y": 32, "w": 48, "h": 48}, "titolo": "Salvalo per dopo.", "testo": "Il cuore in alto lo mette tra i salvati.", "azione": "Tocca il cuore in alto", "alt": "Schermata dell'app: Salvalo per dopo"}, {"img": "professionista-salvati/03.webp", "tocco": {"x": 237, "y": 1004, "w": 499, "h": 96}, "titolo": "I salvati, dal menu.", "testo": "", "azione": "Tocca «Salvati»", "alt": "Schermata dell'app: I salvati, dal menu"}, {"img": "professionista-salvati/04.webp", "tocco": null, "titolo": "Eccolo tra i salvati.", "testo": "Sopra, le aziende che segui: quando pubblicano un annuncio ti arriva un avviso. Con «Smetti» non le segui più.", "azione": null, "alt": "Schermata dell'app: Eccolo tra i salvati"}]}, {"id": "professionista-ritira", "titolo": "Ritira una candidatura", "sezione": "Annunci", "blocco": ["Hai trovato altro o hai cambiato idea: è giusto che il locale lo sappia.", "Sotto l'annuncio a cui ti sei candidato tocchi «Ritira candidatura» e confermi. Il locale non la vede più e puoi ricandidarti quando vuoi.", "Chiudi in modo pulito, senza lasciare il locale ad aspettare."], "passi": [{"img": "professionista-ritira/01.webp", "tocco": {"x": 484, "y": 960, "w": 194, "h": 40}, "titolo": "Hai cambiato idea?", "testo": "Sotto un annuncio a cui ti sei candidato c'è «Ritira candidatura».", "azione": "Tocca «Ritira candidatura»", "alt": "Schermata dell'app: Hai cambiato idea?"}, {"img": "professionista-ritira/02.webp", "tocco": null, "titolo": "Prima di ritirare, una conferma.", "testo": "Il locale non vedrà più la candidatura e potrai ricandidarti quando vuoi. Qui ci fermiamo prima di confermare.", "azione": null, "alt": "Schermata dell'app: Prima di ritirare, una conferma"}]}, {"id": "professionista-test", "titolo": "Test ricevuti", "sezione": "Test e colloquio", "blocco": ["Un locale può voler capire cosa sai prima di chiamarti, e tu puoi dimostrarlo senza aspettare il colloquio.", "I test che ti mandano i locali stanno nel tuo profilo: per ognuno vedi il locale, il ruolo e quante domande ha. Resta «Da fare» finché non lo completi.", "Mostri cosa sai su un ruolo preciso, e il risultato parla per te."], "passi": [{"img": "professionista-test/01.webp", "tocco": {"x": 237, "y": 358, "w": 499, "h": 96}, "titolo": "I test, dal profilo.", "testo": "I test che ti mandano i locali stanno nel tuo profilo.", "azione": "Tocca «Profilo»", "alt": "Schermata dell'app: I test, dal profilo"}, {"img": "professionista-test/02.webp", "tocco": {"x": 32, "y": 1132, "w": 696, "h": 132}, "titolo": "Stato, livello e test.", "testo": "In alto lo stato: online, i locali ti trovano nelle ricerche. Sotto il tuo livello e come salire. Più giù, i test ricevuti.", "azione": "Tocca «Test ricevuti»", "alt": "Schermata dell'app: Stato, livello e test"}, {"img": "professionista-test/03.webp", "tocco": null, "titolo": "Un test da fare.", "testo": "Per ogni test vedi il locale che lo manda, il ruolo e quante domande ha. Resta «Da fare» finché non lo completi.", "azione": null, "alt": "Schermata dell'app: Un test da fare"}]}, {"id": "professionista-chat", "titolo": "Chat", "sezione": "Test e colloquio", "blocco": ["Scrivere ai locali dal numero personale mescola lavoro e vita privata.", "In «Messaggi» trovi una conversazione per locale, con l'ultimo messaggio e l'ora. Vi scrivete lì, anche con messaggi vocali.", "Le conversazioni di lavoro stanno in un posto solo, separate dalle chat personali."], "passi": [{"img": "professionista-chat/01.webp", "tocco": {"x": 237, "y": 262, "w": 499, "h": 96}, "titolo": "I messaggi, dal menu.", "testo": "Qui trovi le conversazioni con i locali.", "azione": "Tocca «Messaggi»", "alt": "Schermata dell'app: I messaggi, dal menu"}, {"img": "professionista-chat/02.webp", "tocco": {"x": 32, "y": 252, "w": 696, "h": 216}, "titolo": "Una conversazione per locale.", "testo": "Vedi l'ultimo messaggio e l'ora.", "azione": "Tocca la conversazione con Osteria del Ponte", "alt": "Schermata dell'app: Una conversazione per locale"}, {"img": "professionista-chat/03.webp", "tocco": null, "titolo": "Fissate il colloquio.", "testo": "Vi scrivete qui, anche con messaggi vocali.", "azione": null, "alt": "Schermata dell'app: Fissate il colloquio"}]}, {"id": "professionista-colloqui", "titolo": "I miei colloqui", "sezione": "Test e colloquio", "blocco": ["Con più candidature aperte, i colloqui si accavallano facilmente.", "In «Colloqui» vedi ruolo, locale, giorno e ora di ognuno. Da lì apri l'annuncio o il profilo del locale, sposti la data o annulli.", "Arrivi al colloquio sapendo dove, quando e per quale ruolo."], "passi": [{"img": "professionista-colloqui/01.webp", "tocco": {"x": 237, "y": 812, "w": 499, "h": 96}, "titolo": "I colloqui, dal menu.", "testo": "", "azione": "Tocca «Colloqui»", "alt": "Schermata dell'app: I colloqui, dal menu"}, {"img": "professionista-colloqui/02.webp", "tocco": null, "titolo": "I tuoi prossimi colloqui.", "testo": "Ruolo, locale, giorno e ora. Da qui apri l'annuncio o il profilo del locale, sposti la data o annulli.", "azione": null, "alt": "Schermata dell'app: I tuoi prossimi colloqui"}]}, {"id": "professionista-riunioni", "titolo": "Rispondi a una riunione", "sezione": "Al lavoro", "blocco": ["Riunioni e briefing comunicati a voce si perdono tra un turno e l'altro.", "Gli inviti del locale arrivano in «Riunioni», con titolo, giorno, ora e argomenti. Rispondi con un tocco.", "Il locale sa se ci sarai, e tu hai giorno e ora scritti."], "passi": [{"img": "professionista-riunioni/01.webp", "tocco": {"x": 237, "y": 1100, "w": 499, "h": 96}, "titolo": "Le riunioni, dal menu.", "testo": "Quelle a cui ti invita il locale.", "azione": "Tocca «Riunioni»", "alt": "Schermata dell'app: Le riunioni, dal menu"}, {"img": "professionista-riunioni/02.webp", "tocco": {"x": 66, "y": 396, "w": 304, "h": 70}, "titolo": "Un invito del locale.", "testo": "Titolo, giorno, ora e argomenti. Rispondi con un tocco.", "azione": "Tocca «Ci sarò»", "alt": "Schermata dell'app: Un invito del locale"}, {"img": "professionista-riunioni/03.webp", "tocco": null, "titolo": "Risposta data.", "testo": "Il locale vede che ci sarai.", "azione": null, "alt": "Schermata dell'app: Risposta data"}]}, {"id": "professionista-agenda", "titolo": "Agenda e promemoria", "sezione": "Al lavoro", "blocco": ["Turni, colloqui e impegni personali stanno di solito in posti diversi, e finiscono per accavallarsi.", "Nel calendario, accanto ai turni, il «+» aggiunge un impegno tuo, una disponibilità per extra, ferie e permessi. Per un impegno personale scegli il promemoria e, se vuoi, segni che in quelle ore non puoi lavorare; il titolo lo vedi solo tu.", "Un calendario solo per lavoro e vita, con l'avviso quando serve."], "passi": [{"img": "professionista-agenda/01.webp", "tocco": {"x": 237, "y": 524, "w": 499, "h": 96}, "titolo": "Il calendario, dal menu.", "testo": "", "azione": "Tocca «Calendario»", "alt": "Schermata dell'app: Il calendario, dal menu"}, {"img": "professionista-agenda/02.webp", "tocco": {"x": 320, "y": 700, "w": 56, "h": 56}, "titolo": "I tuoi impegni, accanto ai turni.", "testo": "Giovedì 26 hai un turno e un appuntamento tuo. Il «+» su ogni giorno aggiunge qualcosa.", "azione": "Tocca il «+» di giovedì 26", "alt": "Schermata dell'app: I tuoi impegni, accanto ai turni"}, {"img": "professionista-agenda/03.webp", "tocco": {"x": 32, "y": 898, "w": 696, "h": 114}, "titolo": "Cosa vuoi aggiungere.", "testo": "Una disponibilità come extra, le richieste dei locali vicini, un impegno tuo, ferie e permessi, i tuoi turni.", "azione": "Tocca «Mio impegno»", "alt": "Schermata dell'app: Cosa vuoi aggiungere"}, {"img": "professionista-agenda/04.webp", "tocco": {"x": 32, "y": 1228, "w": 696, "h": 92}, "titolo": "Un impegno che vedi solo tu.", "testo": "Nessun locale ne vede il titolo. Qui un trasloco sabato 28 novembre, tutto il giorno, col promemoria il giorno prima; se vuoi, segni che in quelle ore non puoi lavorare.", "azione": "Tocca «Metti in agenda»", "alt": "Schermata dell'app: Un impegno che vedi solo tu"}, {"img": "professionista-agenda/05.webp", "tocco": null, "titolo": "In agenda, col promemoria.", "testo": "L'app ti avvisa venerdì 27 novembre alle 9:00.", "azione": null, "alt": "Schermata dell'app: In agenda, col promemoria"}]}, {"id": "professionista-scambio", "titolo": "Scambia un turno", "sezione": "Al lavoro", "blocco": ["Un imprevisto su un turno già fissato capita a tutti, e un collega può prenderlo al posto tuo.", "Sotto il turno tocchi «Scambia» e scegli il collega a cui proporlo. Se accetta, lo scambio passa al locale, che lo approva.", "Risolvete tra colleghi e il locale resta informato, senza giri di telefonate."], "passi": [{"img": "professionista-scambio/02.webp", "tocco": {"x": 424, "y": 972, "w": 127, "h": 56}, "titolo": "Venerdì 27, un turno da cedere.", "testo": "Barista a pranzo alla Trattoria La Pergola. Sotto il turno, «Scambia» e «Chiedi cambio».", "azione": "Tocca «Scambia»", "alt": "Schermata dell'app: Venerdì 27, un turno da cedere", "continua": true}, {"img": "professionista-scambio/03.webp", "tocco": null, "titolo": "Scegli il collega.", "testo": "Compaiono i colleghi del locale: scegli a chi proporre il pranzo di venerdì 27, 11:00–17:30. Qui ci fermiamo prima di scegliere.", "azione": null, "alt": "Schermata dell'app: Scegli il collega"}]}, {"id": "professionista-cambio-turno", "titolo": "Chiedi un cambio turno", "sezione": "Al lavoro", "blocco": ["Quando un turno non lo puoi proprio fare, il locale deve saperlo in tempo.", "Sotto il turno tocchi «Chiedi cambio» e confermi. La richiesta va al locale: finché non decide, il turno resta tuo.", "La richiesta è scritta, con giorno e servizio, e il locale ha il tempo di organizzarsi."], "passi": [{"img": "professionista-cambio-turno/01.webp", "tocco": {"x": 237, "y": 620, "w": 499, "h": 96}, "titolo": "I tuoi turni.", "testo": "", "azione": "Tocca «I miei turni»", "alt": "Schermata dell'app: I tuoi turni"}, {"img": "professionista-cambio-turno/02.webp", "tocco": {"x": 58, "y": 1170, "w": 160, "h": 32}, "titolo": "Quel giorno non puoi?", "testo": "Sotto ogni turno ci sono «Chiedi cambio» e «Scambia con un collega».", "azione": "Tocca «Chiedi cambio»", "alt": "Schermata dell'app: Quel giorno non puoi?"}, {"img": "professionista-cambio-turno/03.webp", "tocco": null, "titolo": "Prima di chiedere, una conferma.", "testo": "La richiesta va al locale: finché non decide, il turno resta tuo. Qui ci fermiamo prima di confermare.", "azione": null, "alt": "Schermata dell'app: Prima di chiedere, una conferma"}]}, {"id": "professionista-notifiche-tasto", "titolo": "Rispondi da una notifica", "sezione": "Al lavoro", "blocco": ["Un colloquio all'orario sbagliato non è un problema, se puoi dirlo subito.", "Dalla notifica del colloquio proponi un altro orario: scegli data e ora e mandi la proposta al locale.", "Sposti il colloquio senza telefonate, e il locale ha la proposta scritta."], "passi": [{"img": "professionista-notifiche-tasto/01.webp", "tocco": {"x": 237, "y": 166, "w": 499, "h": 96}, "titolo": "Le notifiche, dal menu.", "testo": "Il numero dice quante non hai letto.", "azione": "Tocca «Notifiche»", "alt": "Schermata dell'app: Le notifiche, dal menu"}, {"img": "professionista-notifiche-tasto/02.webp", "tocco": {"x": 160, "y": 528, "w": 552, "h": 56}, "titolo": "Rispondi dalla notifica.", "testo": "Trattoria La Pergola ha fissato un colloquio per «Cameriere di sala», sabato 28 novembre alle 16:00. Se l'orario non va, lo dici da qui.", "azione": "Tocca «Proponi modifica orario»", "alt": "Schermata dell'app: Rispondi dalla notifica"}, {"img": "professionista-notifiche-tasto/03.webp", "tocco": null, "titolo": "Proponi un altro orario.", "testo": "Scegli data e orario e mandi la proposta al locale. Qui ci fermiamo prima di inviare.", "azione": null, "alt": "Schermata dell'app: Proponi un altro orario"}]}, {"id": "professionista-ferie", "titolo": "Ferie, permessi e malattia", "sezione": "Ferie e malattia", "blocco": ["Ferie, permessi e malattia chiesti a voce si dimenticano o arrivano tardi.", "Da «Ferie e malattia» scegli ferie, permesso a ore o malattia, indichi i giorni o l'orario e, se vuoi, un motivo. Sotto trovi tutte le tue richieste.", "Ogni richiesta resta scritta e ricevi un avviso quando il locale decide."], "passi": [{"img": "professionista-ferie/01.webp", "tocco": {"x": 237, "y": 716, "w": 499, "h": 96}, "titolo": "Ferie e malattia, dal menu.", "testo": "Le richieste al locale partono da qui.", "azione": "Tocca «Ferie e malattia»", "alt": "Schermata dell'app: Ferie e malattia, dal menu"}, {"img": "professionista-ferie/02.webp", "tocco": {"x": 269, "y": 176, "w": 221, "h": 72}, "titolo": "Tre tipi di richiesta.", "testo": "Ferie, permesso a ore o malattia. Sotto trovi le tue richieste: all'inizio nessuna.", "azione": "Tocca «Permesso a ore»", "alt": "Schermata dell'app: Tre tipi di richiesta"}, {"img": "professionista-ferie/03.webp", "tocco": null, "titolo": "Giorno, orario e motivo.", "testo": "Il motivo è facoltativo. La richiesta va al locale: ricevi un avviso quando decide.", "azione": null, "alt": "Schermata dell'app: Giorno, orario e motivo"}]}, {"id": "professionista-ferie-richiesta", "titolo": "Chiedi le ferie", "sezione": "Ferie e malattia", "blocco": ["Chiedere le ferie per tempo aiuta il locale a fare i turni e te a organizzarti.", "Scegli dal giorno al giorno, uguale se è uno solo, aggiungi una nota se vuoi e invii al locale.", "La richiesta ha date precise e la risposta ti arriva nell'app."], "passi": [{"img": "professionista-ferie-richiesta/02.webp", "tocco": {"x": 32, "y": 176, "w": 221, "h": 72}, "titolo": "Ferie, permessi e malattia.", "testo": "Tre richieste, una pagina sola. Sotto trovi quelle già fatte.", "azione": "Tocca «Ferie»", "alt": "Schermata dell'app: Ferie, permessi e malattia", "continua": true}, {"img": "professionista-ferie-richiesta/03.webp", "tocco": null, "titolo": "Chiedi le ferie.", "testo": "Dal giorno al giorno (uguale se è uno solo) e, se vuoi, una nota. La richiesta va al locale. Qui ci fermiamo prima di inviare.", "azione": null, "alt": "Schermata dell'app: Chiedi le ferie"}]}, {"id": "professionista-malattia", "titolo": "Comunica la malattia", "sezione": "Ferie e malattia", "blocco": ["Quando stai male, avvisare il locale deve essere la cosa più semplice della giornata.", "Scegli le date, poi se inviare il certificato o avvisare soltanto il datore. Col certificato serve il numero di protocollo INPS; la copia senza diagnosi la alleghi se vuoi.", "La comunicazione arriva al locale subito, senza aspettare un'approvazione."], "passi": [{"img": "professionista-malattia/02.webp", "tocco": {"x": 507, "y": 176, "w": 221, "h": 72}, "titolo": "Comunica la malattia.", "testo": "Il terzo tasto è per la malattia.", "azione": "Tocca «Malattia»", "alt": "Schermata dell'app: Comunica la malattia", "continua": true}, {"img": "professionista-malattia/03.webp", "tocco": null, "titolo": "Malattia.", "testo": "Le date, poi scegli se inviare il certificato o avvisare soltanto il datore. Col certificato serve il numero di protocollo INPS; la copia senza diagnosi la alleghi se vuoi. Arriva al locale subito, senza approvazione. Qui ci fermiamo prima di inviare.", "azione": null, "alt": "Schermata dell'app: Malattia"}]}, {"id": "professionista-turni", "titolo": "Turni ed extra", "sezione": "Extra", "blocco": ["Chi lavora in sala o in cucina ha giorni liberi che potrebbe usare per qualche extra, ma i locali non lo sanno.", "Nel calendario vedi giorno per giorno turni e giorni liberi. Su un giorno libero ti segni libero per extra, con ruolo, orario ed eventuale paga: i locali vicini ti vedono disponibile quel giorno.", "Sono i locali a trovarti per gli extra, nei giorni che scegli tu."], "passi": [{"img": "professionista-turni/01.webp", "tocco": {"x": 237, "y": 524, "w": 499, "h": 96}, "titolo": "Il calendario, dal menu.", "testo": "", "azione": "Tocca «Calendario»", "alt": "Schermata dell'app: Il calendario, dal menu"}, {"img": "professionista-turni/02.webp", "tocco": {"x": 250, "y": 844, "w": 261, "h": 52}, "titolo": "Un giorno libero, offerto come extra.", "testo": "In alto i numeri della settimana e i filtri; sotto, giorno per giorno, turni e giorni liberi. Sabato 28 sei libero.", "azione": "Tocca «Sono libero per extra»", "alt": "Schermata dell'app: Un giorno libero, offerto come extra"}, {"img": "professionista-turni/03.webp", "tocco": null, "titolo": "Libero per extra.", "testo": "Sabato 28, Barista, 18:30–23:30, paga non indicata: sono i dati della tua ultima disponibilità e sotto li cambi. I locali vicini ti vedranno libero quel giorno. Qui ci fermiamo prima di confermare.", "azione": null, "alt": "Schermata dell'app: Libero per extra"}]}, {"id": "professionista-cercano", "titolo": "Chi cerca un extra in zona", "sezione": "Extra", "blocco": ["I locali vicini a volte cercano qualcuno per un servizio solo, e tu potresti essere libero proprio quel giorno.", "Nel calendario, il «+» accanto al giorno apre le richieste dei locali vicini: ruolo, giorno, servizio, zona e scadenza. Se sei libero lo dici con un tocco.", "Trovi extra vicino a te nei giorni in cui non lavori."], "passi": [{"img": "professionista-cercano/02.webp", "tocco": {"x": 320, "y": 700, "w": 56, "h": 56}, "titolo": "Aggiungi al giorno.", "testo": "Il «+» accanto al giorno apre cosa puoi aggiungere.", "azione": "Tocca il «+» di giovedì 26", "alt": "Schermata dell'app: Aggiungi al giorno", "continua": true}, {"img": "professionista-cercano/03.webp", "tocco": {"x": 32, "y": 768, "w": 696, "h": 114}, "titolo": "Chi cerca un extra in zona.", "testo": "Le richieste dei locali vicini.", "azione": "Tocca «Chi cerca un extra in zona»", "alt": "Schermata dell'app: Chi cerca un extra in zona"}, {"img": "professionista-cercano/04.webp", "tocco": null, "titolo": "Locali con un turno da coprire.", "testo": "Ruolo, giorno, servizio, zona e scadenza della richiesta. Se sei libero lo dici con un tocco.", "azione": null, "alt": "Schermata dell'app: Locali con un turno da coprire"}]}, {"id": "professionista-extra", "titolo": "Rispondi a una proposta", "sezione": "Extra", "blocco": ["Le proposte di extra arrivano di solito al telefono, proprio quando sei al lavoro e non puoi rispondere.", "Le proposte dei locali arrivano nelle notifiche, con giorno, servizio, ruolo e compenso. Le leggi quando puoi e decidi tu se accettare.", "Hai tutto scritto davanti prima di dire sì."], "passi": [{"img": "professionista-extra/01.webp", "tocco": {"x": 237, "y": 166, "w": 499, "h": 96}, "titolo": "Le proposte arrivano nelle notifiche.", "testo": "Il numero accanto dice quante non hai letto.", "azione": "Tocca «Notifiche»", "alt": "Schermata dell'app: Le proposte arrivano nelle notifiche"}, {"img": "professionista-extra/02.webp", "tocco": null, "titolo": "Una proposta di extra.", "testo": "Trattoria La Pergola propone un extra giovedì 26 novembre a cena, come Cameriere/Cameriera, a 90 €. Sotto, un annuncio vicino e un locale che cerca due camerieri per giovedì 3 dicembre.", "azione": null, "alt": "Schermata dell'app: Una proposta di extra"}]}, {"id": "professionista-cambio-ruolo", "titolo": "Richiedi un cambio ruolo", "sezione": "Il tuo lavoro", "blocco": ["Chi cresce in un locale prima o poi vuole cambiare ruolo, e la richiesta merita di essere chiara.", "Dal profilo apri il lavoro in corso e chiedi un cambio ruolo: scegli la categoria, poi il ruolo, e invii la richiesta al locale.", "Se il locale riconosce il passaggio, entra nel tuo percorso e fa salire il livello."], "passi": [{"img": "professionista-cambio-ruolo/01.webp", "tocco": {"x": 237, "y": 358, "w": 499, "h": 96}, "titolo": "Il profilo, dal menu.", "testo": "", "azione": "Tocca «Profilo»", "alt": "Schermata dell'app: Il profilo, dal menu"}, {"img": "professionista-cambio-ruolo/02.webp", "tocco": {"x": 62, "y": 686, "w": 357, "h": 60}, "titolo": "Il locale dove lavori.", "testo": "Tra le esperienze verificate c'è il lavoro in corso: Barista alla Trattoria La Pergola, da settembre. Da qui scrivi al locale, chiedi un cambio ruolo o dai le dimissioni.", "azione": "Tocca «Richiedi cambio ruolo»", "alt": "Schermata dell'app: Il locale dove lavori"}, {"img": "professionista-cambio-ruolo/03.webp", "tocco": null, "titolo": "Scegli il nuovo ruolo.", "testo": "Si parte dalla categoria: sala, ricevimento, bar, cucina e le altre. Qui ci fermiamo prima di inviare la richiesta al locale.", "azione": null, "alt": "Schermata dell'app: Scegli il nuovo ruolo"}]}, {"id": "professionista-dimissioni", "titolo": "Dimissioni", "sezione": "Il tuo lavoro", "blocco": ["Anche chiudere un rapporto di lavoro va fatto in modo chiaro, con una data.", "Dal profilo apri il lavoro in corso, tocchi «Dimissioni», scegli la data e confermi.", "La data resta scritta, per te e per il locale."], "passi": [{"img": "professionista-dimissioni/02.webp", "tocco": {"x": 62, "y": 678, "w": 227, "h": 74}, "titolo": "Il lavoro in corso.", "testo": "Barista alla Trattoria La Pergola, verificato. Sotto, i tasti per il rapporto col locale.", "azione": "Tocca «Dimissioni»", "alt": "Schermata dell'app: Il lavoro in corso", "continua": true}, {"img": "professionista-dimissioni/03.webp", "tocco": null, "titolo": "Le dimissioni, con una data.", "testo": "Scegli la data delle dimissioni e confermi. Qui ci fermiamo prima di confermare.", "azione": null, "alt": "Schermata dell'app: Le dimissioni, con una data"}]}, {"id": "professionista-notifiche", "titolo": "Notifiche", "sezione": "Ogni giorno", "blocco": ["Colloqui, contatti e annunci arrivano mentre lavori, e ritrovarli dopo è difficile.", "Nelle notifiche trovi colloqui fissati, contatti, annunci vicino a te e promemoria dei tuoi impegni. Il numero dice quante non hai letto.", "A fine turno vedi in un posto solo cosa ti aspetta."], "passi": [{"img": "professionista-notifiche/01.webp", "tocco": {"x": 237, "y": 166, "w": 499, "h": 96}, "titolo": "Le notifiche, dal menu.", "testo": "Il numero dice quante non hai letto.", "azione": "Tocca «Notifiche»", "alt": "Schermata dell'app: Le notifiche, dal menu"}, {"img": "professionista-notifiche/02.webp", "tocco": null, "titolo": "Avvisi dai locali e dall'app.", "testo": "Colloqui fissati, contatti, annunci vicino a te e promemoria dei tuoi impegni. Da un colloquio puoi proporre un altro orario.", "azione": null, "alt": "Schermata dell'app: Avvisi dai locali e dall'app"}]}, {"id": "professionista-impostazioni", "titolo": "Impostazioni", "sezione": "Ogni giorno", "blocco": ["Il tuo account contiene i tuoi dati e il tuo percorso: va protetto.", "Nelle impostazioni attivi l'ingresso con impronta o volto, inserisci il codice d'invito del locale dove lavori, esci da questo o da tutti i dispositivi, gestisci gli utenti bloccati o elimini l'account.", "Col codice d'invito entri nello staff del tuo locale e l'esperienza risulta verificata."], "passi": [{"img": "professionista-impostazioni/01.webp", "tocco": {"x": 237, "y": 358, "w": 499, "h": 96}, "titolo": "Il profilo, dal menu.", "testo": "", "azione": "Tocca «Profilo»", "alt": "Schermata dell'app: Il profilo, dal menu"}, {"img": "professionista-impostazioni/02.webp", "tocco": {"x": 680, "y": 120, "w": 48, "h": 48}, "titolo": "Le impostazioni.", "testo": "", "azione": "Tocca l'ingranaggio in alto", "alt": "Schermata dell'app: Le impostazioni"}, {"img": "professionista-impostazioni/03.webp", "tocco": null, "titolo": "Accesso, invito e account.", "testo": "Ingresso con impronta o volto, il codice d'invito del locale dove lavori (confermando entri nel suo staff con l'esperienza verificata), uscita da questo o da tutti i dispositivi, eliminazione dell'account e utenti bloccati.", "azione": null, "alt": "Schermata dell'app: Accesso, invito e account"}]}]};
+var V=new URLSearchParams(location.search).get('veloce')==='1'?0.04:1; /* solo per le prove */
+var RM=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+/* affiancato con lo schermo fermo: niente scorrimento automatico verso lo schermo */
+function side(){return window.matchMedia('(min-width:640px) and (min-height:501px)').matches}
+/* barra fissa del sito sopra la pagina (solo nella home): lo schermo non deve finirci sotto */
+function navh(){var n=document.querySelector('.nav');return n&&getComputedStyle(n).position==='fixed'?n.offsetHeight:0}
+var ROLE_LABEL={locale:'da locale',professionista:'da chi cerca lavoro'};
+var ROLE_NAME={locale:'Sono un locale',professionista:'Cerco lavoro'};
+var $=function(id){return document.getElementById(id)};
+var ICON_PAUSE='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 5h3.5v14H7zm6.5 0H17v14h-3.5z"/></svg>',
+    ICON_PLAY='<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>';
+var body=document.body,screen=$('screen'),la=$('la'),lb=$('lb'),hot=$('hot'),finger=$('finger'),hint=$('hint'),
+    pick=$('pick'),chap=$('chap'),chapK=$('chapK'),chapPrev=$('chapPrev'),chapT=$('chapT'),chapM=$('chapM'),chapGo=$('chapGo'),tick=$('tick'),
+    capK=$('capK'),capT=$('capT'),prevB=$('prev'),mainB=$('main'),skipB=$('skip'),modeB=$('mode'),
+    panel=$('panel'),flowEl=$('flow'),count=$('count'),bar=$('bar'),say=$('say'),detail=$('detail'),act=$('act'),
+    sec=$('sec'),secT=$('secT'),secA=$('secA'),secC=$('secC'),secP=$('secP'),idx=$('idx'),
+    finish=$('finish'),other=$('other'),again=$('again'),live=$('live'),list=$('list'),stage=$('stage'),keys=$('keys');
+
+/* indice dei capitoli: aperto da 1100 px, chiuso sotto */
+idx.open=window.matchMedia('(min-width:1100px)').matches;
+idx.addEventListener('toggle',function(){if(idx.open&&role)drawList()});
+
+/* sequenza lineare di ogni lato: tutti i passi di tutti i capitoli, in ordine */
+var SEQ={},FIRST={};
+Object.keys(D).forEach(function(r){var a=[],fi=[];
+  D[r].forEach(function(f,k){fi.push(a.length);f.passi.forEach(function(p,s){a.push({k:k,s:s,f:f,p:p})})});
+  SEQ[r]=a;FIRST[r]=fi});
+
+var role=null,g=0,phase='scelta',auto=!RM,paused=false,misses=0,front=la,token=0,timers=[],anims=[],
+    fpos={x:.72,y:.96},log=[],chapLog=[],hintT=null;
+function G(){return SEQ[role]}
+function N(){return D[role].length}
+function later(fn,ms){timers.push(setTimeout(fn,ms))}
+function stopAll(){timers.forEach(clearTimeout);timers=[];anims.forEach(function(a){try{a.cancel()}catch(e){}});anims=[];
+  finger.style.transform=tr(fpos);tick.classList.remove('run');hot.classList.remove('press')}
+function tr(fr){return 'translate('+(fr.x*screen.clientWidth)+'px,'+(fr.y*screen.clientHeight)+'px)'}
+function words(s){return s?s.split(/\s+/).filter(Boolean).length:0}
+/* pausa di lettura proporzionata al testo */
+function readMs(p){return Math.min(13000,Math.max(2800,1400+260*(words(p.titolo)+words(p.testo)+words(p.azione))))*V}
+
+/* memoria: si riprende da dove si era */
+function load(){try{return JSON.parse(localStorage.getItem(KEY))||{}}catch(e){return {}}}
+function save(){try{var o=load();o.last=role;o.pos=o.pos||{};o.fine=o.fine||{};
+  o.pos[role]=g;o.fine[role]=phase==='fine';localStorage.setItem(KEY,JSON.stringify(o))}catch(e){}}
+function setHash(id,n){try{history.replaceState(null,'',location.pathname+location.search+'#'+id+'-'+n)}catch(e){}}
+
+/* immagini: due livelli che si danno il cambio; si precarica la successiva */
+function showImg(img,alt,my,cb){
+  var want=IMG+img+VER;
+  if(front.getAttribute('src')===want){front.alt=alt;cb();return}
+  var back=front===la?lb:la,fired=false;
+  var show=function(){if(fired||my!==token)return;fired=true;back.onload=back.onerror=null;
+    back.classList.add('on');front.classList.remove('on');front.alt='';front=back;cb()};
+  back.alt=alt;back.onload=show;back.onerror=show;back.src=want;
+  if(back.complete&&back.naturalWidth)show();
+}
+function preload(i){var it=G()[i];if(it){var im=new Image();im.decoding='async';im.src=IMG+it.p.img+VER}}
+
+/* barra complessiva: un tratto per capitolo, lungo quanto i suoi passi */
+function drawBar(){
+  var done=phase==='fine'?G().length:(phase==='passo'?g+1:g);
+  if(bar.childElementCount!==N()||bar.dataset.role!==role){bar.innerHTML='';bar.dataset.role=role;
+    D[role].forEach(function(f,k){var sp=document.createElement('span');sp.style.setProperty('--n',f.passi.length);
+      if(k>0&&D[role][k-1].sezione!==f.sezione)sp.className='cut';bar.appendChild(sp)})}
+  var kc=phase==='fine'?-1:G()[g].k;
+  D[role].forEach(function(f,k){var st=FIRST[role][k],n=f.passi.length;
+    bar.children[k].classList.toggle('cur',k===kc);
+    bar.children[k].style.setProperty('--p',Math.max(0,Math.min(1,(done-st)/n)))});
+}
+function drawList(){
+  var kc=phase==='fine'?N():G()[g].k;
+  list.innerHTML='';var ol=null,cnt=null,cur=null;
+  D[role].forEach(function(f,k){
+    if(!ol||D[role][k-1].sezione!==f.sezione){var grp=document.createElement('section'),h=document.createElement('h3');
+      grp.className='grp';h.textContent=f.sezione;cnt=document.createElement('span');cnt.dataset.n=0;h.appendChild(cnt);
+      ol=document.createElement('ol');grp.appendChild(h);grp.appendChild(ol);list.appendChild(grp)}
+    cnt.dataset.n=+cnt.dataset.n+1;cnt.textContent=cnt.dataset.n+(cnt.dataset.n==='1'?' capitolo':' capitoli');
+    var li=document.createElement('li'),b=document.createElement('button');
+    b.type='button';b.className='item'+(k<kc?' done':'');
+    if(k===kc&&phase!=='fine'){b.setAttribute('aria-current','step');cur=b}
+    b.innerHTML='<span class="n">'+(k+1)+'</span><span class="t"></span><span class="k"></span>';
+    b.querySelector('.t').textContent=f.titolo;
+    b.querySelector('.k').textContent=f.passi.length+(f.passi.length===1?' passo':' passi');
+    b.addEventListener('click',function(){jump(k)});
+    li.appendChild(b);ol.appendChild(li);
+  });
+  /* il capitolo in corso resta visibile nell'elenco, senza far scorrere la pagina */
+  var wrap=$('listwrap');
+  if(cur&&wrap.clientHeight){var top=cur.getBoundingClientRect().top-wrap.getBoundingClientRect().top+wrap.scrollTop,hh=40;
+    if(top-hh<wrap.scrollTop||top+cur.offsetHeight>wrap.scrollTop+wrap.clientHeight)wrap.scrollTop=Math.max(0,top-hh-wrap.clientHeight/4)}
+}
+function chapterLine(k){return 'Capitolo '+(k+1)+' di '+N()+' · '+D[role][k].sezione}
+function setTexts(o){
+  panel.classList.add('swap');
+  var apply=function(){
+    flowEl.textContent=o.flow;count.textContent=o.count;
+    /* spiegazione della sezione: uguale per tutti i passi del capitolo */
+    var f=o.k==null?null:D[role][o.k],b=f&&f.blocco&&f.blocco.length===3?f.blocco:null;
+    sec.hidden=!f;
+    if(f){secT.textContent=f.titolo;secA.textContent=b?b[0]:'';secC.textContent=b?b[1]:'';secP.textContent=b?b[2]:'';
+      sec.querySelector('.sec-d').hidden=!b}
+    say.textContent=o.say;detail.textContent=o.detail||'';detail.hidden=!o.detail;
+    act.textContent=o.act||'';act.hidden=!o.act;
+    panel.classList.remove('swap');
+  };
+  if(RM||V<1)apply();else later(apply,120);
+  capK.textContent=o.capK||'';capT.textContent=o.cap||o.say;
+  live.textContent=o.live||o.say;
+}
+function updateCtl(){
+  var it=G()[g],noTap=phase==='passo'&&!it.p.tocco;
+  prevB.disabled=phase!=='fine'&&g===0;
+  skipB.disabled=phase==='fine';
+  mainB.hidden=false;
+  if(phase==='fine'){mainB.hidden=true}
+  else if(auto){var l=paused?'Riprendi':'Pausa';
+    mainB.innerHTML=(paused?ICON_PLAY:ICON_PAUSE)+'<span class="lbl">'+l+'</span>';mainB.setAttribute('aria-label',l);mainB.title=l;
+    mainB.className='tb ico '+(paused?'tb-main':'tb-line')}
+  else if(noTap){mainB.textContent='Continua';mainB.removeAttribute('aria-label');mainB.removeAttribute('title');mainB.className='tb tb-main'}
+  else mainB.hidden=true;
+  modeB.hidden=RM||phase==='fine';
+  modeB.textContent=auto?'Provalo tu':'Guidami';
+  finger.style.opacity=(auto&&!RM&&phase==='passo')?1:0;
+}
+
+/* un passo */
+function render(){
+  stopAll();var my=++token;phase='passo';misses=0;
+  var it=G()[g],f=it.f,p=it.p;
+  pick.hidden=true;chap.hidden=true;finish.hidden=true;body.classList.remove('fine');
+  showImg(p.img,p.alt,my,function(){place(p,my)});
+  preload(g+1);
+  setTexts({k:it.k,flow:chapterLine(it.k),count:'Passo '+(it.s+1)+' di '+f.passi.length+' del capitolo · '+(g+1)+' di '+G().length+' in tutto',
+    say:p.titolo,detail:p.testo,act:p.azione?p.azione+(auto&&!paused?' · lo fa il tour':' sullo schermo'):'',
+    capK:'Capitolo '+(it.k+1)+' di '+N()+' · passo '+(g+1)+' di '+G().length,
+    live:p.titolo+(p.azione?' '+p.azione+'.':'')});
+  log.push(g);
+  drawBar();drawList();updateCtl();setHash(f.id,it.s+1);save();
+}
+function place(p,my){
+  var t=p.tocco;
+  if(!t){hot.hidden=true}
+  else{
+    var cx=(t.x+t.w/2)/W*100,cy=(t.y+t.h/2)/H*100;
+    hot.style.left=cx+'%';hot.style.top=cy+'%';
+    hot.style.width=(t.w/W*100)+'%';hot.style.height=(t.h/H*100)+'%';
+    hot.setAttribute('aria-label',p.azione||'Tocca qui');
+    hot.hidden=false;
+  }
+  if(auto&&!paused&&phase==='passo'&&my===token)schedule(my);
+}
+function schedule(my){
+  var it=G()[g];
+  later(function(){
+    if(my!==token)return;
+    if(it.p.tocco)fingerTap(it.p.tocco,my,next);else next();
+  },readMs(it.p));
+}
+/* il dito va sul tasto, preme, e la schermata cambia */
+function fingerTap(t,my,cb){
+  var to={x:(t.x+t.w/2)/W,y:(t.y+t.h/2)/H};
+  finger.style.opacity=1;
+  var a=finger.animate([{transform:tr(fpos)},{transform:tr(to)}],{duration:950*V,easing:'cubic-bezier(.65,0,.35,1)',fill:'forwards'});
+  anims.push(a);
+  a.onfinish=function(){
+    if(my!==token)return;
+    fpos=to;finger.style.transform=tr(to);try{a.cancel()}catch(e){}
+    hot.classList.add('press');
+    var b=finger.animate([{transform:tr(to)+' scale(1)'},{transform:tr(to)+' scale(.72)'},{transform:tr(to)+' scale(1)'}],{duration:340*V,easing:'ease-out'});
+    anims.push(b);
+    b.onfinish=function(){if(my!==token)return;hot.classList.remove('press');cb()};
+  };
+}
+function next(){
+  if(phase==='scelta'||phase==='fine')return;
+  if(phase==='capitolo'){render();return}
+  var a=G()[g];
+  if(g>=G().length-1){finishTour(a.f.titolo);return}
+  var b=G()[g+1];
+  if(b.k!==a.k){showChapter(b.k,a.f.titolo)}else{g++;render();if(!auto)inView()}
+}
+
+/* scheda di capitolo: «Hai visto: … · Capitolo 4 di 11 · Prossimo» */
+function showChapter(k,prevTitle){
+  /* niente scheda di capitolo: si passa dritti al primo passo, la riga in alto dice «Capitolo X di N» */
+  g=FIRST[role][k];chapLog.push(k);render();
+}
+function finishTour(lastTitle){
+  stopAll();++token;phase='fine';g=G().length-1;
+  hot.hidden=true;pick.hidden=true;
+  chapK.textContent='Fine del tour';chapPrev.textContent='Hai visto: '+lastTitle;chapPrev.hidden=false;
+  chapT.textContent='Tutti i '+N()+' capitoli, '+ROLE_LABEL[role]+'.';chapM.textContent=(window.innerWidth<640?'Qui sotto':'Qui accanto')+': come scaricare l\'app.';
+  chapGo.hidden=true;chap.hidden=false;
+  finish.hidden=false;body.classList.add('fine');
+  other.textContent=role==='locale'?'Prova il lato di chi cerca lavoro':'Prova il lato del locale';
+  setTexts({flow:'Fine del tour',count:'Passo '+G().length+' di '+G().length+' · '+ROLE_LABEL[role],
+    say:'Hai visto tutta l\'app, '+ROLE_LABEL[role]+'.',detail:'',capK:'Fine del tour',live:'Fine del tour. Hai visto tutti i capitoli.'});
+  drawBar();drawList();updateCtl();save();
+  if(window.innerWidth<640)later(function(){finish.scrollIntoView({block:'start',behavior:RM?'auto':'smooth'})},300);
+}
+
+/* avvio di un lato: dal primo capitolo, o da dove eri */
+function startRole(r,fresh){
+  role=r;paused=false;
+  document.querySelectorAll('.seg button').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.role===role))});
+  body.classList.add('started');chapGo.hidden=false;
+  var o=load(),pos=o.pos&&o.pos[r];
+  if(!fresh&&typeof pos==='number'&&pos>0&&pos<SEQ[r].length&&!(o.fine&&o.fine[r])){g=pos;render()}
+  else{g=0;showChapter(0,null)}
+  if(!side())stage.scrollIntoView({block:'start',behavior:RM?'auto':'smooth'});
+}
+function jump(k){chapGo.hidden=false;g=FIRST[role][k];render();if(!side())stage.scrollIntoView({block:'start',behavior:RM?'auto':'smooth'})}
+function back(){
+  if(phase==='scelta')return;
+  chapGo.hidden=false;
+  if(phase==='fine'){g=G().length-1;render();return}
+  if(g>0){g--;render()}
+}
+function skip(){
+  if(phase==='scelta'||phase==='fine')return;
+  var k=G()[g].k;
+  if(k+1<N())showChapter(k+1,null);else finishTour(D[role][k].titolo);
+}
+function inView(){
+  if(side())return;
+  var r=screen.getBoundingClientRect();
+  if(r.top<navh()||r.bottom>window.innerHeight)stage.scrollIntoView({block:'start',behavior:RM?'auto':'smooth'});
+}
+function showHint(txt,ms){var it=role&&G()[g],t=it&&it.p.tocco;hint.classList.toggle('up',!!t&&(t.y+t.h/2)/H>.55);hint.textContent=txt;hint.classList.add('show');clearTimeout(hintT);hintT=setTimeout(function(){hint.classList.remove('show')},ms||1600)}
+/* tocco sbagliato in «Provalo tu»: scuote e aiuta, dal secondo errore indica il punto */
+function miss(){
+  if(phase!=='passo'||auto)return;
+  var p=G()[g].p;if(!p.tocco)return;
+  misses++;
+  screen.classList.remove('shake');void screen.offsetWidth;if(!RM)screen.classList.add('shake');
+  showHint(misses>=2?(p.azione||'Tocca il punto segnato')+': è il punto col bordo':'Tocca il punto segnato',2200);
+  if(misses>=2&&!RM){var my=token,t=p.tocco,to={x:(t.x+t.w/2)/W,y:(t.y+t.h/2)/H};finger.style.opacity=1;
+    var a=finger.animate([{transform:tr(fpos)},{transform:tr(to)}],{duration:700,easing:'cubic-bezier(.65,0,.35,1)',fill:'forwards'});anims.push(a);
+    a.onfinish=function(){fpos=to;finger.style.transform=tr(to);try{a.cancel()}catch(e){}if(my===token&&!auto)later(function(){finger.style.opacity=0},900)}}
+}
+function resume(){
+  if(phase==='passo')schedule(token);
+  else if(phase==='capitolo'){var my=token;later(function(){if(my===token)render()},1200*V)}
+}
+
+/* comandi */
+/* in automatico, un tocco sullo schermo passa a «Provalo tu» e vale come tocco giusto */
+function takeOver(){auto=false;paused=false;stopAll();finger.style.opacity=0}
+hot.addEventListener('click',function(e){e.stopPropagation();if(phase!=='passo'||!G()[g].p.tocco)return;if(auto)takeOver();stopAll();next()});
+prevB.addEventListener('click',back);
+skipB.addEventListener('click',skip);
+mainB.addEventListener('click',function(){
+  if(auto){paused=!paused;if(paused){stopAll()}else resume();updateCtl();
+    if(phase==='passo'){var p=G()[g].p;act.textContent=p.azione?p.azione+(paused?' sullo schermo':' · lo fa il tour'):''}}
+  else next();
+});
+modeB.addEventListener('click',function(){
+  if(RM)return;
+  auto=!auto;paused=false;stopAll();
+  if(!auto){showHint(phase==='passo'&&G()[g].p.tocco?'Ora tocchi tu: tocca il punto segnato':'Ora vai avanti tu',2000)}
+  else resume();
+  updateCtl();
+  if(phase==='passo'){var p=G()[g].p;act.textContent=p.azione?p.azione+(auto?' · lo fa il tour':' sullo schermo'):''}
+});
+chapGo.addEventListener('click',function(){if(phase==='capitolo')render()});
+document.querySelectorAll('[data-start]').forEach(function(b){b.addEventListener('click',function(){startRole(b.dataset.start,true)})});
+$('resumeB').addEventListener('click',function(){var o=load();startRole(o.last,false)});
+document.querySelectorAll('.seg button').forEach(function(b){b.addEventListener('click',function(){if(b.dataset.role!==role)startRole(b.dataset.role,false)})});
+other.addEventListener('click',function(){startRole(role==='locale'?'professionista':'locale',true)});
+again.addEventListener('click',function(){startRole(role,true)});
+screen.addEventListener('animationend',function(){screen.classList.remove('shake')});
+document.addEventListener('keydown',function(e){
+  if(e.altKey||e.ctrlKey||e.metaKey||phase==='scelta')return;
+  var tg=e.target&&e.target.tagName;if(tg==='INPUT'||tg==='TEXTAREA')return;
+  if(e.key==='ArrowRight'){e.preventDefault();stopAll();next()}else if(e.key==='ArrowLeft'){e.preventDefault();back()}
+});
+/* tocco sullo schermo: fuori dal tasto scuote; scorrimento laterale = avanti/indietro */
+var sx=null,sy=null;
+screen.addEventListener('pointerdown',function(e){sx=e.clientX;sy=e.clientY});
+screen.addEventListener('pointerup',function(e){
+  if(sx===null)return;var dx=e.clientX-sx,dy=e.clientY-sy;sx=null;
+  if(phase!=='passo')return;
+  if(Math.abs(dx)>48&&Math.abs(dx)>Math.abs(dy)*1.4){if(dx<0){stopAll();next()}else back();return}
+  if(Math.abs(dx)<10&&Math.abs(dy)<10&&e.target!==hot){if(auto){takeOver();next()}else miss()}
+});
+
+/* partenza: da indirizzo tipo #locale-annuncio-3 (in pausa), altrimenti scelta del lato */
+function fromHash(){
+  var m=/^#((locale|professionista)-[a-z0-9-]+)-(\d+)$/.exec(location.hash);
+  if(!m)return false;
+  var r=m[2],k=-1;D[r].forEach(function(f,j){if(f.id===m[1])k=j});
+  if(k<0)return false;
+  role=r;g=FIRST[r][k]+Math.max(0,Math.min(D[r][k].passi.length-1,parseInt(m[3],10)-1));
+  paused=auto;chapGo.hidden=false;body.classList.add('started');
+  document.querySelectorAll('.seg button').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.role===role))});
+  render();return true;
+}
+function chooser(){
+  phase='scelta';role='locale';var it=SEQ.locale[0];
+  showImg(it.p.img,'',token,function(){});
+  var o=load(),r=o.last,pos=o.pos&&r&&o.pos[r];
+  if(r&&SEQ[r]&&typeof pos==='number'&&pos>0&&pos<SEQ[r].length&&!(o.fine&&o.fine[r])){
+    var x=SEQ[r][pos];$('resume').hidden=false;
+    $('resumeT').textContent=ROLE_NAME[r]+' · capitolo '+(x.k+1)+' di '+D[r].length+', '+x.f.titolo+' · passo '+(pos+1)+' di '+SEQ[r].length;
+  }
+  flowEl.textContent='Tour guidato';
+  count.textContent='Locale: '+D.locale.length+' capitoli · Cerco lavoro: '+D.professionista.length+' capitoli';
+  say.textContent='Tutta l\'app, un tasto alla volta.';
+  detail.textContent='Scegli da che parte la provi: il tour parte dal primo capitolo e va avanti da solo fino alla fine. Puoi fermarlo, tornare indietro, saltare un capitolo o toccare tu i tasti.';
+  if(RM){keys.textContent='Nomi, locali e cifre sono dati di prova. Movimento ridotto attivo: il tour avanza quando tocchi tu il punto segnato.'}
+}
+window.addEventListener('hashchange',function(){fromHash()});
+if(RM){keys.textContent='Nomi, locali e cifre sono dati di prova. Movimento ridotto attivo: il tour avanza quando tocchi tu il punto segnato.'}
+window.__tour={get role(){return role},get phase(){return phase},get g(){return g},get total(){return role?SEQ[role].length:0},
+  get flow(){return role&&G()[g]?G()[g].f.id:null},get step(){return role&&G()[g]?G()[g].s:-1},get auto(){return auto},get paused(){return paused},
+  log:log,chapLog:chapLog,data:D,seq:function(r){return SEQ[r].map(function(x){return [x.f.id,x.s,!!x.p.tocco]})},
+  shown:function(){return front.getAttribute('src')}};
+if(!fromHash()){chooser();var _siv=stage.scrollIntoView;stage.scrollIntoView=function(){};startRole('locale',true);stage.scrollIntoView=_siv;}
+})();
+
+  </script>
+  <script type="module" src="assets/js/main.js?v=20261010"></script>
+  <!-- Cloudflare Web Analytics: qui, subito prima della chiusura del body, va lo snippet che Michele copia dalla dashboard
+       Cloudflare (Analytics & Logs > Web Analytics > Add a site > ristonext.com). Il token non si inventa. -->
+</body>

@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="it" style="background:#060608;">
+<html lang="it" style="background:#FAF7F2;">
 <head>
   <meta charset="UTF-8" />
   <meta name="color-scheme" content="dark" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Contatti RistoNext · email, WhatsApp, assistenza</title>
   <meta name="description" content="Scrivi a RistoNext: email, WhatsApp, Instagram e assistenza sull'app per locali e professionisti della ristorazione. Ti risponde Michele Ricciardi." />
-  <meta name="theme-color" content="#060608" />
+  <meta name="theme-color" content="#FAF7F2" />
   <meta name="apple-itunes-app" content="app-id=6762455597" />
   <link rel="canonical" href="https://ristonext.com/contatti.html" />
   <meta property="og:type" content="website" />
@@ -24,9 +24,8 @@
   <link rel="icon" href="favicon-48.png" type="image/png" sizes="48x48" />
   <link rel="apple-touch-icon" href="apple-touch-icon.png" />
   <link rel="preload" href="assets/fonts/Archivo-wght.woff2" as="font" type="font/woff2" crossorigin />
-  <link rel="preload" href="assets/fonts/Fraunces-wght.woff2" as="font" type="font/woff2" crossorigin />
   <script>/* Giro 3: ?font=vecchio mostra i caratteri di prima; la scelta resta per la sessione. */(function(){var f=null;try{f=new URLSearchParams(location.search).get('font');if(f)sessionStorage.setItem('rn-font',f);f=f||sessionStorage.getItem('rn-font')}catch(e){}if(f==='vecchio')document.documentElement.setAttribute('data-font','vecchio')})();</script>
-  <link rel="stylesheet" href="assets/css/main.css?v=20261011" />
+  <link rel="stylesheet" href="assets/css/main.css?v=20261130" />
   <script defer src="assets/vendor/gsap.min.js"></script>
   <script defer src="assets/vendor/ScrollTrigger.min.js"></script>
   <script type="application/ld+json">
@@ -64,6 +63,7 @@
     <a href="/" class="nav__logo">Risto<em>Next</em></a>
     <ul class="nav__menu">
       <li><a href="/">Home</a></li>
+      <li><a href="prova.html">Provala</a></li>
       <li><a href="ristoratori.html">Ristoratori</a></li>
       <li><a href="professionisti.html">Professionisti</a></li>
       <li><a href="funzioni.html">Funzioni</a></li>
@@ -71,17 +71,19 @@
       <li><a href="chi-siamo.html">L'azienda</a></li>
       <li><a href="contatti.html" class="active">Contatti</a></li>
     </ul>
-    <a href="/#download" class="nav__cta" data-cta="store-auto" data-pos="nav">Scarica l'app <span aria-hidden="true">→</span></a>
+    <a href="/app/?da=contatti-nav" class="nav__cta" data-cta="scarica-app" data-pos="nav">Scarica l'app <span aria-hidden="true">→</span></a>
     <button class="nav__burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu-mobile"><span></span><span></span><span></span></button>
   </nav>
   <div class="nav__mobile" id="menu-mobile" role="dialog" aria-label="Menu">
     <a href="/">Home</a>
+    <a href="prova.html">Provala</a>
     <a href="ristoratori.html">Ristoratori</a>
     <a href="professionisti.html">Professionisti</a>
     <a href="funzioni.html">Funzioni</a>
     <a href="consulenze.html">Consulenze</a>
     <a href="chi-siamo.html">L'azienda</a>
     <a href="contatti.html">Contatti</a>
+    <a href="/app/?da=contatti-menu" data-cta="scarica-app" data-pos="menu">Scarica l'app</a>
   </div>
 
   <section class="page-hero">
@@ -153,7 +155,7 @@
       <nav class="read-also reveal" aria-label="Leggi anche">
         <span class="read-also__label">Leggi anche</span>
         <a href="/#domande" data-cta="faq" data-pos="read-also">Le domande frequenti sull'app</a>
-        <a href="/#download" data-cta="store-auto" data-pos="read-also">Scarica l'app, è gratis</a>
+        <a href="/#download" data-cta="store-auto" data-pos="read-also">Scarica l'app</a>
         <a href="consulenze.html" data-cta="consulenze" data-pos="read-also">Le consulenze per i locali</a>
       </nav>
     </div>
